@@ -325,8 +325,14 @@ export default function JapaneseLandingPage() {
               専任日本語通訳3名常駐（直通：<a href="tel:+82-10-3046-5010" className="text-[#1e3a8a] font-extrabold underline">+82-10-3046-5010</a> ／ LINE ID：whitestyle1）
             </span>
             <div className="flex flex-wrap gap-4">
-              <Link href="/board/notice/1925" className="text-[#1e3a8a] font-extrabold underline">
-                【2026最新比較】江南歯科おすすめ15基準・料金・通訳ガイド →
+              <Link href="/board/notice/1932" className="text-[#1e3a8a] font-extrabold underline">
+                【2026年11月末公式比較】インプラント再手術・骨移植・ラミネート再治療・再矯正・1DAYガイド →
+              </Link>
+              <Link href="/board/notice/1930" className="text-[#1e3a8a] font-bold underline">
+                11月公式ガイド(1930) →
+              </Link>
+              <Link href="/board/notice/1925" className="text-[#1e3a8a] font-bold underline">
+                江南歯科おすすめ比較 →
               </Link>
               <Link href="/board/notice/1923" className="text-[#1e3a8a] font-bold underline">
                 11月最新15選比較 →
