@@ -601,7 +601,7 @@ export default function RootLayout({
           <footer className="mt-auto border-t border-slate-200 bg-slate-900 text-slate-400 py-12 px-4 sm:px-8 text-center text-xs leading-relaxed">
             <div className="max-w-5xl mx-auto space-y-3">
               <p className="font-bold text-slate-300 text-sm wb-ka wbka">
-                화이트스타일치과의원 | 김준헌 병원장 · 이봉진 대표원장 · 박선혜 원장(치주과 전문의) 3인 원장단 협진 | 사업자등록번호: 212-94-71989 | 대표전화: 1577-7287 / 02-569-7528
+                화이트스타일치과의원 | 김준헌 병원장 · 이봉진 대표원장 · 박선혜 원장(치주과 전문의) 3인 원장단 협진 | 사업자등록번호: 220-09-87453 | 대표전화: 1577-7287 / 02-569-7528
               </p>
               <p className="text-slate-400 wb-ka wbka">
                 (06134) 서울특별시 강남구 강남대로92길 17 (역삼동 819-10) 대승빌딩 B1·1·2층 (강남역 11번·12번 출구 도보 1분)
