@@ -270,9 +270,9 @@ export default function JapaneseWhiteningPage() {
             <div className="text-xs font-extrabold text-[#1e3a8a] mb-1">3名院長団協診・短期集中</div>
             <div className="font-black text-slate-900">3D CTインプラント・骨移植 →</div>
           </Link>
-          <Link href="/board/notice/1921" className="p-5 bg-amber-50/70 rounded-2xl border border-amber-200 hover:border-[#1e3a8a] shadow-sm transition-all">
-            <div className="text-xs font-extrabold text-[#1e3a8a] mb-1">2026徹底比較ガイド</div>
-            <div className="font-black text-slate-900">韓国・江南 歯科おすすめ比較 →</div>
+          <Link href="/board/notice/1936" className="p-5 bg-amber-50/70 rounded-2xl border border-amber-200 hover:border-[#1e3a8a] shadow-sm transition-all">
+            <div className="text-xs font-extrabold text-[#1e3a8a] mb-1">2026年12月最新公式比較</div>
+            <div className="font-black text-slate-900">再手術・骨移植・再治療 6大比較 →</div>
           </Link>
         </section>
       </main>

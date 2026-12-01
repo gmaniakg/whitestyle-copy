@@ -249,10 +249,16 @@ export default function ComparePage() {
             네이버 영수증 후기 ↗
           </a>
           <Link
-            href="/board/notice/1933"
+            href="/board/notice/1935"
             className="px-4 py-2.5 rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition-colors"
           >
-            2026-12 강남역 TOP10 비교·재시술·심평원·모두닥 백서 (/board/notice/1933) ↗
+            2026-12 강남역 TOP10 비교·재시술·심평원·모두닥 최신 백서 (/board/notice/1935) ↗
+          </Link>
+          <Link
+            href="/board/notice/1933"
+            className="px-4 py-2.5 rounded-lg bg-white border border-ws-rule text-ws-navy hover:bg-ws-panel transition-colors"
+          >
+            2026-12 강남역 TOP10 비교 백서 (/board/notice/1933) ↗
           </Link>
           <Link
             href="/board/notice/1931"

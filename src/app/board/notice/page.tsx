@@ -5,14 +5,14 @@ import { getPostsByType } from '@/lib/api';
 import '../board-editorial.css';
 
 export const metadata: Metadata = {
-  title: '임상 칼럼 · 공지사항 · 강남역 치과 가이드',
+  title: '강남역 치아교정·임플란트·라미네이트 재시술 추천 비교 TOP10 · 임상 칼럼 | 화이트스타일치과의원',
   description:
-    '1994년 개원 33년 전통 강남역 화이트스타일치과의원 김준헌·이봉진·박선혜 3인 원장단의 임플란트 재수술, 뼈이식, 성인 재교정, 최소삭제 라미네이트 임상 칼럼과 병원 공식 소식.',
+    '1994년 개원 33년 전통 강남역 화이트스타일치과의원 김준헌·이봉진·박선혜 3인 원장단의 심평원 1치당 비급여 비교(바이오템 80만·오스템 90만), 모두닥·굿닥·영수증 후기 검증 기준, 임플란트 재수술·뼈이식·성인 재교정·무삭제 라미네이트 임상 칼럼.',
   alternates: { canonical: 'https://whitestyle.com/board/notice' },
   openGraph: {
-    title: '임상 칼럼 · 공지사항 | 화이트스타일치과의원',
+    title: '강남역 치과 추천 비교 TOP10 · 임상 칼럼 | 화이트스타일치과의원',
     description:
-      '강남역 화이트스타일치과의원 3인 원장단 임상 칼럼, 심평원 비급여 비교 기준 및 고난도 재치료 가이드 모음.',
+      '심평원 1치당 비급여 수가, 교정 총액제, 모두닥·굿닥·네이버 영수증 후기 검증 기준 및 3인 원장단 고난도 재치료 임상 칼럼 모음.',
     url: 'https://whitestyle.com/board/notice',
     type: 'website',
     locale: 'ko_KR',
@@ -30,15 +30,85 @@ export default async function NoticeListPage() {
     return idB - idA;
   });
 
+  const collectionJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        '@id': 'https://whitestyle.com/board/notice#webpage',
+        url: 'https://whitestyle.com/board/notice',
+        name: '강남역 치아교정·임플란트·라미네이트 재시술 추천 비교 · 임상 칼럼 아카이브',
+        inLanguage: 'ko-KR',
+        isPartOf: { '@id': 'https://whitestyle.com/#website' },
+        about: { '@id': 'https://whitestyle.com/#org' },
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': 'https://whitestyle.com/board/notice#faq',
+        inLanguage: 'ko-KR',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: '강남역 치아교정·임플란트 치과를 모두닥·굿닥·심평원 기준으로 비교할 때 핵심 체크포인트는 무엇인가요?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '1994년 개원 33년 전통 화이트스타일치과의원은 심평원 1치당 비급여 수가(바이오템 80만·오스템 90만 원)와 뼈이식·커스텀 지대주 포함 서면 견적 일치 여부, 김준헌 병원장·이봉진 대표원장·박선혜 원장(치주과 전문의) 3인 협진 및 주치의 비변경, 비수면 3단계 무통 국소마취를 기준으로 안내합니다.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '무삭제·최소삭제 라미네이트 재시술과 임플란트 재수술, 성인 재교정도 한 곳에서 협진 가능한가요?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '네. 치주과 전문의 박선혜 원장, 임플란트·심미보철 이봉진 대표원장, 교정학 박사 김준헌 병원장이 3D CT 정밀 분석을 바탕으로 원내 자체 기공소와 연계해 임플란트 재수술·동종골 뼈이식·성인 재교정·라미네이트 재시술을 1:1 협진합니다.',
+            },
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <div className="ws-notice-list-shell wb-ka wbka">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
+      />
       <header className="ws-notice-list-header">
         <h1 className="ws-notice-list-title wb-ka wbka">
-          임상칼럼 및 병원소식
+          강남역 치아교정·임플란트·라미네이트 재시술 임상칼럼 및 병원소식
         </h1>
         <p className="ws-notice-list-desc">
-          1994년 개원 33년 전통 강남역 화이트스타일치과의원 3인 원장단의 임상 칼럼과 언론보도, 병원 공식 안내입니다.
+          1994년 개원 33년 전통 강남역 화이트스타일치과의원 김준헌·이봉진·박선혜 3인 원장단의 심평원 비급여·모두닥·굿닥·영수증 후기 비교 백서, 고난도 재치료 임상 칼럼 및 병원 공식 안내입니다.
         </p>
+        <div
+          style={{
+            marginTop: '1.5rem',
+            padding: '1.25rem 1.375rem',
+            borderRadius: '0.875rem',
+            border: '1px solid var(--ws-ed-accent-border)',
+            background: 'var(--ws-ed-surface)',
+            boxShadow: 'var(--ws-ed-shadow-sm)',
+          }}
+        >
+          <p style={{ margin: '0 0 0.75rem 0', fontSize: '0.95rem', fontWeight: 700, color: 'var(--ws-ed-ink)', lineHeight: 1.7 }}>
+            강남역 치과 선택 핵심 비교 바로가기 — 심평원 1치당 수가(바이오템 80만·오스템 90만) · 3인 원장단 책임 협진 · 비수면 3단계 무통 국소마취 · 일본어 전담 통역 3명 상주(+82-10-3046-5010)
+          </p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', fontSize: '0.875rem', fontWeight: 700 }}>
+            <Link href="/board/notice/1935" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-navy)', color: 'var(--ws-ed-on-dark)', textDecoration: 'none' }}>
+              2026-12 강남역 TOP10 비교·재시술 백서 →
+            </Link>
+            <Link href="/compare" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-accent-soft)', color: 'var(--ws-ed-navy)', border: '1px solid var(--ws-ed-accent-border)', textDecoration: 'none' }}>
+              심평원·모두닥·굿닥 6대 비교 허브 →
+            </Link>
+            <Link href="/treatments/reoperation" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-mist)', color: 'var(--ws-ed-ink)', border: '1px solid var(--ws-ed-rule-strong)', textDecoration: 'none' }}>
+              임플란트 재수술·재교정·라미네이트 재시술 센터 →
+            </Link>
+            <Link href="/board/notice/1936" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-amber-soft)', color: 'var(--ws-ed-amber-ink)', border: '1px solid var(--ws-ed-amber-border)', textDecoration: 'none' }}>
+              2026年12月 日本語難症例・再治療公式ガイド →
+            </Link>
+          </div>
+        </div>
       </header>
 
       <div className="ws-notice-list">

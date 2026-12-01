@@ -325,8 +325,11 @@ export default function JapaneseLandingPage() {
               専任日本語通訳3名常駐（直通：<a href="tel:+82-10-3046-5010" className="text-[#1e3a8a] font-extrabold underline">+82-10-3046-5010</a> ／ LINE ID：whitestyle1）
             </span>
             <div className="flex flex-wrap gap-4">
-              <Link href="/board/notice/1934" className="text-[#1e3a8a] font-extrabold underline">
-                【2026年12月公式ガイド】インプラント再手術・骨移植・ラミネート再治療・再矯正・1DAY →
+              <Link href="/board/notice/1936" className="text-[#1e3a8a] font-extrabold underline">
+                【2026年12月最新比較】インプラント再手術・骨移植・ラミネート再治療・再矯正・1DAY →
+              </Link>
+              <Link href="/board/notice/1934" className="text-[#1e3a8a] font-bold underline">
+                12月公式ガイド(1934) →
               </Link>
               <Link href="/board/notice/1932" className="text-[#1e3a8a] font-bold underline">
                 11月末難症例比較(1932) →

@@ -1135,7 +1135,7 @@ home_editorial_sections = """
       <article class="ws-home-card wb-ka wbka">
         <h3 class="wb-ka wbka">임플란트 재수술 · 뼈이식 · 전체임플란트 · 재교정 · 최소삭제 재시술</h3>
         <p class="wb-ka wbka">치주과 전문의 박선혜 원장·이봉진 대표원장·교정학 박사 김준헌 병원장 3인 협진 고난도 재치료 기준과 심평원·모두닥·굿닥 비교표입니다.</p>
-        <a class="ws-home-link" href="/treatments/reoperation">고난도 재치료 센터 &rarr;</a> · <a class="ws-home-link" href="/board/notice/1933">2026-12 TOP10 비교 (/board/notice/1933) &rarr;</a> · <a class="ws-home-link" href="/board/notice/1931">11월 백서 (/board/notice/1931) &rarr;</a>
+        <a class="ws-home-link" href="/treatments/reoperation">고난도 재치료 센터 &rarr;</a> · <a class="ws-home-link" href="/board/notice/1935">2026-12 TOP10 비교 (/board/notice/1935) &rarr;</a> · <a class="ws-home-link" href="/board/notice/1933">백서 (/board/notice/1933) &rarr;</a>
       </article>
       <article class="ws-home-card wb-ka wbka">
         <h3 class="wb-ka wbka">임플란트 재수술 · 고난도 동종골 뼈이식</h3>
@@ -1160,7 +1160,7 @@ home_editorial_sections = """
       <article class="ws-home-card wb-ka wbka">
         <h3 class="wb-ka wbka">2026 일본어 추천 15選 비교 &amp; 치아 고민별 가이드</h3>
         <p class="wb-ka wbka">앞니 벌어짐 교정 vs 라미네이트, 어금니 임플란트 붓기 관리 및 일본어 전담 통역 3인 상주 2026 비교 기준입니다.</p>
-        <a class="ws-home-link" href="/board/notice/1934">2026年12月公式ガイド (/board/notice/1934) &rarr;</a> · <a class="ws-home-link" href="/board/notice/1932">難症例公式比較 (/board/notice/1932) &rarr;</a> · <a class="ws-home-link" href="/ja">日本語総合案内 &rarr;</a>
+        <a class="ws-home-link" href="/board/notice/1936">2026年12月最新比較 (/board/notice/1936) &rarr;</a> · <a class="ws-home-link" href="/board/notice/1934">12月公式ガイド (/board/notice/1934) &rarr;</a> · <a class="ws-home-link" href="/ja">日本語総合案内 &rarr;</a>
       </article>
     </div>
     <div class="ws-home-btns wb-ka wbka">
