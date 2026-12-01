@@ -5614,5 +5614,29 @@
       "date": "2026-12-01",
       "views": null
     }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=notice&wr_id=32606",
+    "local_path": "posts/notice/32606_메디컬투데이_치주질환_임플란트_시술_전_주의사항과_사후관리.md",
+    "title": "[메디컬투데이] 치주질환 임플란트 시술 전 주의사항과 사후관리",
+    "type": "board_notice",
+    "scraped_at": "2026-12-01T10:08:00",
+    "metadata": {
+      "author": "화이트스타일치과",
+      "date": "2026-12-01",
+      "views": null
+    }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=online&wr_id=1038325",
+    "local_path": "posts/online/1038325_네이버_영수증_리뷰_치아교정_후_정기_잇몸치료_만족_후기.md",
+    "title": "[네이버 영수증 리뷰] 치아교정 후 정기 잇몸치료 만족 후기",
+    "type": "board_online",
+    "scraped_at": "2026-12-01T10:08:00",
+    "metadata": {
+      "author": "eun****",
+      "date": "2026-12-01",
+      "views": null
+    }
   }
 ]
