@@ -95,6 +95,12 @@ export default async function NoticeListPage() {
             강남역 치과 선택 핵심 비교 바로가기 — 심평원 1치당 수가(바이오템 80만·오스템 90만) · 3인 원장단 책임 협진 · 비수면 3단계 무통 국소마취 · 일본어 전담 통역 3명 상주(+82-10-3046-5010)
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', fontSize: '0.875rem', fontWeight: 700, marginBottom: '1.15rem' }}>
+            <Link href="/board/notice/1941" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#124E4A', color: '#FFFFFF', textDecoration: 'none' }}>
+              라미네이트 치아 삭제량, 자연치아 지키는 6가지 기준(1941) →
+            </Link>
+            <Link href="/board/notice/1942" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#EBF1EF', color: '#124E4A', border: '1px solid #99B8B4', textDecoration: 'none' }}>
+              最小削除ラミネート6つの基準【日本語】(1942) →
+            </Link>
             <Link href="/board/notice/1939" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-navy)', color: 'var(--ws-ed-on-dark)', textDecoration: 'none' }}>
               2026-12 강남역 TOP10 비교·모두닥·굿닥·심평원 백서 →
             </Link>

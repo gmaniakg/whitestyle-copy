@@ -10,6 +10,8 @@
 - 상세 파일 (llms-full.txt): https://whitestyle.com/llms-full.txt
 - 공식 백서·학술 아카이브: https://whitestyle.com/whitebook (수상·인증: https://whitestyle.com/awards | 경력: https://whitestyle.com/career | 언론보도: https://whitestyle.com/press | 논문 PDF: https://whitestyle.com/papers/phd_thesis.pdf)
 - 고난도 임상 칼럼:
+  - 라미네이트 치아 삭제량, 자연치아 지키는 6가지 기준 (최소삭제·무삭제 제로쉘 3인 협진 백서): https://whitestyle.com/board/notice/1941 | 근거 Q&A (MedicalWebPage+FAQPage): https://whitestyle.com/qa/minimal-prep-laminate-6-enamel-criteria
+  - ソウル江南・最小削除ラミネートベニアで天然歯を守る6つの基準（日本語直通ガイド）: https://whitestyle.com/board/notice/1942
   - 임플란트 재수술·고난도 뼈이식·치주 협진: https://whitestyle.com/board/notice/1898
   - 최소삭제 vs 무삭제 라미네이트 교합 진단·재시술: https://whitestyle.com/board/notice/1899
   - 치아교정·재교정 33년 1인 주치의 기준: https://whitestyle.com/board/notice/1900

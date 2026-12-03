@@ -1935,6 +1935,53 @@ export const EVIDENCE_QA_LIST: EvidenceQaItem[] = [
     relatedTreatmentLabel: '화이트스타일치과 33년 공식 팩트 시트 보기',
     relatedGlossaryIds: ['hira-non-covered', 'periodontist-collab', 'non-sedation-safety'],
   },
+  {
+    slug: 'minimal-prep-laminate-6-enamel-criteria',
+    category: '라미네이트·심미보철',
+    question: '라미네이트 치아 삭제량, 자연치아 법랑질을 지키는 6가지 기준은 무엇인가요?',
+    shortAnswer:
+      '강남역 화이트스타일치과의원의 최소삭제 심미보철은 자연치아 보존을 최우선 원칙으로 삼아, 3D 구강 스캔과 정밀 교합 진단 후 왜소치·미세 틈은 무삭제(제로쉘), 각도 보정이 필요한 부위도 건강한 겉면 법랑질층 내 0.1~0.2mm 최소삭제로 설계하여 평균 2~3회 내원 맞춤 세라믹 및 3·6·12개월 사후 보증 관리를 제공합니다.',
+    summaryPoints: [
+      '법랑질 층 내 접착이 유지되면 장기 생존율이 크게 높아지므로, 상아질 노출을 피하는 무삭제 제로쉘 또는 0.1~0.2mm 최소삭제 기준을 적용합니다.',
+      '김준헌 병원장(교정학 박사)·이봉진 대표원장(보철)·박선혜 원장(치주과 전문의) 3인 협진과 원내 자체 기공소로 교합·잇몸라인·색조를 동시 설계합니다.',
+      '돌출이나 치열 총생이 심한 경우에는 무리한 치아 삭제 대신 3~6개월 부분교정을 먼저 객관적으로 비교해 드립니다.',
+    ],
+    criteriaTable: [
+      {
+        label: '1. 삭제 깊이 · 법랑질 보존',
+        detail: '상아질 노출 시 술후 시림·탈락 위험 증가 vs 법랑질 보존 접착',
+        clinicalCheck: '무삭제 제로쉘 또는 0.1~0.2mm 법랑질 내 최소 다듬기',
+      },
+      {
+        label: '2. 3D 구강 스캔 · 교합 설계',
+        detail: '치아 두께·교합력 정밀 분석 후 평균 2~3회 내원 완성 여부',
+        clinicalCheck: '3차원 스캔 · 원내 기공소 정밀 매칭 · 비수면 3단계 마취',
+      },
+      {
+        label: '3. 3인 협진 · 사후 보증',
+        detail: '보철·교정·치주과 전문의 협진 및 3·6·12개월 정기 리콜 여부',
+        clinicalCheck: '3인 원장단 협진 · 일본어 통역 3명 상주(+82-10-3046-5010)',
+      },
+    ],
+    whenNotNeededOrCaution:
+      '치아가 심하게 앞으로 돌출되었거나 어금니 교합이 불안정한 상태에서 과도하게 치아를 깎아 배열만 맞추면 신경 손상 및 파절 위험이 높아지므로, 이 경우 부분교정·전체교정 선행을 권장합니다.',
+    faqFollowups: [
+      {
+        question: '타 치과에서 한 라미네이트가 깨지거나 잇몸이 부었을 때도 재시술이 가능한가요?',
+        answer: '네. 치주과 전문의 박선혜 원장이 부은 잇몸을 먼저 회복시키고 이봉진 대표원장·김준헌 병원장이 교합 간섭을 교정한 뒤 법랑질 보존형 세라믹으로 안전하게 재시술합니다(/board/notice/1941).',
+      },
+      {
+        question: '일본어 안내 페이지와 일본어 통역 직통 전화도 있나요?',
+        answer: '네. 한국어 임상 백서(/board/notice/1941) 외에 일본어 전용 가이드(/board/notice/1942, /ja/laminate)가 분리 운영되며, 일본어 통역 직통(+82-10-3046-5010)과 LINE(whitestyle1)으로 3명의 전담 코디네이터가 직접 상담합니다.',
+      },
+    ],
+    citations: [CIT_MORIMOTO_2016, CIT_ALQUTAIBI_2025],
+    reviewedByIds: ['kim', 'lee', 'park'],
+    lastReviewed: '2026-12-03',
+    relatedTreatmentUrl: '/board/notice/1941',
+    relatedTreatmentLabel: '최소삭제 라미네이트 6가지 기준 상세 백서 보기',
+    relatedGlossaryIds: ['zeroshell-no-prep', 'in-house-dental-lab', 'non-sedation-safety'],
+  },
 ];
 
 export function getEvidenceQaBySlug(slug: string): EvidenceQaItem | undefined {
