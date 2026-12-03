@@ -94,9 +94,12 @@ export default async function NoticeListPage() {
           <p style={{ margin: '0 0 0.75rem 0', fontSize: '0.95rem', fontWeight: 700, color: 'var(--ws-ed-ink)', lineHeight: 1.7 }}>
             강남역 치과 선택 핵심 비교 바로가기 — 심평원 1치당 수가(바이오템 80만·오스템 90만) · 3인 원장단 책임 협진 · 비수면 3단계 무통 국소마취 · 일본어 전담 통역 3명 상주(+82-10-3046-5010)
           </p>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', fontSize: '0.875rem', fontWeight: 700 }}>
-            <Link href="/board/notice/1937" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-navy)', color: 'var(--ws-ed-on-dark)', textDecoration: 'none' }}>
-              2026-12 강남역 TOP10 비교·심평원·모두닥 최신 백서 →
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', fontSize: '0.875rem', fontWeight: 700, marginBottom: '1.15rem' }}>
+            <Link href="/board/notice/1939" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-navy)', color: 'var(--ws-ed-on-dark)', textDecoration: 'none' }}>
+              2026-12 강남역 TOP10 비교·모두닥·굿닥·심평원 백서 →
+            </Link>
+            <Link href="/board/notice/1937" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-accent-soft)', color: 'var(--ws-ed-navy)', border: '1px solid var(--ws-ed-accent-border)', textDecoration: 'none' }}>
+              라미네이트 재시술·재교정 비교 백서(1937) →
             </Link>
             <Link href="/compare" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-accent-soft)', color: 'var(--ws-ed-navy)', border: '1px solid var(--ws-ed-accent-border)', textDecoration: 'none' }}>
               심평원·모두닥·굿닥 6대 비교 허브 →
@@ -104,9 +107,45 @@ export default async function NoticeListPage() {
             <Link href="/treatments/reoperation" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-mist)', color: 'var(--ws-ed-ink)', border: '1px solid var(--ws-ed-rule-strong)', textDecoration: 'none' }}>
               임플란트 재수술·재교정·라미네이트 재시술 센터 →
             </Link>
-            <Link href="/board/notice/1938" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-amber-soft)', color: 'var(--ws-ed-amber-ink)', border: '1px solid var(--ws-ed-amber-border)', textDecoration: 'none' }}>
+            <Link href="/board/notice/1940" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-amber-soft)', color: 'var(--ws-ed-amber-ink)', border: '1px solid var(--ws-ed-amber-border)', textDecoration: 'none' }}>
               2026年12月 日本語難症例・再治療公式ガイド →
             </Link>
+          </div>
+          <div style={{ overflowX: 'auto' }}>
+            <table className="wb-ka wbka" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.84rem', background: '#ffffff', border: '1px solid var(--ws-ed-rule-strong)' }}>
+              <thead>
+                <tr style={{ background: 'var(--ws-ed-navy)', color: '#ffffff' }}>
+                  <th style={{ padding: '0.6rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)', textAlign: 'left', width: '24%' }}>비교 항목</th>
+                  <th style={{ padding: '0.6rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)', textAlign: 'left' }}>화이트스타일치과의원 33년 공식 기준 (2026-12)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)', fontWeight: 700, background: 'var(--ws-ed-mist)' }}>심평원 1치당 비급여 수가</td>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)' }}>바이오템 PFM·지르코니아 각 80만 원 / 오스템 PFM·지르코니아 각 90만 원 / 골드 140만·150만 원 (만 65세 건강보험 30% 평생 2개 원내 등록)</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)', fontWeight: 700, background: 'var(--ws-ed-mist)' }}>모두닥·굿닥·영수증 후기</td>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)' }}>모두닥(3940)·굿닥(43229)·네이버 플레이스(11533882) 실명 영수증 후기 기반 과잉진료 배제·사전 서면 견적 대조</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)', fontWeight: 700, background: 'var(--ws-ed-mist)' }}>치아교정 · 성인 재교정</td>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)' }}>서울대졸·단국대 외래교수·교정학 박사 김준헌 병원장 1:1 주치의 비변경 책임 진료 (인비절라인·설측·재교정 총액제 안내)</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)', fontWeight: 700, background: 'var(--ws-ed-mist)' }}>임플란트 재수술 · 뼈이식</td>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)' }}>이봉진 대표원장·박선혜 원장(보건복지부 인증 치주과 전문의)·김준헌 병원장 3인 협진 주위염 제거·동종골 GBR·무치악 전악 재건</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)', fontWeight: 700, background: 'var(--ws-ed-mist)' }}>무삭제·최소삭제 라미네이트</td>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)' }}>법랑질 보존 무삭제 제로쉘·0.1~0.2mm 최소삭제 이지화이트 및 타 병원 보철 변색·파절 재시술(원내 기공소 2~3회 내원)</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)', fontWeight: 700, background: 'var(--ws-ed-mist)' }}>비수면 3단계 마취 · 통역</td>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)' }}>수면마취 미시행(가글·표면·디지털 정압 3단계 국소마취), 강남역 11·12번 출구 도보 1분(강남대로92길 17), 일본어 통역 3명 상주(+82-10-3046-5010)</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </header>
