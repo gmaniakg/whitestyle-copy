@@ -1649,6 +1649,16 @@ print(f"Removed {_clone_removed} static splide clone slides.")
 new_html, _font_swaps = re.subn(r'(?:https?:)?//cdn\.myreal\.co\.kr/css/_mir/font/', '/fonts/_mir/', new_html)
 print(f"Rewrote {_font_swaps} legacy CDN font URLs to self-hosted /fonts/_mir/.")
 
+# 5-b3. 런타임에 자동 주입되던 스크립트가 HTML에 정적으로 저장되어 순서가 꼬이던 문제 제거
+#   - fbevents.js / signals config: 픽셀 기본 코드가 직접 불러오므로 정적 사본은 'fbq is not defined' 유발
+#   - kakao mapjsapi main: sdk.js(autoload=false)의 kakao.maps.load()가 불러오므로 정적 사본은 'maps' undefined 유발
+_static_injected_re = re.compile(
+    r'<script\b[^>]*\bsrc="(?:https?:)?//(?:connect\.facebook\.net/(?:signals/config/|en_US/fbevents\.js)|t1\.kakaocdn\.net/mapjsapi/js/main/)[^"]*"[^>]*>\s*</script>',
+    re.I,
+)
+new_html, _static_removed = _static_injected_re.subn('', new_html)
+print(f"Removed {_static_removed} statically-saved runtime script tags (FB pixel / Kakao map).")
+
 # -------------------------------------------------------------
 # 5-c. 모바일 하야니 버튼이 예약·전화·상담 버튼을 가리면 자동으로 비켜서는 보조 스크립트
 # -------------------------------------------------------------
