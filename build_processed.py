@@ -1617,6 +1617,47 @@ if not new_html.lstrip().upper().startswith('<!DOCTYPE'):
     new_html = '<!DOCTYPE html>\n' + new_html
 
 # -------------------------------------------------------------
+# 5-b. 슬라이더 정적 복제본 제거 (런타임 복제 슬라이드가 HTML에 저장되어
+#      인라인 스크립트 const 중복 선언 SyntaxError를 일으키던 문제 차단)
+# -------------------------------------------------------------
+def strip_static_splide_clones(html):
+    open_re = re.compile(r'<li\b[^>]*class="[^"]*\bsplide__slide--clone\b[^"]*"[^>]*>', re.I)
+    tag_re = re.compile(r'<(/?)li\b[^>]*>', re.I)
+    removed = 0
+    while True:
+        m = open_re.search(html)
+        if not m:
+            break
+        depth = 1
+        pos = m.end()
+        end = None
+        for t in tag_re.finditer(html, pos):
+            depth += -1 if t.group(1) else 1
+            if depth == 0:
+                end = t.end()
+                break
+        if end is None:
+            break
+        html = html[:m.start()] + html[end:]
+        removed += 1
+    return html, removed
+
+new_html, _clone_removed = strip_static_splide_clones(new_html)
+print(f"Removed {_clone_removed} static splide clone slides.")
+
+# -------------------------------------------------------------
+# 5-c. 모바일 하야니 버튼이 예약·전화·상담 버튼을 가리면 자동으로 비켜서는 보조 스크립트
+# -------------------------------------------------------------
+_cta_guard_path = r'E:\antigravity\marketing-ai\madeinreal_email_attachments\hwatapet-mobile-cta-guard.html'
+import os
+if os.path.exists(_cta_guard_path) and 'window.__hwataCtaGuard' not in new_html:
+    with open(_cta_guard_path, 'r', encoding='utf-8') as f:
+        _cta_guard_html = f.read()
+    if '</body>' in new_html:
+        new_html = new_html.replace('</body>', _cta_guard_html + '\n</body>', 1)
+        print("Injected mobile Hayani CTA guard.")
+
+# -------------------------------------------------------------
 # 6. Save Targets
 # -------------------------------------------------------------
 for p in ['e:/antigravity/whitestyle-copy/processed_page.html', 
