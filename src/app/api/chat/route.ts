@@ -34,6 +34,58 @@ function checkRateLimit(ip: string): boolean {
   return true;
 }
 
+// ── 경량 비용 보호 장치 (환자에게는 오류 대신 항상 안내 답변으로 응답) ──
+// IP별 일일 AI 호출 상한 · 같은 질문 반복 시 AI 미호출 · 서버 전체 일일 차단기 · 동일 첫 질문 답변 캐시
+const DAILY_WINDOW_MS = 24 * 60 * 60_000;
+const DAILY_IP_LLM_MAX = 60;
+const DAILY_GLOBAL_LLM_MAX = 4000;
+const REPEAT_WINDOW_MS = 10 * 60_000;
+const REPEAT_MAX = 2;
+const CACHE_TTL_MS = 60 * 60_000;
+
+const dailyIpStore = new Map<string, { count: number; resetAt: number }>();
+const repeatStore = new Map<string, { count: number; resetAt: number }>();
+const replyCache = new Map<string, { reply: string; model: string; resetAt: number }>();
+let globalDaily = { count: 0, resetAt: Date.now() + DAILY_WINDOW_MS };
+
+function pruneStore<T extends { resetAt: number }>(store: Map<string, T>, max = 3000) {
+  if (store.size <= max) return;
+  const now = Date.now();
+  for (const [k, v] of store.entries()) {
+    if (now > v.resetAt) store.delete(k);
+  }
+  let excess = store.size - max;
+  for (const k of store.keys()) {
+    if (excess-- <= 0) break;
+    store.delete(k);
+  }
+}
+
+function normalizeQuestion(text: string): string {
+  return text.toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '').slice(0, 300);
+}
+
+function consumeWindow(store: Map<string, { count: number; resetAt: number }>, key: string, windowMs: number, max: number): boolean {
+  pruneStore(store);
+  const now = Date.now();
+  const entry = store.get(key);
+  if (!entry || now > entry.resetAt) {
+    store.set(key, { count: 1, resetAt: now + windowMs });
+    return true;
+  }
+  if (entry.count >= max) return false;
+  entry.count += 1;
+  return true;
+}
+
+function consumeGlobalDaily(): boolean {
+  const now = Date.now();
+  if (now > globalDaily.resetAt) globalDaily = { count: 0, resetAt: now + DAILY_WINDOW_MS };
+  if (globalDaily.count >= DAILY_GLOBAL_LLM_MAX) return false;
+  globalDaily.count += 1;
+  return true;
+}
+
 const PERSONA_GUIDES_KO: Record<string, string> = {
   angel:
     "성격: '다정한 하야니'. 따뜻하고 다정하며 상대를 진심으로 아끼는 말투(~해요, ~거예요, 멍! 🐾). 작업에 지친 사용자의 마음을 먼저 토닥여주고 미소와 치아 건강을 다정하게 챙겨줍니다.",
@@ -267,16 +319,38 @@ export async function POST(req: NextRequest) {
     ];
 
     if (apiKey) {
+      const qKey = normalizeQuestion(userText);
+      const cacheKey = `${lang}|${persona}|${species}|${qKey}`;
+      const cached = qKey ? replyCache.get(cacheKey) : undefined;
+      if (cached && cached.resetAt > Date.now()) {
+        return NextResponse.json(
+          { ok: true, reply: cached.reply, content: cached.reply, text: cached.reply, model: cached.model, cached: true, persona, species, lang, timestamp: new Date().toISOString() },
+          { status: 200, headers: CORS_HEADERS }
+        );
+      }
+      const repeatOk = qKey ? consumeWindow(repeatStore, `${ip}|${qKey}`, REPEAT_WINDOW_MS, REPEAT_MAX) : true;
+      if (!repeatOk || !consumeWindow(dailyIpStore, ip, DAILY_WINDOW_MS, DAILY_IP_LLM_MAX) || !consumeGlobalDaily()) {
+        const limitedReply = buildSmartClinicalReply(userText, persona, species, lang);
+        return NextResponse.json(
+          { ok: true, reply: limitedReply, content: limitedReply, text: limitedReply, model: 'gemini-3.5-flash-lite', limited: true, persona, species, lang, timestamp: new Date().toISOString() },
+          { status: 200, headers: CORS_HEADERS }
+        );
+      }
+
       const fastResult = await callFastGemini({
         apiKey,
         systemText,
         contents,
         lang,
         temperature: 0.5,
-        maxOutputTokens: 1024,
+        maxOutputTokens: 512,
         timeoutMs: 4500,
       });
       if (fastResult?.text) {
+        if (qKey) {
+          pruneStore(replyCache);
+          replyCache.set(cacheKey, { reply: fastResult.text, model: fastResult.model, resetAt: Date.now() + CACHE_TTL_MS });
+        }
         return NextResponse.json(
           {
             ok: true,

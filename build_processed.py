@@ -1645,6 +1645,10 @@ def strip_static_splide_clones(html):
 new_html, _clone_removed = strip_static_splide_clones(new_html)
 print(f"Removed {_clone_removed} static splide clone slides.")
 
+# 5-b2. 옛 호스팅 CDN 글꼴은 CORS로 차단되므로 자체 호스팅 경로(/fonts/_mir/)로 교체
+new_html, _font_swaps = re.subn(r'(?:https?:)?//cdn\.myreal\.co\.kr/css/_mir/font/', '/fonts/_mir/', new_html)
+print(f"Rewrote {_font_swaps} legacy CDN font URLs to self-hosted /fonts/_mir/.")
+
 # -------------------------------------------------------------
 # 5-c. 모바일 하야니 버튼이 예약·전화·상담 버튼을 가리면 자동으로 비켜서는 보조 스크립트
 # -------------------------------------------------------------
