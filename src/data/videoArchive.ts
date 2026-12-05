@@ -36,6 +36,166 @@ export interface ClinicVisitVideo {
 
 export const CLINICAL_VIDEO_ARTICLES: ClinicalVideoArticle[] = [
   {
+    slug: 'ortho-extraction-profile-prediction-tip',
+    youtubeId: '9lhNhDQ8vAw',
+    isShort: true,
+    title: '치아교정 상담 전 꼭 물어볼 발치·입매 예측 팁 — 정밀 계측 & 3D CT 기준',
+    originalYoutubeTitle: '교정 상담 전 꼭 물어볼 발치·입매 예측 팁 | 강남역 화이트스타일치과 33년 전통 #Shorts',
+    category: '치아교정·주치의 기준',
+    uploadDate: '2026-12-06',
+    durationIso: 'PT42S',
+    summary:
+      '치아교정 상담 시 정면 치아 사진만 보고 발치 여부를 결정하면 예상과 다른 입매 변화가 생길 수 있습니다. 1994년 개원 33년 전통 강남역 화이트스타일치과의원 김준헌 병원장(서울대졸·교정학 박사)이 발치·비발치 측면 입매 정밀 계측 비교와 3D CT 잇몸뼈 두께 이중 점검 기준을 42초 핵심 해설로 정리했습니다.',
+    keyTakeaways: [
+      '정면 사진만 보지 말고 발치·비발치 시 옆모습 입매 변화를 정밀 계측 프로그램으로 사전 비교 확인하세요.',
+      '3D CT로 치아 뿌리 주변 잇몸뼈(치조골) 두께를 함께 측정해야 무리한 치아 이동과 잇몸 퇴축을 예방할 수 있습니다.',
+      '서울대졸·교정학 박사 김준헌 병원장이 진단부터 장치 부착, 사후 유지관리까지 주치의 변경 없이 1:1 전담 진료합니다.',
+    ],
+    chapters: [
+      { time: '00:00', label: '교정 상담 핵심 훅', note: '발치와 입매 변화가 걱정되는 예비환자가 놓치기 쉬운 기준' },
+      { time: '00:13', label: '측면 입매 정밀 계측 비교', note: '발치 vs 비발치 시 연조직·입매 변화를 숫자와 시뮬레이션으로 확인' },
+      { time: '00:25', label: '3D CT 잇몸뼈 두께 이중 점검', note: '치주과 전문의 협진 기반 안전 이동 범위 확인' },
+    ],
+    qas: [
+      {
+        question: '치아교정 상담 때 정면 사진 말고 꼭 확인해야 할 것은 무엇인가요?',
+        answer: '발치했을 때와 비발치로 진행했을 때의 측면 입매 변화 예측 계측 자료와, 3D CT상 치아 뿌리 주변 잇몸뼈 두께를 함께 확인해야 불필요한 발치나 옥니·잇몸 내려앉음을 예방할 수 있습니다.',
+      },
+      {
+        question: '발치밖에 답이 없다는 말을 들었는데 비발치 가능성도 비교해 볼 수 있나요?',
+        answer: '네. 정밀 계측 시뮬레이션과 3D CT 치조골 두께 분석을 병행하면 본인 골격 조건에서 안전한 비발치·미니스크류·부분교정 대안을 객관적으로 비교 검토할 수 있습니다.',
+      },
+      {
+        question: '교정 중 담당 원장님이 바뀌지는 않나요?',
+        answer: '화이트스타일치과의원은 1994년 개원 이래 33년 전통으로 교정학 박사 김준헌 병원장이 초기 정밀 진단부터 매월 진료와 사후 유지관리까지 1:1로 직접 책임 진료합니다.',
+      },
+    ],
+    reviewedByIds: ['kim', 'park'],
+    relatedQaSlugs: ['adult-re-orthodontics-relapse-okni', 'orthodontics-total-fee-checklist'],
+    relatedTreatmentUrl: '/treatments/orthodontics',
+    relatedTreatmentLabel: '1:1 치아교정 시스템 보기',
+  },
+  {
+    slug: 'minimal-prep-laminate-enamel-mockup-tip',
+    youtubeId: 'R3l-J0xNv4g',
+    isShort: true,
+    title: '라미네이트 상담 전 꼭 확인할 법랑질 보존 · 임시 목업 체크 기준',
+    originalYoutubeTitle: '라미네이트 상담 전 꼭 확인할 법랑질 보존·임시 목업 팁 | 강남역 화이트스타일치과 #Shorts',
+    category: '임상 철학 · 방송 보도',
+    uploadDate: '2026-12-06',
+    durationIso: 'PT42S',
+    summary:
+      '앞니 라미네이트에서 부자연스러운 두께와 치아 시림을 피하려면 자연치아의 가장 단단한 바깥층인 법랑질을 보존하는 최소삭제 설계와, 최종 부착 전 임시 형태(목업)로 웃는 모습과 발음을 먼저 확인하는 과정이 필수입니다.',
+    keyTakeaways: [
+      '자연치아 법랑질 층을 보존해야 세라믹 접착력이 유지되고 시림 부담이 줄어듭니다.',
+      '최종 세라믹 부착 전 임시 형태(목업)로 자연광 아래 웃는 모습과 발음을 미리 확인하세요.',
+      '교합 간격 0.3mm 단위 정밀 분석으로 두껍거나 튀어나오지 않는 얇은 맞춤형 비율을 설계합니다.',
+    ],
+    chapters: [
+      { time: '00:00', label: '치아 삭제 걱정 줄이는 기준', note: '라미네이트 상담 전 반드시 확인할 자연치 보존 원칙' },
+      { time: '00:13', label: '법랑질 보존 & 임시 목업 확인', note: '최종 부착 전 실제 미소와 발음을 직접 검증하는 단계' },
+      { time: '00:25', label: '정밀 교합 간격 0.3mm 설계', note: '자연스러운 투과광과 얇은 세라믹 비율 완성' },
+    ],
+    qas: [
+      {
+        question: '라미네이트 상담 시 무삭제라는 말 외에 무엇을 확인해야 하나요?',
+        answer: '내 치아 법랑질을 얼마나 보존할 수 있는지, 최종 부착 전에 임시 형태(목업)로 웃는 모습·입술선·발음을 직접 확인할 수 있는지, 그리고 앞니 교합 간격을 정밀 측정하는지 확인해야 합니다.',
+      },
+      {
+        question: '치아가 벌어졌는데 많이 깎지 않고도 자연스럽게 되나요?',
+        answer: '자연치아 보존을 최우선으로 삼아, 필요 시 단기 부분교정과 무삭제·최소삭제 세라믹을 협진 조합해 치아 삭제량을 최소화합니다.',
+      },
+      {
+        question: '보철 완료 후 사후 관리는 어떻게 이루어지나요?',
+        answer: '3·6·12개월 정기 리콜에서 미세 교합 변화와 잇몸 경계 건강을 치주과 전문의 협진으로 체계적으로 점검합니다.',
+      },
+    ],
+    reviewedByIds: ['kim', 'lee', 'park'],
+    relatedQaSlugs: ['laminate-pulp-safety-minimal-prep', 'how-to-avoid-factory-dental-clinic-gangnam'],
+    relatedTreatmentUrl: '/treatments/aesthetic',
+    relatedTreatmentLabel: '최소삭제 심미보철 안내 보기',
+  },
+  {
+    slug: 'implant-3step-gentle-anesthesia-tip',
+    youtubeId: '6mzmoQuCpYI',
+    isShort: true,
+    title: '치과 공포증 있다면 꼭 확인할 3단계 통증 완화 임플란트 선택 기준',
+    originalYoutubeTitle: '치과 공포증 있다면 꼭 확인할 3단계 통증 완화 임플란트 팁 | 강남역 화이트스타일치과 #Shorts',
+    category: '3인 협진 · 병원 소개',
+    uploadDate: '2026-12-06',
+    durationIso: 'PT42S',
+    summary:
+      '치과 마취가 아픈 주된 원인은 바늘 자체보다 마취액의 차가운 온도와 급격한 주입 압력입니다. 수면마취 없이 안전하게 통증 부담을 줄이는 3단계 통증 완화 마취 시스템과 3D CT·치주과 전문의 포함 3인 원장단 협진 기준을 안내합니다.',
+    keyTakeaways: [
+      '주사 전 잇몸 표면 도포 마취부터 마취액 온도와 압력을 제어하는 3단계 통증 완화 시스템을 확인하세요.',
+      '3D CT 정밀 진단으로 신경관과 잔존 잇몸뼈를 사전에 분석해 수술 시간과 붓기 부담을 줄입니다.',
+      '보건복지부 인증 치주과 전문의 박선혜 원장을 포함한 3인 원장단 협진으로 임플란트 주위염까지 예방합니다.',
+    ],
+    chapters: [
+      { time: '00:00', label: '임플란트 통증 공포 해소 기준', note: '마취 따끔함과 수술 불안을 줄이는 실질적 확인 포인트' },
+      { time: '00:13', label: '3단계 통증 완화 마취 시스템', note: '표면 마취·온도 조절·저속 정압 주입 원리' },
+      { time: '00:25', label: '3D CT & 3인 원장단 협진', note: '치주과 전문의 협진 기반 잇몸 부담 최소화' },
+    ],
+    qas: [
+      {
+        question: '치과 마취 주사가 덜 아프게 하는 구체적인 방법은 무엇인가요?',
+        answer: '가글 및 잇몸 표면 도포 마취로 1차 감각을 둔화시킨 뒤, 체온에 맞춘 마취액을 디지털 무통 마취기로 일정하고 느린 압력으로 주입하는 3단계 통증 완화 시스템을 적용합니다.',
+      },
+      {
+        question: '수면마취 없이도 임플란트 수술이 편안한가요?',
+        answer: '네. 의식 소실과 호흡 억제 위험이 있는 수면마취 대신 안전한 3단계 국소 통증 완화 마취와 3D CT 모의 식립으로 수술 시간을 단축해 편안하게 진행합니다.',
+      },
+      {
+        question: '임플란트 수술 후 잇몸 관리는 누가 담당하나요?',
+        answer: '김준헌 병원장·이봉진 대표원장·보건복지부 인증 치주과 전문의 박선혜 원장 3인 협진 체계로 식립부터 3·6·12개월 정기 리콜까지 체계적으로 관리합니다.',
+      },
+    ],
+    reviewedByIds: ['lee', 'park', 'kim'],
+    relatedQaSlugs: ['periodontist-implant-recall-3-6-12', 'gangnam-dental-implant-price-comparison'],
+    relatedTreatmentUrl: '/treatments/implant',
+    relatedTreatmentLabel: '3D CT 임플란트 협진 보기',
+  },
+  {
+    slug: 'gangnam-dental-japanese-coordinators-tip',
+    youtubeId: 'g9BXyzfslKM',
+    isShort: true,
+    title: '韓国・江南の歯科選び、渡韓前に確認すべき日本語専任通訳3名常駐のコツ',
+    originalYoutubeTitle: '韓国・江南の歯科選び、渡韓前に必ず確認すべき日本語通訳3名常駐のコツ | ホワイトスタイル歯科 #Shorts',
+    category: '3인 협진 · 병원 소개',
+    uploadDate: '2026-12-06',
+    durationIso: 'PT52S',
+    summary:
+      '韓国・ソウル江南でホワイトニングやラミネートベニア・歯科矯正を検討中の日本人患者様へ。外部の単発通訳ではなく、院内に日本語専任通訳スタッフ3名が常駐し、渡韓前から直通電話(+82-10-3046-5010)とLINE(whitestyle1)で写真2枚による事前相談ができるクリニック選びの基準を解説します。',
+    keyTakeaways: [
+      '外部通訳ではなく日本語専任通訳スタッフ3名が常駐し、受付から3D CT説明・帰国後フォローまで一貫対応します。',
+      '渡韓前に正面・横顔の2枚の写真をLINE(whitestyle1)で送ることで、2泊3日の旅行日程に合う診療計画を事前案内します。',
+      '江南駅11・12番出口から徒歩1分（創業33年・3名院長協診）の好立地で旅行スケジュールと両立できます。',
+    ],
+    chapters: [
+      { time: '00:00', label: '渡韓前の韓国歯科選びフック', note: '言葉のすれ違いや現地での予定変更を防ぐ重要基準' },
+      { time: '00:16', label: '日本語専任通訳3名常駐＆直通相談', note: '直通電話 +82-10-3046-5010 と LINE whitestyle1 事前確認' },
+      { time: '00:31', label: '事前写真2枚で2泊3日最適化', note: '江南駅徒歩1分のスムーズな動線と創業33年・3名院長協診' },
+    ],
+    qas: [
+      {
+        question: '韓国・江南の歯科を予約する前に日本語対応で必ず確認すべき点は？',
+        answer: '外部の単発通訳ではなく、院内に日本語専任の医療通訳スタッフが常駐しているか、渡韓前から日本語直通電話(+82-10-3046-5010)やLINE(whitestyle1)で治療期間と費用の目安を直接相談できるかを確認するのが重要です。',
+      },
+      {
+        question: '2泊3日の短い韓国旅行でも施術や相談は可能ですか？',
+        answer: 'はい。事前にLINEで正面と横顔の2枚の写真と滞在日程を共有いただければ、1DAYホワイトニングや審美相談など滞在期間に合わせた無理のないスケジュールをご案内いたします。',
+      },
+      {
+        question: 'クリニックのアクセスと日本語直通連絡先を教えてください。',
+        answer: 'ソウル特別市江南区江南大路92ギル17 デスンビル B1・1・2階（江南駅11・12番出口から徒歩1分）です。日本語通訳スタッフ直通電話は +82-10-3046-5010、LINE IDは whitestyle1 です。',
+      },
+    ],
+    reviewedByIds: ['kim', 'lee', 'park'],
+    relatedQaSlugs: ['gangnam-ortho-implant-visit-schedule-short-stay'],
+    relatedTreatmentUrl: '/ja',
+    relatedTreatmentLabel: '日本語専用ご案内ページを見る',
+  },
+  {
     slug: 'ortho-same-doctor-4-criteria',
     youtubeId: 'TNPXaWazP5c',
     isShort: true,
