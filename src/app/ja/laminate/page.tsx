@@ -28,6 +28,8 @@ export default function JapaneseLaminatePage() {
         url: 'https://whitestyle.com/ja/laminate',
         name: 'ソウル江南 ホワイトスタイル歯科 無削除・最小削除ラミネートベニア＆他院再治療案内',
         inLanguage: 'ja',
+        lastReviewed: '2026-12-05',
+        dateModified: '2026-12-05',
         specialty: 'Prosthodontics',
         description:
           'ソウル江南駅ホワイトスタイル歯科医院の無削除・最小削除ラミネートベニアは、天然歯のエナメル質保存を最優先原則とし、保健福祉部認証 歯周科専門医・優秀補綴歯科医師の朴宣恵院長をはじめ3名院長団の精密咬合・歯肉ライン協診により、無削除（ゼロシェル）または0.1〜0.2mm最小削除でのオーダーメイドセラミック設計と他院ラミネート再治療・保証管理を提供します。',

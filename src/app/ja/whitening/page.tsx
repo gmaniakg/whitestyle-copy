@@ -28,6 +28,8 @@ export default function JapaneseWhiteningPage() {
         url: 'https://whitestyle.com/ja/whitening',
         name: 'ソウル江南 ホワイトスタイル歯科 1DAYオフィスホワイトニング＆スケーリング公式案内',
         inLanguage: 'ja',
+        lastReviewed: '2026-12-05',
+        dateModified: '2026-12-05',
         specialty: 'Dentistry',
         description:
           '1994年開院・創業33年のソウル江南駅ホワイトスタイル歯科医院の1DAYオフィスホワイトニングは、1回の来院（約60分）でパノラマ検診、スケーリング、歯肉保護、KFDA承認薬剤による3回連続光照射まで完結する短期渡韓対応プログラムです。',

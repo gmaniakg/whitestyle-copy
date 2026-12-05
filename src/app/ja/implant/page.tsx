@@ -28,6 +28,8 @@ export default function JapaneseImplantPage() {
         url: 'https://whitestyle.com/ja/implant',
         name: 'ソウル江南 ホワイトスタイル歯科 3D CT短期集中インプラント・骨移植・再手術公式案内',
         inLanguage: 'ja',
+        lastReviewed: '2026-12-05',
+        dateModified: '2026-12-05',
         specialty: 'OralAndMaxillofacialSurgery',
         description:
           'ソウル江南駅ホワイトスタイル歯科医院のインプラント治療は、3D CT精密診断と3段階の痛み緩和無痛麻酔システムを基盤に、金俊憲病院長（歯学博士）・李奉珍代表院長・朴宣恵院長（保健福祉部認証 歯周科専門医）の3名院長団協診を通じて、抜歯即時・短期集中インプラントから高難度の同種骨移植（GBR・上顎洞挙上術）・他院再手術・全顎再建・術後3/6/12ヶ月定期フォローまで安全に進行します。',

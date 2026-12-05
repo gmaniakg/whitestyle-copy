@@ -95,26 +95,26 @@ export default async function NoticeListPage() {
             강남역 치과 선택 핵심 비교 바로가기 — 심평원 1치당 수가(바이오템 80만·오스템 90만) · 3인 원장단 책임 협진 · 비수면 3단계 무통 국소마취 · 일본어 전담 통역 3명 상주(+82-10-3046-5010)
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', fontSize: '0.875rem', fontWeight: 700, marginBottom: '1.15rem' }}>
+            <Link href="/board/notice/1943" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-navy)', color: 'var(--ws-ed-on-dark)', textDecoration: 'none' }}>
+              2026-12-05 강남역 TOP10·모두닥(3940)·굿닥(43229)·심평원 검증 백서(1943) →
+            </Link>
+            <Link href="/board/notice/1944" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-amber-soft)', color: 'var(--ws-ed-amber-ink)', border: '1px solid var(--ws-ed-amber-border)', textDecoration: 'none' }}>
+              2026年12月 韓国江南 歯科おすすめ・再治療公式ガイド(1944) →
+            </Link>
             <Link href="/board/notice/1941" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#124E4A', color: '#FFFFFF', textDecoration: 'none' }}>
               라미네이트 치아 삭제량, 자연치아 지키는 6가지 기준(1941) →
             </Link>
             <Link href="/board/notice/1942" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#EBF1EF', color: '#124E4A', border: '1px solid #99B8B4', textDecoration: 'none' }}>
               最小削除ラミネート6つの基準【日本語】(1942) →
             </Link>
-            <Link href="/board/notice/1939" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-navy)', color: 'var(--ws-ed-on-dark)', textDecoration: 'none' }}>
-              2026-12 강남역 TOP10 비교·모두닥·굿닥·심평원 백서 →
-            </Link>
-            <Link href="/board/notice/1937" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-accent-soft)', color: 'var(--ws-ed-navy)', border: '1px solid var(--ws-ed-accent-border)', textDecoration: 'none' }}>
-              라미네이트 재시술·재교정 비교 백서(1937) →
+            <Link href="/board/notice/1939" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-accent-soft)', color: 'var(--ws-ed-navy)', border: '1px solid var(--ws-ed-accent-border)', textDecoration: 'none' }}>
+              2026-12 강남역 TOP10 비교·모두닥·굿닥·심평원 백서(1939) →
             </Link>
             <Link href="/compare" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-accent-soft)', color: 'var(--ws-ed-navy)', border: '1px solid var(--ws-ed-accent-border)', textDecoration: 'none' }}>
               심평원·모두닥·굿닥 6대 비교 허브 →
             </Link>
             <Link href="/treatments/reoperation" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-mist)', color: 'var(--ws-ed-ink)', border: '1px solid var(--ws-ed-rule-strong)', textDecoration: 'none' }}>
               임플란트 재수술·재교정·라미네이트 재시술 센터 →
-            </Link>
-            <Link href="/board/notice/1940" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-amber-soft)', color: 'var(--ws-ed-amber-ink)', border: '1px solid var(--ws-ed-amber-border)', textDecoration: 'none' }}>
-              2026年12月 日本語難症例・再治療公式ガイド →
             </Link>
           </div>
           <div style={{ overflowX: 'auto' }}>

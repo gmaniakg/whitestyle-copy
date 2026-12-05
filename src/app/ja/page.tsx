@@ -14,6 +14,8 @@ export default function JapaneseLandingPage() {
         name: 'ホワイトスタイル歯科医院（WhiteStyle Dental Clinic / ホワイトスタイル歯科）江南公式日本語案内｜口コミ・矯正・インプラント',
         url: 'https://whitestyle.com/ja',
         inLanguage: 'ja',
+        lastReviewed: '2026-12-05',
+        dateModified: '2026-12-05',
         specialty: 'Dentistry',
         description:
           '1994年開院・創業33年。日本人患者様のご予約が毎年30％以上増加し、日本人専用公式相談センター（日本語通訳3名常駐・直通 +82-10-3046-5010）を拡充。1DAYオフィスホワイトニング、無削除・最小削除ラミネート、月々の調整料・保定装置代・診断費込みのトータルフィー歯列矯正、3D CT短期集中インプラントをご案内します。',
@@ -325,7 +327,13 @@ export default function JapaneseLandingPage() {
               専任日本語通訳3名常駐（直通：<a href="tel:+82-10-3046-5010" className="text-[#1e3a8a] font-extrabold underline">+82-10-3046-5010</a> ／ LINE ID：whitestyle1）
             </span>
             <div className="flex flex-wrap gap-4">
-              <Link href="/board/notice/1940" className="text-[#1e3a8a] font-extrabold underline">
+              <Link href="/board/notice/1944" className="text-[#1e3a8a] font-extrabold underline">
+                【2026年12月最新】韓国・江南 歯科おすすめ比較・1DAY・再治療(1944) →
+              </Link>
+              <Link href="/board/notice/1942" className="text-[#1e3a8a] font-bold underline">
+                最小削除ラミネート6大基準(1942) →
+              </Link>
+              <Link href="/board/notice/1940" className="text-[#1e3a8a] font-bold underline">
                 【2026年12月最新基準】インプラント再手術・骨移植・ラミネート再治療・再矯正・1DAY →
               </Link>
               <Link href="/board/notice/1938" className="text-[#1e3a8a] font-bold underline">

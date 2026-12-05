@@ -28,6 +28,8 @@ export default function JapaneseOrthodonticsPage() {
         url: 'https://whitestyle.com/ja/orthodontics',
         name: 'ソウル江南 ホワイトスタイル歯科 歯列矯正・インビザライン・トータルフィー総額制公式案内',
         inLanguage: 'ja',
+        lastReviewed: '2026-12-05',
+        dateModified: '2026-12-05',
         specialty: 'Orthodontics',
         description:
           'ソウル江南駅ホワイトスタイル歯科医院の歯列矯正は、1994年開院（創業33年）以来、ソウル大学校歯科大学卒・檀国大外来教授・矯正学博士の金俊憲（キム・ジュンホン）病院長が、3D CT・Quick-Ceph精密診断から装置装着、毎月の調整、保定管理まで主治医変更なしで1対1で直接担当し、月々の調整料・保定装置費・精密診断費を含む明朗なトータルフィー制度（総額制）を採用しています。',
