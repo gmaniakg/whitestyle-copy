@@ -5782,5 +5782,29 @@
       "author": "ホワイトスタイル歯科医院 (WhiteStyle Dental Clinic)",
       "category": "Clinical Column Board"
     }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=notice&wr_id=32608",
+    "local_path": "posts/notice/32608_메디컬투데이_치주질환_임플란트_3D_CT_진단과_주의사항.md",
+    "title": "[메디컬투데이] 치주질환 임플란트 3D CT 진단과 주의사항",
+    "type": "board_notice",
+    "scraped_at": "2026-12-05T10:11:00+09:00",
+    "metadata": {
+      "author": "화이트스타일치과",
+      "date": "2026-12-05",
+      "views": null
+    }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=online&wr_id=1038327",
+    "local_path": "posts/online/1038327_네이버_영수증_리뷰_친절하고_상세한_설명과_안심_진료_후기.md",
+    "title": "[네이버 영수증 리뷰] 친절하고 상세한 설명과 안심 진료 후기",
+    "type": "board_online",
+    "scraped_at": "2026-12-05T10:11:00+09:00",
+    "metadata": {
+      "author": "hi****",
+      "date": "2026-12-05",
+      "views": null
+    }
   }
 ]
