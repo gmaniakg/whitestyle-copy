@@ -3,12 +3,12 @@ import Link from 'next/link';
 import ClinicalSummarySection from '@/components/ClinicalSummarySection';
 
 export const metadata: Metadata = {
-  title: '강남역 치아교정 재교정 · 옥니·재발 복원 · 주치의 1:1 전담 | 화이트스타일치과의원',
+  title: '강남역 치아교정 재교정 · 옥니·재발 복원 · 전담의 1:3 책임 진료 | 화이트스타일치과의원',
   description:
-    '1994년 개원 33년 전통 강남역 화이트스타일치과의원 성인 재교정 안내. 서울대졸·단국대 외래교수·교정학 박사 김준헌 병원장이 유지장치 탈락 재발·발치 후 옥니·어금니 교합 붕괴를 3D CT·Quick-Ceph 계측과 치주과 전문의 협진으로 주치의 변경 없이 1:1 재교정합니다.',
+    '1994년 개원 33년 전통 강남역 화이트스타일치과의원 성인 재교정 안내. 서울대졸·단국대 외래교수·교정학 박사 김준헌 병원장 이하 3명의 전담의가 유지장치 탈락 재발·발치 후 옥니·어금니 교합 붕괴를 3D CT·Quick-Ceph 계측과 치주과 전문의 협진으로 주치의 변경 없이 1:3으로 재교정합니다.',
   alternates: { canonical: 'https://whitestyle.com/treatments/orthodontics/recorrection' },
   openGraph: {
-    title: '강남역 치아교정 재교정 · 옥니 복원 · 1:1 주치의 | 화이트스타일치과의원',
+    title: '강남역 치아교정 재교정 · 옥니 복원 · 1:3 전담의 | 화이트스타일치과의원',
     description:
       '과거 교정 후 재발·옥니·블랙트라이앵글이 고민될 때 3D CT 치근·골폭 분석과 치주과 전문의 협진으로 안전하게 진행하는 성인 재교정.',
     url: 'https://whitestyle.com/treatments/orthodontics/recorrection',
@@ -57,9 +57,9 @@ export default function OrthodonticsRecorrectionPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <ClinicalSummarySection
-        categoryBadge="교정학 박사 1:1 전담 · 치주과 전문의 협진 재교정"
+        categoryBadge="교정학 박사 1:3 전담 · 치주과 전문의 협진 재교정"
         title="강남역 치아교정 재교정 · 옥니·재발 복원 33년 주치의 책임 진료"
-        leadSentence="강남역 화이트스타일치과의원의 성인 치아교정 재교정은 1994년 개원(33년 전통) 이래 서울대졸 · 단국대 외래교수 · 교정학 박사 김준헌 병원장이 초기 3D CT · Quick-Ceph 정밀 진단부터 장치 부착, 매월 조절, 고정식·가철식 이중 유지관리까지 주치의 변경 없이 1:1로 직접 진료하며, 박선혜 원장(보건복지부 인증 치주과 전문의)과의 협진으로 성인 잇몸뼈 안전까지 함께 지킵니다."
+        leadSentence="강남역 화이트스타일치과의원의 성인 치아교정 재교정은 1994년 개원(33년 전통) 이래 서울대졸 · 단국대 외래교수 · 교정학 박사 김준헌 병원장 이하 3명의 전담의가 초기 3D CT · Quick-Ceph 정밀 진단부터 장치 부착, 매월 조절, 고정식·가철식 이중 유지관리까지 주치의 변경 없이 1:3으로 직접 책임 진료하며, 박선혜 원장(보건복지부 인증 치주과 전문의)과의 협진으로 성인 잇몸뼈 안전까지 함께 지킵니다."
         summaryBullets={[
           '이미 한 번 교정을 경험한 치아는 치근(뿌리) 길이와 잇몸뼈 두께가 줄어 있을 수 있어, 재교정 전 반드시 3D CT로 치조골 한계를 먼저 정밀 계측합니다.',
           '유지장치 탈락 재발·돌출 재발·발치 후 옥니·어금니 교합 붕괴까지 원인에 맞춰 인비절라인·설측교정·클리피씨·3~6개월 부분 재교정 중 가장 안전한 방식을 선택합니다.',
@@ -69,7 +69,7 @@ export default function OrthodonticsRecorrectionPage() {
         comparisonRows={[
           {
             item: '주치의 연속성 (33년 한 자리)',
-            whitestyle: '서울대졸·교정학 박사 김준헌 병원장이 진단부터 재교정 완료·유지까지 주치의 변경 없이 1:1 전담',
+            whitestyle: '서울대졸·교정학 박사 김준헌 병원장 이하 3명의 전담의가 진단부터 재교정 완료·유지까지 주치의 변경 없이 1:3 전담',
             general: '페이닥터 교체 시 기존 치료 계획 연속성 저하 우려',
           },
           {

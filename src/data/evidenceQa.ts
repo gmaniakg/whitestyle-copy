@@ -722,7 +722,7 @@ export const EVIDENCE_QA_LIST: EvidenceQaItem[] = [
     faqFollowups: [
       {
         question: '재교정 기간 중 또 담당 의사가 바뀔까 봐 걱정됩니다.',
-        answer: '김준헌 병원장(서울대졸·단국대 외래교수·치과교정학 박사)이 1994년 개원 이래 33년간 한 자리에서 진단부터 월 치료, 유지관리까지 페이닥터 교체 없이 1:1로 직접 진료합니다.',
+        answer: '김준헌 병원장(서울대졸·단국대 외래교수·치과교정학 박사) 이하 3명의 전담의가 1994년 개원 이래 33년간 한 자리에서 진단부터 월 치료, 유지관리까지 페이닥터 교체 없이 1:3으로 직접 책임 진료합니다.',
       },
       {
         question: '인비절라인 투명교정으로도 옥니나 재교정이 가능한가요?',
@@ -788,7 +788,7 @@ export const EVIDENCE_QA_LIST: EvidenceQaItem[] = [
     reviewedByIds: ['kim'],
     lastReviewed: '2026-11-20',
     relatedTreatmentUrl: '/treatments/orthodontics',
-    relatedTreatmentLabel: '1:1 책임 치아교정 시스템 보기',
+    relatedTreatmentLabel: '1:3 책임 치아교정 시스템 보기',
     relatedGlossaryIds: ['total-fee-ortho', 'quick-ceph-3dct'],
   },
   {
@@ -1549,14 +1549,14 @@ export const EVIDENCE_QA_LIST: EvidenceQaItem[] = [
       },
       {
         question: '중간에 담당 의사가 바뀌는 치과에서 치근 흡수 위험이 더 높아질 수 있나요?',
-        answer: '장기 교정 중 주치의가 교체되면 이전 힘 적용 방향과 치근 변화 이력의 연속성이 끊기기 쉽습니다. 본원은 교정학 박사 김준헌 병원장이 처음부터 끝까지 1:1 전담합니다.',
+        answer: '장기 교정 중 주치의가 교체되면 이전 힘 적용 방향과 치근 변화 이력의 연속성이 끊기기 쉽습니다. 본원은 교정학 박사 김준헌 병원장 이하 3명의 전담의가 처음부터 끝까지 1:3으로 직접 책임 진료합니다.',
       },
     ],
     citations: [CIT_ROOT_RESORPTION_2021, CIT_FIXED_RESORPTION_2022, CIT_ALIGNER_RESORPTION_2019],
     reviewedByIds: ['kim', 'park'],
     lastReviewed: '2026-11-20',
     relatedTreatmentUrl: '/treatments/orthodontics',
-    relatedTreatmentLabel: '1:1 교정학 박사 정밀 교정시스템 보기',
+    relatedTreatmentLabel: '1:3 교정학 박사 정밀 교정시스템 보기',
     relatedGlossaryIds: ['root-resorption', 'quick-ceph-3dct', 're-orthodontics'],
   },
   {

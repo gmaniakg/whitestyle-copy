@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: '의료진 소개 · 김준헌·이봉진·박선혜 3인 원장단 협진 | 화이트스타일치과의원',
     description:
-      '교정·임플란트·치주과 전문의 3인 원장단 상세 약력과 주치의 변경 없는 1:1 책임 협진 시스템 안내.',
+      '교정·임플란트·치주과 전문의 3인 원장단 상세 약력과 주치의 변경 없는 1:3 책임 협진 시스템 안내.',
     url: 'https://whitestyle.com/about/doctors',
     type: 'website',
     locale: 'ko_KR',

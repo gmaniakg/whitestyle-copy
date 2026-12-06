@@ -60,7 +60,7 @@ export default async function NoticeListPage() {
             name: '무삭제·최소삭제 라미네이트 재시술과 임플란트 재수술, 성인 재교정도 한 곳에서 협진 가능한가요?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '네. 치주과 전문의 박선혜 원장, 임플란트·심미보철 이봉진 대표원장, 교정학 박사 김준헌 병원장이 3D CT 정밀 분석을 바탕으로 원내 자체 기공소와 연계해 임플란트 재수술·동종골 뼈이식·성인 재교정·라미네이트 재시술을 1:1 협진합니다.',
+              text: '네. 치주과 전문의 박선혜 원장, 임플란트·심미보철 이봉진 대표원장, 교정학 박사 김준헌 병원장이 3D CT 정밀 분석을 바탕으로 원내 자체 기공소와 연계해 임플란트 재수술·동종골 뼈이식·성인 재교정·라미네이트 재시술을 1:3 협진합니다.',
             },
           },
         ],
@@ -136,7 +136,7 @@ export default async function NoticeListPage() {
                 </tr>
                 <tr>
                   <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)', fontWeight: 700, background: 'var(--ws-ed-mist)' }}>치아교정 · 성인 재교정</td>
-                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)' }}>서울대졸·단국대 외래교수·교정학 박사 김준헌 병원장 1:1 주치의 비변경 책임 진료 (인비절라인·설측·재교정 총액제 안내)</td>
+                  <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)' }}>서울대졸·단국대 외래교수·교정학 박사 김준헌 병원장 이하 3명의 전담의 1:3 주치의 비변경 책임 진료 (인비절라인·설측·재교정 총액제 안내)</td>
                 </tr>
                 <tr>
                   <td style={{ padding: '0.55rem 0.75rem', border: '1px solid var(--ws-ed-rule-strong)', fontWeight: 700, background: 'var(--ws-ed-mist)' }}>임플란트 재수술 · 뼈이식</td>

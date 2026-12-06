@@ -78,9 +78,9 @@ export const DEFAULT_SEASONAL_CAMPAIGNS: SeasonalCampaignInput[] = [
     seasonKey: 'SUMMER',
     title: '여름 시즌 치아교정 · 3D CT 정밀 임플란트 안내',
     subject: '[화이트스타일치과] 회원가입 환영 & 여름 집중 치아교정·임플란트 안내',
-    headline: '방학·휴가 시즌에 맞춘 1:1 치아교정 및 3D CT 임플란트 맞춤 계획',
+    headline: '방학·휴가 시즌에 맞춘 1:3 치아교정 및 3D CT 임플란트 맞춤 계획',
     bodyHtml: `
-      <p style="margin:0 0 14px 0;">서울대졸·교정학 박사 김준헌 병원장의 1:1 책임 치아교정과 3인 원장단 협진 3D CT 정밀 임플란트로 일정에 맞춘 집중 진료 계획을 세워보세요.</p>
+      <p style="margin:0 0 14px 0;">서울대졸·교정학 박사 김준헌 병원장 이하 3명의 전담의 1:3 책임 치아교정과 3인 원장단 협진 3D CT 정밀 임플란트로 일정에 맞춘 집중 진료 계획을 세워보세요.</p>
       <p style="margin:0 0 14px 0;">비보험 교정·임플란트 치료 시 발급되는 원내 인증코드로 <strong>인증된 화타펫</strong> 메신저 혜택을 함께 이용하실 수 있습니다.</p>
     `.trim(),
     ctaLabel: '정밀 진단 예약하기',

@@ -8,7 +8,7 @@ import { getPostsByType } from '@/lib/api';
 export const metadata: Metadata = {
   title: '진료 과목 안내 · 임플란트·치아교정·최소삭제 심미보철',
   description:
-    '강남역 화이트스타일치과의원 3인 원장단 분과 협진 진료 과목 안내. 3D CT 임플란트·뼈이식·무치악·재수술, 1:1 치아교정·재교정, 무삭제 제로쉘·최소삭제 심미보철, 치주·보존치료.',
+    '강남역 화이트스타일치과의원 3인 원장단 분과 협진 진료 과목 안내. 3D CT 임플란트·뼈이식·무치악·재수술, 1:3 치아교정·재교정, 무삭제 제로쉘·최소삭제 심미보철, 치주·보존치료.',
   alternates: { canonical: 'https://whitestyle.com/treatments' },
   openGraph: {
     title: '진료 과목 안내 | 화이트스타일치과의원',

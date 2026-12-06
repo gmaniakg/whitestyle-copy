@@ -67,7 +67,7 @@ hero_video_html = """
     <div class="ws-hero-video-inner wb-ka wbka">
       <div class="ws-hero-kicker wb-ka wbka">1994년 개원 · 강남역 11·12번 출구 도보 1분 · 일본어 전담 코디네이터 3명 상주</div>
       <h1 class="ws-hero-title wb-ka wbka">강남역 화이트스타일치과 · <em>33년 전통 3인 원장단 협진</em></h1>
-      <p class="ws-hero-desc wb-ka wbka">치의학박사 김준헌 병원장 · 이봉진 대표원장 · 박선혜 원장(보건복지부 인증 치주과 전문의)이<br>임플란트 재수술·뼈이식·전체임플란트 · 1:1 치아교정·재교정 · 무삭제·최소삭제 라미네이트(제로쉘)를 정밀 진단부터 사후 관리까지 책임 진료합니다.</p>
+      <p class="ws-hero-desc wb-ka wbka">치의학박사 김준헌 병원장 · 이봉진 대표원장 · 박선혜 원장(보건복지부 인증 치주과 전문의)이<br>임플란트 재수술·뼈이식·전체임플란트 · 1:3 치아교정·재교정 · 무삭제·최소삭제 라미네이트(제로쉘)를 정밀 진단부터 사후 관리까지 책임 진료합니다.</p>
       <div class="ws-hero-cta-grid">
         <a class="ws-hero-btn ws-hero-btn--naver" href="https://booking.naver.com/booking/13/bizes/265482" target="_blank" rel="noopener noreferrer">네이버 빠른 예약 (1분 완료)</a>
         <a class="ws-hero-btn ws-hero-btn--kakao" href="https://pf.kakao.com/_Vtxdwl" target="_blank" rel="noopener noreferrer">카카오톡 1:1 비용·기간 상담</a>
@@ -1014,7 +1014,7 @@ home_editorial_sections = """
     <div class="ws-home-grid3 wb-ka wbka">
       <article class="ws-home-card wb-ka wbka">
         <h3 class="wb-ka wbka">김준헌 병원장 · 치아교정·재교정</h3>
-        <p class="wb-ka wbka">서울대학교 치과대학 졸업, 단국대학교 외래교수, 치과교정학 박사. 인비절라인·설측교정·성인 재교정·옥니 개선을 3D Quick-Ceph 분석 후 1:1 전담합니다.</p>
+        <p class="wb-ka wbka">서울대학교 치과대학 졸업, 단국대학교 외래교수, 치과교정학 박사. 김준헌 병원장 이하 3명의 전담의가 인비절라인·설측교정·성인 재교정·옥니 개선을 3D Quick-Ceph 분석 후 1:3으로 직접 책임 진료합니다.</p>
         <a class="ws-home-link" href="/treatments/orthodontics">치아교정 · 재교정 자세히 보기 &rarr;</a>
       </article>
       <article class="ws-home-card wb-ka wbka">
@@ -1148,7 +1148,7 @@ home_editorial_sections = """
         <a class="ws-home-link" href="/treatments/implant/edentulous">전체임플란트 (/treatments/implant/edentulous) &rarr;</a> · <a class="ws-home-link" href="/board/notice/1895">칼럼 (/board/notice/1895) &rarr;</a>
       </article>
       <article class="ws-home-card wb-ka wbka">
-        <h3 class="wb-ka wbka">성인 재교정 · 옥니·재발 예방 1:1 진료</h3>
+        <h3 class="wb-ka wbka">성인 재교정 · 옥니·재발 예방 1:3 진료</h3>
         <p class="wb-ka wbka">교정 후 틀어짐·옥니 발생 시 3D CT 치근·골폭 확인과 치주과 협진을 통한 안전한 재교정 방법을 다룹니다.</p>
         <a class="ws-home-link" href="/treatments/orthodontics/recorrection">성인 재교정 (/treatments/orthodontics/recorrection) &rarr;</a> · <a class="ws-home-link" href="/board/notice/1900">칼럼 (/board/notice/1900) &rarr;</a>
       </article>
@@ -1183,7 +1183,7 @@ home_editorial_sections = """
     <div class="ws-home-faq-list wb-ka wbka">
       <article class="ws-home-faq-item wb-ka wbka">
         <h3 class="wb-ka wbka">Q1. 강남역 화이트스타일치과의원 의료진은 어떻게 구성되어 있나요?</h3>
-        <p class="wb-ka wbka">화이트스타일치과의원은 1994년 개원 33년 전통의 강남역 치과로, 서울대졸, 단국대 외래교수, 교정학 박사 김준헌 병원장, 연세대 치대 출신 이봉진 대표원장, 보건복지부 인증 치주과 전문의 박선혜 원장 3인 원장단이 교정·임플란트·심미보철·치주 각 분야를 1:1 책임 협진합니다.</p>
+        <p class="wb-ka wbka">화이트스타일치과의원은 1994년 개원 33년 전통의 강남역 치과로, 서울대졸, 단국대 외래교수, 교정학 박사 김준헌 병원장, 연세대 치대 출신 이봉진 대표원장, 보건복지부 인증 치주과 전문의 박선혜 원장 3인 원장단이 교정·임플란트·심미보철·치주 각 분야를 1:3 책임 협진합니다.</p>
       </article>
       <article class="ws-home-faq-item wb-ka wbka">
         <h3 class="wb-ka wbka">Q2. 고령자나 잇몸뼈가 부족한 경우에도 뼈이식 임플란트나 임플란트 재수술이 가능한가요?</h3>
@@ -1199,7 +1199,7 @@ home_editorial_sections = """
       </article>
       <article class="ws-home-faq-item wb-ka wbka">
         <h3 class="wb-ka wbka">Q5. 강남역 화이트스타일치과의원의 치아교정은 누가 어떻게 진료하나요?</h3>
-        <p class="wb-ka wbka">강남역 화이트스타일치과의원 치아교정은 1994년 개원(33년 전통) 이래 서울대졸, 단국대 외래교수, 교정학 박사 김준헌 병원장이 정밀 진단부터 장치 부착, 사후 유지관리까지 1:1로 직접 책임 진료합니다.</p>
+        <p class="wb-ka wbka">강남역 화이트스타일치과의원 치아교정은 1994년 개원(33년 전통) 이래 서울대졸, 단국대 외래교수, 교정학 박사 김준헌 병원장 이하 3명의 전담의가 정밀 진단부터 장치 부착, 사후 유지관리까지 1:3으로 직접 책임 진료합니다.</p>
       </article>
       <article class="ws-home-faq-item wb-ka wbka">
         <h3 class="wb-ka wbka">Q6. 최소삭제 심미보철(라미네이트)은 어떤 원칙으로 진행되나요?</h3>

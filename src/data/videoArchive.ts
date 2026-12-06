@@ -49,7 +49,7 @@ export const CLINICAL_VIDEO_ARTICLES: ClinicalVideoArticle[] = [
     keyTakeaways: [
       '정면 사진만 보지 말고 발치·비발치 시 옆모습 입매 변화를 정밀 계측 프로그램으로 사전 비교 확인하세요.',
       '3D CT로 치아 뿌리 주변 잇몸뼈(치조골) 두께를 함께 측정해야 무리한 치아 이동과 잇몸 퇴축을 예방할 수 있습니다.',
-      '서울대졸·교정학 박사 김준헌 병원장이 진단부터 장치 부착, 사후 유지관리까지 주치의 변경 없이 1:1 전담 진료합니다.',
+      '서울대졸·교정학 박사 김준헌 병원장 이하 3명의 전담의가 진단부터 장치 부착, 사후 유지관리까지 주치의 변경 없이 1:3으로 직접 책임 진료합니다.',
     ],
     chapters: [
       { time: '00:00', label: '교정 상담 핵심 훅', note: '발치와 입매 변화가 걱정되는 예비환자가 놓치기 쉬운 기준' },
@@ -67,13 +67,13 @@ export const CLINICAL_VIDEO_ARTICLES: ClinicalVideoArticle[] = [
       },
       {
         question: '교정 중 담당 원장님이 바뀌지는 않나요?',
-        answer: '화이트스타일치과의원은 1994년 개원 이래 33년 전통으로 교정학 박사 김준헌 병원장이 초기 정밀 진단부터 매월 진료와 사후 유지관리까지 1:1로 직접 책임 진료합니다.',
+        answer: '화이트스타일치과의원은 1994년 개원 이래 33년 전통으로 교정학 박사 김준헌 병원장 이하 3명의 전담의가 초기 정밀 진단부터 매월 진료와 사후 유지관리까지 1:3으로 직접 책임 진료합니다.',
       },
     ],
     reviewedByIds: ['kim', 'park'],
     relatedQaSlugs: ['adult-re-orthodontics-relapse-okni', 'orthodontics-total-fee-checklist'],
     relatedTreatmentUrl: '/treatments/orthodontics',
-    relatedTreatmentLabel: '1:1 치아교정 시스템 보기',
+    relatedTreatmentLabel: '1:3 치아교정 시스템 보기',
   },
   {
     slug: 'minimal-prep-laminate-enamel-mockup-tip',
@@ -213,7 +213,7 @@ export const CLINICAL_VIDEO_ARTICLES: ClinicalVideoArticle[] = [
     ],
     chapters: [
       { time: '00:00', label: '교정 중 주치의 교체 문제', note: '평균 18~24개월 장기 치료에서 계획 연속성이 중요한 이유' },
-      { time: '00:15', label: '기준 1~2 · 대표원장 직접 집도 & 업력', note: '서울대졸 · 교정학 박사 김준헌 병원장 33년 1:1 전담 원칙' },
+      { time: '00:15', label: '기준 1~2 · 대표원장 직접 집도 & 업력', note: '서울대졸 · 교정학 박사 김준헌 병원장 이하 3명의 전담의 33년 1:3 책임 진료 원칙' },
       { time: '00:35', label: '기준 3~4 · 총액 서면 고지 & 유지관리', note: '장치·월비·유지장치 포함 범위와 완료 후 정기 리콜 체계' },
     ],
     qas: [
@@ -223,7 +223,7 @@ export const CLINICAL_VIDEO_ARTICLES: ClinicalVideoArticle[] = [
       },
       {
         question: '화이트스타일치과의 교정은 정말 김준헌 병원장이 끝까지 직접 보시나요?',
-        answer: '네. 1994년 개원 이래 33년간 한 자리에서 진료해 온 서울대졸·단국대 외래교수·치과교정학 박사 김준헌 병원장이 초진 진단부터 매월 조절, 유지장치 관리까지 주치의 변경 없이 1:1로 직접 책임집니다.',
+        answer: '네. 1994년 개원 이래 33년간 한 자리에서 진료해 온 서울대졸·단국대 외래교수·치과교정학 박사 김준헌 병원장 이하 3명의 전담의가 초진 진단부터 매월 조절, 유지장치 관리까지 주치의 변경 없이 1:3으로 직접 책임집니다.',
       },
       {
         question: '성인 재교정이나 옥니가 생겼을 때도 교정학 박사와 치주과가 함께 보나요?',
@@ -237,7 +237,7 @@ export const CLINICAL_VIDEO_ARTICLES: ClinicalVideoArticle[] = [
       'how-to-avoid-factory-dental-clinic-gangnam',
     ],
     relatedTreatmentUrl: '/treatments/orthodontics',
-    relatedTreatmentLabel: '1:1 치아교정 시스템 보기',
+    relatedTreatmentLabel: '1:3 치아교정 시스템 보기',
   },
   {
     slug: 'mbc-newsdesk-whitestyle-feature-4k',
