@@ -5806,5 +5806,29 @@
       "date": "2026-12-05",
       "views": null
     }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=notice&wr_id=32609",
+    "local_path": "posts/notice/32609_세계비즈_치주질환_임플란트_3D_CT_진단과_치과_선택_기준.md",
+    "title": "[세계비즈] 치주질환 임플란트, 3D CT 진단과 치과 선택 기준",
+    "type": "board_notice",
+    "scraped_at": "2026-12-06T10:07:00+09:00",
+    "metadata": {
+      "author": "화이트스타일치과",
+      "date": "2026-12-06",
+      "views": null
+    }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=online&wr_id=1038328",
+    "local_path": "posts/online/1038328_네이버_방문_후기_교정부터_임플란트까지_무통_장기_내원_후기.md",
+    "title": "[네이버 방문 후기] 교정부터 임플란트까지 무통 장기 내원 후기",
+    "type": "board_online",
+    "scraped_at": "2026-12-06T10:07:00+09:00",
+    "metadata": {
+      "author": "닝냥냐라냐라뇽",
+      "date": "2026-12-06",
+      "views": null
+    }
   }
 ]
