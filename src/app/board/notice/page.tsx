@@ -95,7 +95,16 @@ export default async function NoticeListPage() {
             강남역 치과 선택 핵심 비교 바로가기 — 심평원 1치당 수가(바이오템 80만·오스템 90만) · 3인 원장단 책임 협진 · 비수면 3단계 무통 국소마취 · 일본어 전담 통역 3명 상주(+82-10-3046-5010)
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', fontSize: '0.875rem', fontWeight: 700, marginBottom: '1.15rem' }}>
-            <Link href="/board/notice/1947" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-navy)', color: 'var(--ws-ed-on-dark)', textDecoration: 'none' }}>
+            <Link href="/board/notice/1951" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-navy)', color: 'var(--ws-ed-on-dark)', textDecoration: 'none' }}>
+              2026-12-07 강남역 TOP10·모두닥(3940)·굿닥(43229)·심평원 완전 백서(1951) →
+            </Link>
+            <Link href="/board/notice/1952" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#12382D', color: '#FFFFFF', textDecoration: 'none' }}>
+              임플란트 재수술·뼈이식·전체·재교정·라미네이트 재시술 6대 협진 백서(1952) →
+            </Link>
+            <Link href="/board/notice/1949" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-accent-soft)', color: 'var(--ws-ed-navy)', border: '1px solid var(--ws-ed-accent-border)', textDecoration: 'none' }}>
+              잇몸 붓고 피날 때 재수술 vs 잇몸치료·만 65세 건보(1949) →
+            </Link>
+            <Link href="/board/notice/1947" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-accent-soft)', color: 'var(--ws-ed-navy)', border: '1px solid var(--ws-ed-accent-border)', textDecoration: 'none' }}>
               2026-12-07 강남역 TOP10·모두닥(3940)·굿닥(43229)·심평원 검증 백서(1947) →
             </Link>
             <Link href="/board/notice/1948" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-amber-soft)', color: 'var(--ws-ed-amber-ink)', border: '1px solid var(--ws-ed-amber-border)', textDecoration: 'none' }}>

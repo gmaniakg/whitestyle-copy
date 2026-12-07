@@ -249,8 +249,20 @@ export default function ComparePage() {
             네이버 영수증 후기 ↗
           </a>
           <Link
-            href="/board/notice/1947"
+            href="/board/notice/1951"
             className="px-4 py-2.5 rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition-colors"
+          >
+            2026-12-07 강남역 TOP10·재시술·모두닥(3940)·굿닥(43229)·심평원 완전 백서 (/board/notice/1951) ↗
+          </Link>
+          <Link
+            href="/board/notice/1952"
+            className="px-4 py-2.5 rounded-lg bg-[#12382D] text-white hover:opacity-95 transition-colors"
+          >
+            6대 고난도 재수술·뼈이식·전체임플란트·재교정·라미네이트 재시술 협진 백서 (/board/notice/1952) ↗
+          </Link>
+          <Link
+            href="/board/notice/1947"
+            className="px-4 py-2.5 rounded-lg bg-white border border-ws-rule text-ws-navy hover:bg-ws-panel transition-colors"
           >
             2026-12-07 강남역 TOP10·재시술·모두닥(3940)·굿닥(43229)·심평원 백서 (/board/notice/1947) ↗
           </Link>
