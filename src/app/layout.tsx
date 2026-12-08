@@ -469,10 +469,10 @@ const clinicJsonLd = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://whitestyle.com"),
   title: {
-    default: "화이트스타일치과의원 | 1994년 개원 33년 전통 강남역 치아교정·심미보철·임플란트",
+    default: "강남역 치아교정·임플란트·라미네이트 | 화이트스타일치과의원",
     template: "%s | 화이트스타일치과의원"
   },
-  description: "1994년 개원 33년 전통 강남역 화이트스타일치과의원. 치의학박사 김준헌 병원장·이봉진 대표원장·박선혜 원장(치주과 전문의) 3인 책임 협진, 3단계 통증 완화 시스템, 일본어 전담 코디네이터 3명 상주. 대표상담 1577-7287 / 02-569-7528",
+  description: "1994년 개원 33년 전통, 김준헌·이봉진·박선혜 3인 원장단 책임 협진과 3단계 무통 마취 및 일본어 통역 3명 상주. 1577-7287",
   keywords: [
     "화이트스타일치과",
     "화이트스타일치과의원",
@@ -525,7 +525,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: "https://whitestyle.com/favicon.ico",
   }
 };
 
@@ -563,6 +563,11 @@ export default function RootLayout({
             });
           `}
         </Script>
+        <Script
+          id="whitestyle-ai-cta-tracker"
+          src="/js/ga4_whitestyle_ai_cta_tracker.js"
+          strategy="afterInteractive"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
