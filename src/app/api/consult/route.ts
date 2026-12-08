@@ -46,7 +46,18 @@ export async function POST(req: NextRequest) {
     }
 
     const body = await req.json();
-    const { name, phone, treatment, memo, agreedPrivacy, agreedSensitive, agreedMarketing, source } = body;
+    const {
+      name,
+      phone,
+      treatment,
+      memo,
+      referralChannel,
+      aiOriginSource,
+      agreedPrivacy,
+      agreedSensitive,
+      agreedMarketing,
+      source,
+    } = body;
     const resolvedAgreedSensitive =
       source === 'quick_bar' && agreedSensitive === undefined
         ? Boolean(agreedPrivacy)
@@ -90,12 +101,23 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    const cleanReferral = referralChannel ? String(referralChannel).trim().slice(0, 80) : '';
+    const cleanAiOrigin =
+      aiOriginSource && String(aiOriginSource).trim() !== 'none'
+        ? String(aiOriginSource).trim().slice(0, 40)
+        : '';
+    const referralTags: string[] = [];
+    if (cleanReferral) referralTags.push(`[유입경로: ${cleanReferral}]`);
+    if (cleanAiOrigin) referralTags.push(`[AI 자동감지: ${cleanAiOrigin}]`);
+    const baseMemo = memo ? String(memo).trim() : '';
+    const enrichedMemo = [...referralTags, baseMemo].filter(Boolean).join(' ').slice(0, 2000);
+
     // 2. Persist to DB
     const record = await createConsultation({
       name: name.trim(),
       phone: cleanPhone,
       treatment: treatment ? String(treatment).trim().slice(0, 100) : '일반/종합상담',
-      memo: memo ? String(memo).trim().slice(0, 2000) : '',
+      memo: enrichedMemo,
       agreedPrivacy: true,
       agreedSensitive: true,
       agreedMarketing: isTrue(agreedMarketing),
@@ -111,6 +133,9 @@ export async function POST(req: NextRequest) {
       `- 성함: ${maskName(record.name)}\n` +
       `- 연락처: ${maskPhone(record.phone)}\n` +
       `- 진료분야: ${record.treatment}\n` +
+      (cleanReferral || cleanAiOrigin
+        ? `- 유입경로: ${cleanReferral || '미선택'}${cleanAiOrigin ? ` (AI 감지: ${cleanAiOrigin})` : ''}\n`
+        : '') +
       `- 접수경로: ${record.source}\n` +
       `- 접수번호: ${record.id}\n` +
       `- 접수일시: ${kstTime}`;

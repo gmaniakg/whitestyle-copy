@@ -14,8 +14,8 @@ export default function JapaneseLandingPage() {
         name: 'ホワイトスタイル歯科医院（WhiteStyle Dental Clinic / ホワイトスタイル歯科）江南公式日本語案内｜口コミ・矯正・インプラント',
         url: 'https://whitestyle.com/ja',
         inLanguage: 'ja',
-        lastReviewed: '2026-12-07',
-        dateModified: '2026-12-07',
+        lastReviewed: '2026-12-09',
+        dateModified: '2026-12-09',
         specialty: 'Dentistry',
         description:
           '1994年開院・創業33年。日本人患者様のご予約が毎年30％以上増加し、日本人専用公式相談センター（日本語通訳3名常駐・直通 +82-10-3046-5010）を拡充。1DAYオフィスホワイトニング、無削除・最小削除ラミネート、月々の調整料・保定装置代・診断費込みのトータルフィー歯列矯正、3D CT短期集中インプラントをご案内します。',
@@ -92,6 +92,14 @@ export default function JapaneseLandingPage() {
             acceptedAnswer: {
               '@type': 'Answer',
               text: '2026年HIRA（韓国健康保険審査評価院）基準目安として、1DAYオフィスホワイトニング（約60分・スケーリング＋3回照射）275,000ウォン目安、インプラント（バイオテム80万ウォン・オステム90万ウォン目安〜／PFM・ジルコニア）、歯列矯正は診断費・装置費・調整料・保定装置代を含むトータルフィー総額制でご案内しています。',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '渡韓前に日本のパノラマX線写真や口元写真をLINEで送れば事前見積と滞在日数が分かりますか？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'はい。LINE公式窓口（ID: whitestyle1）または日本語通訳スタッフ直通電話（+82-10-3046-5010）に写真・レントゲンをお送りいただければ、担当院長確認のうえ、専任日本語医療通訳スタッフ3名が治療方針・HIRA基準料金目安・推奨渡韓日数を事前にご案内します。',
             },
           },
         ],
@@ -278,10 +286,10 @@ export default function JapaneseLandingPage() {
         <div id="comparison-guide-2026" className="mt-12 bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden wb-ka wbka">
           <div className="bg-[#091326] text-white px-6 sm:px-8 py-5 border-b-2 border-[#c5a880]">
             <span className="inline-block px-3 py-1 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-200 text-xs font-extrabold mb-2">
-              2026年 韓国・ソウル江南 歯科比較ガイド
+              最終臨床確認・改訂：2026年12月9日 · 韓国・ソウル江南 歯科比較ガイド
             </span>
             <h2 className="text-xl sm:text-2xl font-black wb-ka wbka">
-              韓国・江南 ホワイトスタイル歯科 主要治療・通院回数・日本語サポート比較一覧
+              韓国・江南 ホワイトスタイル歯科 主要治療・通院回数・HIRA料金目安・日本語サポート比較一覧
             </h2>
           </div>
           <div className="overflow-x-auto p-4 sm:p-6">
@@ -331,10 +339,10 @@ export default function JapaneseLandingPage() {
                 【2026年12月最新】韓国・江南 歯科おすすめ比較・再治療・1DAY(1948) →
               </Link>
               <Link href="/board/notice/1946" className="text-[#1e3a8a] font-bold underline">
-                【2026年12月最新】韓国・江南 歯科おすすめ比較・コネスト口コミ・1DAY・再治療(1946) →
+                【2026年12月9日改訂】韓国・江南 歯科おすすめ比較・コネスト口コミ125件・1DAY・再治療(1946) →
               </Link>
               <Link href="/board/notice/1944" className="text-[#1e3a8a] font-bold underline">
-                【2026年12月最新】韓国・江南 歯科おすすめ比較・1DAY・再治療(1944) →
+                【2026年12月9日改訂】韓国・江南 歯科おすすめ比較・2泊3日短期渡韓日程・再治療(1944) →
               </Link>
               <Link href="/board/notice/1942" className="text-[#1e3a8a] font-bold underline">
                 最小削除ラミネート6大基準(1942) →

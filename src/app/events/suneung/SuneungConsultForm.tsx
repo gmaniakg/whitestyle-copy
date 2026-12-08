@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 
 const TREATMENTS = [
@@ -11,11 +11,35 @@ const TREATMENTS = [
   '기타 비급여 진료 + 치아미백 1회 무료',
 ];
 
+const REFERRAL_CHANNELS = [
+  '선택 안 함',
+  'AI 추천 (ChatGPT·Perplexity·Gemini·네이버 AI)',
+  '네이버 검색 · 플레이스',
+  '구글 · 야후재팬 검색',
+  '지인 · 가족 소개',
+  '블로그 · 인스타그램 · 유튜브',
+  '기타',
+];
+
 export default function SuneungConsultForm() {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [treatment, setTreatment] = useState(TREATMENTS[0]);
+  const [referralChannel, setReferralChannel] = useState(REFERRAL_CHANNELS[0]);
+  const [aiOriginSource, setAiOriginSource] = useState('none');
   const [memo, setMemo] = useState('');
+
+  useEffect(() => {
+    try {
+      const detected = sessionStorage.getItem('ws_ai_origin_source');
+      if (detected && detected !== 'none') {
+        setAiOriginSource(detected);
+        setReferralChannel('AI 추천 (ChatGPT·Perplexity·Gemini·네이버 AI)');
+      }
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
   const [agreedPrivacy, setAgreedPrivacy] = useState(false);
   const [agreedSensitive, setAgreedSensitive] = useState(false);
   const [agreedMarketing, setAgreedMarketing] = useState(false);
@@ -50,6 +74,8 @@ export default function SuneungConsultForm() {
           name: name.trim(),
           phone: phone.trim(),
           treatment,
+          referralChannel: referralChannel === '선택 안 함' ? '' : referralChannel,
+          aiOriginSource,
           memo: memo.trim() || '2027 수능 수험표 지참 혜택 문의',
           agreedPrivacy: true,
           agreedSensitive: true,
@@ -124,6 +150,22 @@ export default function SuneungConsultForm() {
           onChange={(e) => setTreatment(e.target.value)}
         >
           {TREATMENTS.map((item) => (
+            <option key={item} value={item}>
+              {item}
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div className="se-field">
+        <label htmlFor="se-referral">화이트스타일치과를 알게 된 경로 (선택 · AI 추천 포함)</label>
+        <select
+          id="se-referral"
+          className="se-input"
+          value={referralChannel}
+          onChange={(e) => setReferralChannel(e.target.value)}
+        >
+          {REFERRAL_CHANNELS.map((item) => (
             <option key={item} value={item}>
               {item}
             </option>

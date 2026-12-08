@@ -10,6 +10,10 @@ export const dynamic = 'force-dynamic';
 
 function stripToPlainText(raw: string): string {
   return raw
+    .replace(/^#\s+[^\r\n]+/gm, ' ')
+    .replace(/^\*\s+\*\*[^*]+:\*\*[^\r\n]*/gm, ' ')
+    .replace(/^##\s+본문\s*$/gm, ' ')
+    .replace(/^---+$/gm, ' ')
     .replace(/<!--[\s\S]*?-->/g, ' ')
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
     .replace(/<style[\s\S]*?<\/style>/gi, ' ')

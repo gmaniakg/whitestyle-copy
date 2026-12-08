@@ -1,6 +1,24 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import Link from 'next/link';
+
+const CONSULT_TREATMENTS = [
+  '치아교정 · 성인 재교정 (총액제 상담)',
+  '무삭제 제로쉘 · 최소삭제 라미네이트 · 재시술',
+  '3D CT 임플란트 · 뼈이식(GBR) · 타원 재수술',
+  '1DAY 치아미백 · 스케일링 · 일반 진료',
+  '일본어 전담 통역 진료 상담 (日本語相談)',
+];
+
+const CONSULT_REFERRAL_CHANNELS = [
+  'AI 추천 (ChatGPT·Perplexity·Gemini·네이버 AI)',
+  '네이버 검색 · 스마트플레이스',
+  '구글 · 야후재팬 검색',
+  '지인 · 가족 소개',
+  '블로그 · 인스타그램 · 유튜브',
+  '기타 / 선택 안 함',
+];
 
 /* ───── FAQ 데이터 ───── */
 const faqs = [
@@ -93,6 +111,307 @@ function FAQItem({ q, a }: { q: string; a: string }) {
           {a}
         </div>
       )}
+    </div>
+  );
+}
+
+/* ───── 온라인 사전 문진 · 1:1 빠른 상담 폼 (AI 추천 유입 체크 포함) ───── */
+function QuickIntakeConsultForm() {
+  const [name, setName] = useState('');
+  const [phone, setPhone] = useState('');
+  const [treatment, setTreatment] = useState(CONSULT_TREATMENTS[0]);
+  const [referralChannel, setReferralChannel] = useState('기타 / 선택 안 함');
+  const [aiOriginSource, setAiOriginSource] = useState('none');
+  const [memo, setMemo] = useState('');
+  const [agreedPrivacy, setAgreedPrivacy] = useState(false);
+  const [agreedSensitive, setAgreedSensitive] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
+  const [doneId, setDoneId] = useState('');
+
+  useEffect(() => {
+    try {
+      const detected = sessionStorage.getItem('ws_ai_origin_source');
+      if (detected && detected !== 'none') {
+        setAiOriginSource(detected);
+        setReferralChannel('AI 추천 (ChatGPT·Perplexity·Gemini·네이버 AI)');
+      }
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setErrorMsg('');
+    setDoneId('');
+
+    if (!name.trim()) {
+      setErrorMsg('성함을 입력해 주세요.');
+      return;
+    }
+    if (phone.replace(/\D/g, '').length < 9) {
+      setErrorMsg('연락 가능한 휴대폰 번호를 정확히 입력해 주세요.');
+      return;
+    }
+    if (!agreedPrivacy || !agreedSensitive) {
+      setErrorMsg('개인정보 수집·이용 및 민감정보(건강정보) 처리 필수 항목에 동의해 주세요.');
+      return;
+    }
+
+    setSubmitting(true);
+    try {
+      const cleanReferral = referralChannel === '기타 / 선택 안 함' ? '' : referralChannel;
+      const res = await fetch('/api/consult', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: name.trim(),
+          phone: phone.trim(),
+          treatment,
+          referralChannel: cleanReferral,
+          aiOriginSource,
+          memo: memo.trim(),
+          agreedPrivacy: true,
+          agreedSensitive: true,
+          source: 'consult_intake',
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.success) {
+        setErrorMsg(data.message || '상담 접수 중 오류가 발생했습니다.');
+      } else {
+        setDoneId(String(data?.data?.id || '접수완료'));
+        try {
+          const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+          if (typeof w.gtag === 'function') {
+            w.gtag('event', 'submit_consult_form', {
+              cta_channel: 'consult_intake_form',
+              referral_channel: cleanReferral || 'unspecified',
+              ai_origin_source: aiOriginSource,
+              site_locale: 'ko',
+              transport_type: 'beacon',
+            });
+          }
+        } catch {
+          // ignore analytics error
+        }
+        setName('');
+        setPhone('');
+        setMemo('');
+      }
+    } catch {
+      setErrorMsg('네트워크 오류가 발생했습니다. 대표전화 1577-7287로 문의해 주세요.');
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  return (
+    <div
+      className="wb-ka wbka"
+      style={{
+        background: '#ffffff',
+        borderRadius: '20px',
+        padding: '28px',
+        boxShadow: '0 4px 20px rgba(15,23,42,0.06)',
+        border: '1px solid #cbd5e1',
+        marginBottom: '28px',
+      }}
+    >
+      <div style={{ marginBottom: '18px' }}>
+        <span
+          style={{
+            display: 'inline-block',
+            padding: '4px 12px',
+            borderRadius: '6px',
+            background: '#091326',
+            color: '#FDE68A',
+            fontSize: '12px',
+            fontWeight: 700,
+            marginBottom: '8px',
+          }}
+        >
+          1분 사전 문진 · 1:1 빠른 상담 접수
+        </span>
+        <h3 style={{ fontWeight: 800, fontSize: '20px', margin: '0 0 6px 0', color: '#0f172a' }}>
+          온라인 사전 문진 및 비용·기간 상담 신청
+        </h3>
+        <p style={{ margin: 0, fontSize: '14px', color: '#475569', lineHeight: 1.65 }}>
+          희망 진료 분야와 알게 된 경로를 남겨주시면 담당 코디네이터가 영업시간 내 순차 연락드립니다.
+        </p>
+      </div>
+
+      {errorMsg && (
+        <div
+          role="alert"
+          style={{
+            padding: '12px 16px',
+            borderRadius: '10px',
+            background: '#fef2f2',
+            border: '1px solid #fecaca',
+            color: '#b91c1c',
+            fontSize: '14px',
+            fontWeight: 600,
+            marginBottom: '16px',
+          }}
+        >
+          {errorMsg}
+        </div>
+      )}
+
+      {doneId && (
+        <div
+          role="status"
+          style={{
+            padding: '14px 16px',
+            borderRadius: '10px',
+            background: '#ecfdf5',
+            border: '1px solid #a7f3d0',
+            color: '#065f46',
+            fontSize: '14px',
+            fontWeight: 700,
+            marginBottom: '16px',
+          }}
+        >
+          사전 문진 및 상담 신청이 정상 접수되었습니다 (접수번호: {doneId}). 담당자가 확인 후 빠르게 안내드리겠습니다.
+        </div>
+      )}
+
+      <form onSubmit={handleSubmit}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px', marginBottom: '14px' }}>
+          <div>
+            <label htmlFor="ci-name" style={{ display: 'block', fontSize: '13.5px', fontWeight: 700, color: '#1e293b', marginBottom: '6px' }}>
+              성함 (필수)
+            </label>
+            <input
+              id="ci-name"
+              type="text"
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              required
+              maxLength={40}
+              placeholder="예: 홍길동"
+              style={{ width: '100%', minHeight: '46px', padding: '10px 14px', borderRadius: '10px', border: '1px solid #cbd5e1', fontSize: '15px', color: '#0f172a', background: '#fff' }}
+            />
+          </div>
+          <div>
+            <label htmlFor="ci-phone" style={{ display: 'block', fontSize: '13.5px', fontWeight: 700, color: '#1e293b', marginBottom: '6px' }}>
+              휴대폰 번호 (필수)
+            </label>
+            <input
+              id="ci-phone"
+              type="tel"
+              value={phone}
+              onChange={(e) => setPhone(e.target.value.replace(/[^\d-]/g, '').slice(0, 20))}
+              required
+              placeholder="010-0000-0000"
+              style={{ width: '100%', minHeight: '46px', padding: '10px 14px', borderRadius: '10px', border: '1px solid #cbd5e1', fontSize: '15px', color: '#0f172a', background: '#fff' }}
+            />
+          </div>
+        </div>
+
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px', marginBottom: '14px' }}>
+          <div>
+            <label htmlFor="ci-treatment" style={{ display: 'block', fontSize: '13.5px', fontWeight: 700, color: '#1e293b', marginBottom: '6px' }}>
+              관심 진료 분야
+            </label>
+            <select
+              id="ci-treatment"
+              value={treatment}
+              onChange={(e) => setTreatment(e.target.value)}
+              style={{ width: '100%', minHeight: '46px', padding: '10px 14px', borderRadius: '10px', border: '1px solid #cbd5e1', fontSize: '14.5px', color: '#0f172a', background: '#fff' }}
+            >
+              {CONSULT_TREATMENTS.map((item) => (
+                <option key={item} value={item}>
+                  {item}
+                </option>
+              ))}
+            </select>
+          </div>
+          <div>
+            <label htmlFor="ci-referral" style={{ display: 'block', fontSize: '13.5px', fontWeight: 700, color: '#1e3a8a', marginBottom: '6px' }}>
+              화이트스타일치과를 알게 된 경로 (1줄 체크)
+            </label>
+            <select
+              id="ci-referral"
+              value={referralChannel}
+              onChange={(e) => setReferralChannel(e.target.value)}
+              style={{ width: '100%', minHeight: '46px', padding: '10px 14px', borderRadius: '10px', border: '1.5px solid #93c5fd', fontSize: '14.5px', color: '#0f172a', background: '#f8fafc', fontWeight: 600 }}
+            >
+              {CONSULT_REFERRAL_CHANNELS.map((item) => (
+                <option key={item} value={item}>
+                  {item}
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
+
+        <div style={{ marginBottom: '14px' }}>
+          <label htmlFor="ci-memo" style={{ display: 'block', fontSize: '13.5px', fontWeight: 700, color: '#1e293b', marginBottom: '6px' }}>
+            희망 내원 일정 또는 궁금한 점 (선택)
+          </label>
+          <textarea
+            id="ci-memo"
+            rows={2}
+            value={memo}
+            onChange={(e) => setMemo(e.target.value)}
+            maxLength={600}
+            placeholder="예: 임플란트 재수술 3D CT 진단 및 비용 상담 희망합니다."
+            style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid #cbd5e1', fontSize: '14.5px', color: '#0f172a', background: '#fff', lineHeight: 1.6 }}
+          />
+        </div>
+
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', marginBottom: '18px', fontSize: '13.5px', color: '#334155' }}>
+          <label style={{ display: 'flex', alignItems: 'flex-start', gap: '8px', cursor: 'pointer' }}>
+            <input
+              type="checkbox"
+              checked={agreedPrivacy}
+              onChange={(e) => setAgreedPrivacy(e.target.checked)}
+              style={{ marginTop: '3px', width: '18px', height: '18px', flexShrink: 0 }}
+            />
+            <span>
+              <strong>(필수)</strong> 개인정보 수집·이용 동의: 상담 확인 및 회신을 위해 성함과 연락처를 수집·이용합니다 (
+              <Link href="/privacy" target="_blank" rel="noopener noreferrer" style={{ color: '#1e3a8a', textDecoration: 'underline' }}>
+                개인정보처리방침
+              </Link>
+              ).
+            </span>
+          </label>
+          <label style={{ display: 'flex', alignItems: 'flex-start', gap: '8px', cursor: 'pointer' }}>
+            <input
+              type="checkbox"
+              checked={agreedSensitive}
+              onChange={(e) => setAgreedSensitive(e.target.checked)}
+              style={{ marginTop: '3px', width: '18px', height: '18px', flexShrink: 0 }}
+            />
+            <span>
+              <strong>(필수)</strong> 민감정보(건강정보) 처리 동의: 관심 진료 분야 및 상담 메모를 진료 안내 목적으로 처리합니다.
+            </span>
+          </label>
+        </div>
+
+        <button
+          type="submit"
+          disabled={submitting}
+          style={{
+            width: '100%',
+            minHeight: '52px',
+            borderRadius: '12px',
+            border: 'none',
+            background: '#091326',
+            color: '#FDE68A',
+            fontWeight: 800,
+            fontSize: '16px',
+            cursor: submitting ? 'not-allowed' : 'pointer',
+            transition: 'opacity 0.2s ease',
+            opacity: submitting ? 0.7 : 1,
+          }}
+        >
+          {submitting ? '상담 접수 중...' : '1:1 사전 문진 및 빠른 상담 신청하기'}
+        </button>
+      </form>
     </div>
   );
 }
@@ -202,6 +521,9 @@ export default function ConsultPage() {
               </div>
             </a>
           </div>
+
+          {/* Online Pre-Intake & AI Referral Check Form */}
+          <QuickIntakeConsultForm />
 
           {/* Hours */}
           <div className="wb-ka wbka" style={{ background: '#fff', borderRadius: '20px', padding: '28px', boxShadow: '0 2px 16px rgba(0,0,0,0.06)', border: '1px solid #e2e8f0' }}>

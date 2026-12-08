@@ -15,12 +15,19 @@ interface Consultation {
 
 const SOURCE_LABELS: Record<string, string> = {
   online: '온라인상담 (online)',
+  consult_intake: '사전문진·상담폼 (consult_intake)',
+  suneung_2027_event: '수능 이벤트 상담 (suneung)',
   feedback: '빠른상담신청 (feedback)',
   reserve: '온라인예약 (reserve)',
   doc_counsel: '의료진상담 (doc_counsel)',
   quick_bar: '하단 빠른상담',
   legacy_form: '기존 상담 폼',
 };
+
+const isAiReferred = (item: Consultation) =>
+  /AI 추천|AI 자동감지|chatgpt|perplexity|gemini|claude|naver_cue/i.test(
+    `${item.memo || ''} ${item.source || ''}`
+  );
 
 const STATUS_OPTIONS: Array<{
   value: Consultation['status'];
@@ -541,6 +548,20 @@ export default function AdminConsultationsPage() {
           <div style={{ fontSize: '13px', color: '#059669', fontWeight: 600 }}>예약 확정</div>
           <div style={{ fontSize: '30px', fontWeight: 900, color: '#059669', marginTop: '6px' }}>
             {items.filter((i) => i.status === 'RESERVED').length}건
+          </div>
+        </div>
+        <div
+          style={{
+            background: '#fff',
+            border: '1px solid #bfdbfe',
+            borderRadius: '16px',
+            padding: '20px',
+            boxShadow: '0 2px 8px rgba(30,58,138,0.06)',
+          }}
+        >
+          <div style={{ fontSize: '13px', color: '#1e3a8a', fontWeight: 700 }}>AI 추천 유입 체크</div>
+          <div style={{ fontSize: '30px', fontWeight: 900, color: '#1e3a8a', marginTop: '6px' }}>
+            {items.filter(isAiReferred).length}건
           </div>
         </div>
       </div>
