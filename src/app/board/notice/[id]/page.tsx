@@ -45,6 +45,21 @@ function resolveDate(metadata: Record<string, unknown> | undefined, scrapedAt: s
   return '2026-06-11';
 }
 
+function resolveDateModified(
+  metadata: Record<string, unknown> | undefined,
+  rawContent: string,
+  fallbackDate: string
+): string {
+  if (typeof metadata?.dateModified === 'string' && metadata.dateModified.trim()) {
+    return metadata.dateModified.trim();
+  }
+  const mdMatch = rawContent.match(/\*\*Date Modified:\*\*\s*(\d{4}-\d{2}-\d{2})/i);
+  if (mdMatch?.[1]) {
+    return mdMatch[1];
+  }
+  return fallbackDate;
+}
+
 function extractFirstImageUrl(raw: string): string | undefined {
   const htmlMatch = raw.match(new RegExp('<' + 'img[^>]+src="([^"]+)"', 'i'));
   const mdMatch = raw.match(/!\[[^\]]*\]\(([^\s)]+)/);
@@ -72,23 +87,32 @@ export async function generateMetadata({
   const { post, content } = postData;
   const isColumn = post.url.includes('bo_table=column');
   const cleanTitle = post.title.replace(/_/g, ' ').trim();
+  const naverTitle =
+    cleanTitle.length <= 29
+      ? `${cleanTitle} | 화이트스타일`
+      : cleanTitle.length <= 40
+        ? cleanTitle
+        : `${cleanTitle.slice(0, 39).trim()}…`;
   const plainText = stripToPlainText(content);
-  const description = buildDescription(plainText, 155) || cleanTitle;
+  const description = buildDescription(plainText, 76) || naverTitle;
+  const ogDescription = buildDescription(plainText, 150) || cleanTitle;
   const date = resolveDate(post.metadata, post.scraped_at);
+  const dateModified = resolveDateModified(post.metadata, content, date);
   const url = `https://whitestyle.com/board/notice/${encodeURIComponent(id)}`;
   const imageUrl = extractFirstImageUrl(content);
 
   return {
-    title: isColumn ? `${cleanTitle} | 임상칼럼` : cleanTitle,
+    title: { absolute: naverTitle },
     description,
     alternates: { canonical: url },
     openGraph: {
       title: `${cleanTitle} | 화이트스타일치과의원`,
-      description,
+      description: ogDescription,
       type: 'article',
       url,
       locale: 'ko_KR',
       publishedTime: date,
+      modifiedTime: dateModified,
       ...(imageUrl ? { images: [{ url: imageUrl }] } : {}),
     },
   };
@@ -109,6 +133,7 @@ export default async function NoticeDetailPage({
   const { post, content } = postData;
   const isColumn = post.url.includes('bo_table=column');
   const date = resolveDate(post.metadata, post.scraped_at);
+  const dateModified = resolveDateModified(post.metadata, content, date);
   const cleanTitle = post.title.replace(/_/g, ' ').trim();
   const plainText = stripToPlainText(content);
   const description = buildDescription(plainText, 155) || cleanTitle;
@@ -132,7 +157,7 @@ export default async function NoticeDetailPage({
     headline: cleanTitle,
     description,
     datePublished: date,
-    dateModified: date,
+    dateModified,
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': canonicalUrl,
