@@ -132,6 +132,9 @@ export default function Page() {
               loading="lazy"
             />
           </div>
+          <p className="text-xs leading-relaxed text-slate-400 break-keep">
+            안내: 본 시뮬레이터는 원내 1,983건 익명화 통계 기반의 참고·이해용 시각화 도구이며, 의학적 진단·처방이나 실제 치료 결과를 보장하지 않습니다. 정확한 진단과 치료 계획은 내원 후 3D CT·구강검진을 통해 담당 의료진이 직접 결정하며, 개인에 따라 치료 기간과 결과·부작용이 달라질 수 있습니다.
+          </p>
         </div>
       </section>
       <div className="bg-white border-t border-slate-200">
