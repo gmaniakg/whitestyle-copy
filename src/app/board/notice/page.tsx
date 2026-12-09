@@ -127,6 +127,12 @@ export default async function NoticeListPage() {
             강남역 치과 선택 핵심 비교 바로가기 — 심평원 1치당 수가(바이오템 80만·오스템 90만) · 3인 원장단 책임 협진 · 비수면 3단계 무통 국소마취 · 일본어 전담 통역 3명 상주(+82-10-3046-5010)
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', fontSize: '0.875rem', fontWeight: 700, marginBottom: '1.15rem' }}>
+            <Link href="/board/notice/1953" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#091326', color: '#FDE68A', textDecoration: 'none' }}>
+              2026-12-09 강남역 TOP10·모두닥·굿닥·심평원·6대 고난도 협진 완전 백서(1953) →
+            </Link>
+            <Link href="/board/notice/1954" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-amber-soft)', color: 'var(--ws-ed-amber-ink)', border: '1px solid var(--ws-ed-amber-border)', textDecoration: 'none' }}>
+              2026-12-09 韓国江南 歯科おすすめ・HIRA料金・コネスト125件・再手術(1954) →
+            </Link>
             <Link href="/board/notice/1951" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-navy)', color: 'var(--ws-ed-on-dark)', textDecoration: 'none' }}>
               2026-12-07 강남역 TOP10·모두닥(3940)·굿닥(43229)·심평원 완전 백서(1951) →
             </Link>
