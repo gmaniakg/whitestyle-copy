@@ -64,6 +64,7 @@ const MENUS = {
     mainHref: '/treatments/orthodontics',
     items: [
       { name: '치아교정시스템', href: '/treatments/orthodontics' },
+      { name: '3D 교정 시뮬레이터 (1,983건)', href: '/ortho-studio/index.html' },
       { name: '교정장치 종류 · 재교정', href: '/treatments/orthodontics/types' },
     ]
   },

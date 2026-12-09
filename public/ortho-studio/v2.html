@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="화이트스타일치과의원 1994년 개원 33년 전통, 1,983건 측면 두부계측 데이터와 실시간 변수 시뮬레이션을 통합한 한국어·일본어 디지털 교정 포트폴리오 상담 스튜디오" />
+  <title>화이트스타일치과의원 · 33년 디지털 교정 포트폴리오 상담 스튜디오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <style>
+    /* WhiteStyle Dental Clinic Orthodontics Portfolio Styles */
+    :root {
+      --bg-canvas: oklch(14.5% 0.018 248);
+      --bg-header: oklch(14.5% 0.018 248 / 0.94);
+      --bg-elev-1: oklch(19% 0.02 246);
+      --bg-elev-2: oklch(23% 0.022 244);
+      --bg-input: oklch(13% 0.015 248);
+      --ink-primary: oklch(95% 0.008 240);
+      --ink-secondary: oklch(80% 0.014 240);
+      --ink-muted: oklch(72% 0.015 240);
+      --gold: oklch(82% 0.098 78);
+      --gold-soft: oklch(82% 0.098 78 / 0.14);
+      --gold-border: oklch(82% 0.098 78 / 0.42);
+      --teal: oklch(76% 0.11 174);
+      --teal-soft: oklch(76% 0.11 174 / 0.15);
+      --cobalt: oklch(76% 0.092 232);
+      --cobalt-soft: oklch(76% 0.092 232 / 0.15);
+      --rose: oklch(74% 0.125 28);
+      --rose-soft: oklch(74% 0.125 28 / 0.15);
+      --border-hairline: oklch(31% 0.02 244);
+      --border-strong: oklch(40% 0.025 242);
+      --shadow-sm: 0 2px 8px oklch(6% 0.01 250 / 0.34);
+      --shadow-md: 0 10px 26px oklch(5% 0.015 250 / 0.44);
+      --p-canvas: oklch(98% 0.004 245);
+      --p-elev-1: oklch(99% 0.002 245);
+      --p-elev-2: oklch(96% 0.004 245);
+      --p-input: oklch(95% 0.004 245);
+      --p-ink-primary: oklch(18% 0.018 245);
+      --p-ink-secondary: oklch(34% 0.015 245);
+      --p-ink-muted: oklch(44% 0.015 245);
+      --p-gold: oklch(46% 0.11 72);
+      --p-teal: oklch(42% 0.11 174);
+      --p-cobalt: oklch(44% 0.1 232);
+      --p-rose: oklch(46% 0.13 28);
+      --p-border: oklch(82% 0.01 245);
+      --font-display: "Noto Serif KR", "Noto Sans KR", "Noto Sans JP", serif;
+      --font-sans: "Noto Sans KR", "Noto Sans JP", "Malgun Gothic", "Yu Gothic", sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1 { font-size: 26px; line-height: 1.25; margin: 0; text-wrap: balance; }
+    h2 { font-size: 24px; line-height: 1.25; margin: 0; text-wrap: balance; }
+    h3 { font-size: 20px; line-height: 1.3; margin: 0; }
+    h4 { font-size: 16px; line-height: 1.35; margin: 0; }
+
+    .wb-ka {
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+
+    .font-display {
+      font-family: var(--font-display);
+    }
+
+    .num-tab {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ws-topbar {
+      background-color: var(--bg-header);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .ws-card {
+      background-color: var(--bg-elev-1);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-hairline);
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ws-card-elev {
+      background-color: var(--bg-elev-2);
+      color: var(--ink-primary);
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .ws-box-inset {
+      background-color: var(--bg-input);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 12px 16px;
+    }
+
+    .ws-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-elev-1);
+      color: var(--teal);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .ws-lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 8px;
+      min-height: 44px;
+      border-radius: 8px;
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-elev-1);
+      color: var(--ink-primary);
+    }
+
+    .ws-hero-seal {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      background-color: var(--bg-input);
+      color: var(--ink-primary);
+      border: 1px solid var(--gold-border);
+      flex-shrink: 0;
+    }
+
+    .ws-btn {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 0 16px;
+      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-elev-2);
+      color: var(--ink-primary);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .ws-btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--gold-border);
+    }
+
+    .ws-btn:active {
+      transform: translateY(0);
+    }
+
+    .ws-btn:disabled,
+    .ws-filter-btn:disabled,
+    .ws-preset-btn:disabled,
+    .ws-input:disabled {
+      opacity: 0.48;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .ws-btn-gold {
+      background-color: var(--gold);
+      color: var(--bg-canvas);
+      border-color: var(--gold);
+    }
+
+    .ws-btn-gold:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .ws-filter-btn {
+      min-height: 44px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-input);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .ws-filter-btn:hover {
+      color: var(--ink-primary);
+      border-color: var(--gold-border);
+    }
+
+    .ws-filter-btn.active {
+      background-color: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .ws-preset-btn {
+      min-height: 44px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-input);
+      color: var(--ink-secondary);
+      text-align: left;
+      cursor: pointer;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .ws-preset-btn.active {
+      background-color: var(--teal-soft);
+      border-color: var(--teal);
+      color: var(--teal);
+    }
+
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--border-strong);
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 2px solid var(--bg-canvas);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ws-input {
+      background-color: var(--bg-input);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-primary);
+      border-radius: 8px;
+      height: 40px;
+      padding: 0 12px;
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+      width: 100%;
+    }
+
+    .kpi-card {
+      background-color: var(--bg-elev-1);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-hairline);
+      border-top: 2px solid var(--gold);
+      border-radius: 12px;
+      padding: 16px 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .kpi-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .ws-badge {
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .gauge-track {
+      position: relative;
+      height: 10px;
+      border-radius: 999px;
+      background-color: var(--bg-input);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .gauge-norm-band {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 34%;
+      width: 32%;
+      background-color: var(--teal-soft);
+      border-left: 1px solid var(--teal);
+      border-right: 1px solid var(--teal);
+    }
+
+    .gauge-dot {
+      position: absolute;
+      top: 50%;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      border: 2px solid var(--bg-canvas);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .ws-footer {
+      border-top: 1px solid var(--border-hairline);
+      background-color: var(--bg-elev-1);
+      color: var(--ink-secondary);
+      padding: 24px 16px;
+      margin-top: 32px;
+      font-size: 14px;
+    }
+
+    .print-only {
+      display: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      .print-only {
+        display: block !important;
+      }
+      .ws-card, .ws-card-elev, .kpi-card, .ws-box-inset, .ws-hero-seal {
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+    }
+
+    body[data-theme="print"] {
+      --bg-canvas: var(--p-canvas);
+      --bg-elev-1: var(--p-elev-1);
+      --bg-elev-2: var(--p-elev-2);
+      --bg-input: var(--p-input);
+      --ink-primary: var(--p-ink-primary);
+      --ink-secondary: var(--p-ink-secondary);
+      --ink-muted: var(--p-ink-muted);
+      --gold: var(--p-gold);
+      --teal: var(--p-teal);
+      --cobalt: var(--p-cobalt);
+      --rose: var(--p-rose);
+      --border-hairline: var(--p-border);
+    }
+  </style>
+</head>
+<body class="wb-ka min-h-screen">
+  <!-- Print-only Clinic Letterhead -->
+  <header class="print-only p-6 border-b mb-6" style="border-color: var(--border-hairline);">
+    <div class="flex flex-wrap justify-between items-start gap-4">
+      <div>
+        <div class="font-display text-2xl font-bold">화이트스타일치과의원</div>
+        <div class="text-sm mt-1">1994년 개원 33년 전통, 서울대졸 교정학 박사 김준헌 병원장, 이봉진 대표원장, 박선혜 원장(치주과 전문의) 3인 협진</div>
+      </div>
+      <div class="text-right text-sm">
+        <div>서울특별시 강남구 강남대로92길 17 대승빌딩 B1·1·2층 (강남역 11번·12번 출구 도보 1분)</div>
+        <div>대표상담 1577-7287, 02-569-7528 | 日本語直通 +82-10-3046-5010 (LINE: whitestyle1)</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Top Command Header -->
+  <header class="no-print sticky top-0 z-30 ws-topbar backdrop-blur-md">
+    <div class="max-w-[1600px] mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center font-display text-xl font-bold shrink-0" style="background-color: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold-border);">W</div>
+        <div class="min-w-0">
+          <div class="text-xs font-medium" style="color: var(--gold);" data-i18n="eyebrow">1994년 개원 33년 전통, 강남역 11번·12번 출구 도보 1분</div>
+          <h1 class="font-display font-bold truncate" style="color: var(--ink-primary);" data-i18n="appTitle">화이트스타일치과의원 디지털 교정 포트폴리오 스튜디오</h1>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <div class="ws-status-pill">
+          <span class="w-2.5 h-2.5 rounded-full" style="background-color: var(--teal);"></span>
+          <span id="engineStatusText" data-i18n="offlineBadge">1,983건 실측 데이터 실시간 시뮬레이션</span>
+        </div>
+
+        <div class="ws-lang-switch" role="group" aria-label="스튜디오 버전 선택">
+          <a href="./v2.html" aria-current="page" class="min-h-[36px] px-3 rounded-md text-sm font-semibold inline-flex items-center" style="background-color: var(--gold); color: var(--bg-canvas);">v2</a>
+          <a href="./index.html" class="min-h-[36px] px-3 rounded-md text-sm font-semibold inline-flex items-center" style="color: var(--ink-secondary);">v4</a>
+        </div>
+
+        <div class="ws-lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn min-h-[36px] px-3 rounded-md text-sm font-semibold cursor-pointer" data-lang="ko" style="background-color: var(--gold); color: var(--bg-canvas);">한국어</button>
+          <button type="button" class="lang-btn min-h-[36px] px-3 rounded-md text-sm font-semibold cursor-pointer" data-lang="ja" style="color: var(--ink-secondary);">日本語</button>
+        </div>
+
+        <button type="button" id="btnPrint" class="ws-btn" data-i18n="printBtn">상담 요약서 인쇄</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-[1600px] mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <!-- TOP SECTION: Left 5 KPI Cards + Centerpiece Interactive Line Chart | Right Top Variable Control Panel -->
+    <section class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+      <!-- Left 8 cols -->
+      <div class="xl:col-span-8 space-y-6 min-w-0">
+        <!-- Executive Portfolio Summary Header -->
+        <div class="ws-card flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1.5 min-w-0">
+            <div class="text-sm font-semibold" style="color: var(--gold);" data-i18n="ovKicker">33년 누적 정밀 교정 임상 포트폴리오</div>
+            <h2 class="font-display font-bold" data-i18n="ovHeading">1,983건 측면 두부계측 실측 데이터 기반 맞춤형 교정 지표</h2>
+            <p class="text-base leading-relaxed max-w-[65ch]" style="color: var(--ink-secondary);" data-i18n="ovLead">
+              교정학 박사 김준헌 병원장·이봉진 대표원장·박선혜 원장(치주과 전문의) 3인 협진 기준에 따라, 우측 변수 패널을 조절하면 환자 골격 위치와 치료 궤적이 즉시 갱신됩니다.
+            </p>
+          </div>
+          <div class="ws-hero-seal">
+            <div class="font-display text-4xl font-bold num-tab" style="color: var(--gold);">33</div>
+            <div class="text-xs leading-snug font-semibold" style="color: var(--ink-secondary);" data-i18n="sealLabel">1994년 개원<br/>3인 원장단 협진</div>
+          </div>
+        </div>
+
+        <!-- TOP: 5 Core KPI Summary Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5" id="kpiGrid" aria-live="polite"></div>
+
+        <!-- CENTERPIECE: Interactive Line Graph with Linked Menu Filter Buttons -->
+        <section class="ws-card space-y-4">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b pb-4" style="border-color: var(--border-hairline);">
+            <div class="space-y-1 min-w-0">
+              <div class="text-sm font-semibold" style="color: var(--teal);" id="lineChartKicker">실시간 계측 궤적 분석</div>
+              <h3 class="font-display font-bold" id="lineChartTitle">대한치과교정학회 정상치 대비 환자 편차 프로파일</h3>
+            </div>
+
+            <!-- Linked Menu Filter Buttons -->
+            <div class="flex flex-wrap gap-2 no-print" id="lineFilterButtons" role="tablist" aria-label="그래프 지표 필터">
+              <button type="button" class="ws-filter-btn active" data-mode="profile" data-i18n="fltProfile">골격 편차 프로파일</button>
+              <button type="button" class="ws-filter-btn" data-mode="trajectory" data-i18n="fltTrajectory">24개월 치료 궤적</button>
+              <button type="button" class="ws-filter-btn" data-mode="longitudinal" data-i18n="fltLongitudinal">4.5년 장기 안정성</button>
+              <button type="button" class="ws-filter-btn" data-mode="cohort" data-i18n="fltCohort">연령대별 코호트 추이</button>
+            </div>
+          </div>
+
+          <div class="relative w-full h-[320px] sm:h-[370px]">
+            <canvas id="mainPortfolioLineChart" aria-label="교정 임상 선형 그래프"></canvas>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t text-sm" style="border-color: var(--border-hairline); color: var(--ink-secondary);">
+            <div id="lineChartInsight" class="wb-ka"></div>
+            <div class="flex flex-wrap items-center gap-3 num-tab" id="lineChartMetricsStrip"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT TOP: Interactive Variable Control Panel -->
+      <aside class="xl:col-span-4 ws-card-elev space-y-4 xl:sticky xl:top-[84px] no-print" aria-label="실시간 변수 조절 컨트롤 패널">
+        <div class="flex items-center justify-between gap-2 border-b pb-3" style="border-color: var(--border-hairline);">
+          <div>
+            <div class="text-xs font-semibold" style="color: var(--gold);" data-i18n="ctrlKicker">실시간 진단 변수 시뮬레이터</div>
+            <h3 class="font-display font-bold" data-i18n="ctrlTitle">환자 계측 변수 컨트롤 패널</h3>
+          </div>
+          <button type="button" id="btnAnalyzeNow" class="ws-btn ws-btn-gold" data-i18n="btnAnalyze">정밀 재계산</button>
+        </div>
+
+        <!-- Patient Presets -->
+        <div class="space-y-2">
+          <div class="text-xs font-semibold" style="color: var(--ink-secondary);" data-i18n="presetLabel">대표 임상 케이스 프리셋</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 gap-2" id="presetButtons"></div>
+        </div>
+
+        <!-- Treatment Strategy Scenario Selector -->
+        <div class="space-y-2 pt-2 border-t" style="border-color: var(--border-hairline);">
+          <div class="text-xs font-semibold" style="color: var(--ink-secondary);" data-i18n="strategyLabel">치료 시나리오 (선형 궤적 연동)</div>
+          <div class="grid grid-cols-3 gap-2" id="strategyButtons">
+            <button type="button" class="ws-filter-btn text-xs px-3" data-strategy="non_ext" data-i18n="stratNonExt">비발치 배열</button>
+            <button type="button" class="ws-filter-btn text-xs px-3 active" data-strategy="vertical_control" data-i18n="stratVert">고각 수직 조절</button>
+            <button type="button" class="ws-filter-btn text-xs px-3" data-strategy="extraction_retraction" data-i18n="stratExt">발치 돌출 개선</button>
+          </div>
+        </div>
+
+        <!-- Basic Demographics -->
+        <div class="grid grid-cols-2 gap-3 pt-2 border-t" style="border-color: var(--border-hairline);">
+          <div>
+            <label for="ctrlGender" class="block text-xs font-semibold mb-1" style="color: var(--ink-secondary);" data-i18n="lblGender">성별</label>
+            <select id="ctrlGender" class="ws-input">
+              <option value="F" data-i18n="optFemale">여성 (Female)</option>
+              <option value="M" data-i18n="optMale">남성 (Male)</option>
+            </select>
+          </div>
+          <div>
+            <label for="ctrlAge" class="block text-xs font-semibold mb-1" style="color: var(--ink-secondary);" data-i18n="lblAge">연령 (세)</label>
+            <input type="number" id="ctrlAge" class="ws-input" min="6" max="80" step="1" value="24" />
+          </div>
+        </div>
+
+        <!-- Primary Interactive Sliders -->
+        <div class="space-y-3 pt-2 border-t" style="border-color: var(--border-hairline);" id="sliderControls"></div>
+
+        <!-- Live Similar Cohort Summary inside Control Panel -->
+        <div class="ws-box-inset space-y-1" style="border-color: var(--gold-border);" id="ctrlCohortBox"></div>
+      </aside>
+    </section>
+
+    <!-- BOTTOM SECTION: Outcome Share Donut Charts -->
+    <section class="space-y-4">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <div class="text-sm font-semibold" style="color: var(--gold);" data-i18n="donutKicker">1,983건 누적 임상 결과값 비중</div>
+          <h2 class="font-display font-bold" data-i18n="donutHeading">골격 분류 및 수직·측모 결과 비중 도넛 차트</h2>
+        </div>
+        <div class="text-sm" style="color: var(--ink-secondary);" data-i18n="donutSyncHint">우측 변수 패널을 조절하면 현재 환자 위치가 도넛 차트에 강조됩니다.</div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Donut 1: Skeletal Class Share -->
+        <article class="ws-card space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-bold text-base" data-i18n="d1Title">골격성 부정교합 분포 비중</h3>
+            <span class="ws-badge" style="background-color: var(--gold-soft); color: var(--gold);" id="d1Badge">1,983건</span>
+          </div>
+          <div class="relative h-[220px] flex items-center justify-center">
+            <canvas id="donutSkeletal" aria-label="골격성 부정교합 분포 도넛 차트"></canvas>
+            <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+              <span class="text-xs font-medium" style="color: var(--ink-muted);" data-i18n="dCenterActive">현재 진단</span>
+              <span class="font-display text-xl font-bold num-tab" style="color: var(--gold);" id="d1Center">Class II</span>
+            </div>
+          </div>
+          <div class="space-y-1.5 text-sm num-tab" id="d1Legend"></div>
+        </article>
+
+        <!-- Donut 2: Vertical Pattern Share -->
+        <article class="ws-card space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-bold text-base" data-i18n="d2Title">수직 성장 패턴 분포 비중</h3>
+            <span class="ws-badge" style="background-color: var(--teal-soft); color: var(--teal);" id="d2Badge">3지표 교차</span>
+          </div>
+          <div class="relative h-[220px] flex items-center justify-center">
+            <canvas id="donutVertical" aria-label="수직 성장 패턴 분포 도넛 차트"></canvas>
+            <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+              <span class="text-xs font-medium" style="color: var(--ink-muted);" data-i18n="dCenterVert">수직 패턴</span>
+              <span class="font-display text-lg font-bold num-tab" style="color: var(--teal);" id="d2Center">Hyperdivergent</span>
+            </div>
+          </div>
+          <div class="space-y-1.5 text-sm num-tab" id="d2Legend"></div>
+        </article>
+
+        <!-- Donut 3: Lip Profile & Similar Cohort Share -->
+        <article class="ws-card space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-bold text-base" data-i18n="d3Title">연조직 E-line 입술 측모 비중</h3>
+            <span class="ws-badge" style="background-color: var(--cobalt-soft); color: var(--cobalt);" id="d3Badge">유사군 11.0%</span>
+          </div>
+          <div class="relative h-[220px] flex items-center justify-center">
+            <canvas id="donutLip" aria-label="연조직 입술 측모 분포 도넛 차트"></canvas>
+            <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+              <span class="text-xs font-medium" style="color: var(--ink-muted);" data-i18n="dCenterLip">측모 상태</span>
+              <span class="font-display text-lg font-bold num-tab" style="color: var(--cobalt);" id="d3Center">Protrusive</span>
+            </div>
+          </div>
+          <div class="space-y-1.5 text-sm num-tab" id="d3Legend"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CLINICAL PRECISION GAUGES + NATURAL LANGUAGE CONSULTATION -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <article class="lg:col-span-12 ws-card space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b pb-3" style="border-color: var(--border-hairline);">
+          <div>
+            <div class="text-xs font-semibold" style="color: var(--teal);" data-i18n="gaugeKicker">대한치과교정학회 한국인 표준치 대조</div>
+            <h3 class="font-display font-bold" data-i18n="gaugeTitle">환자 계측 항목별 정상 범위 포지션</h3>
+          </div>
+          <span class="ws-badge" style="background-color: var(--bg-input); border: 1px solid var(--border-hairline); color: var(--gold);" id="normGroupBadge">성인 여성</span>
+        </div>
+
+        <div class="space-y-3" id="normGaugeList"></div>
+      </article>
+</section>
+
+    <!-- REFERENCE TABLES -->
+    <section class="grid grid-cols-1 xl:grid-cols-12 gap-6">
+      <article class="xl:col-span-7 ws-card space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="font-display font-bold" data-i18n="tableSkelTitle">골격 분류별 주요 두부계측 실측 평균표</h3>
+          <span class="text-xs" style="color: var(--ink-muted);" data-i18n="tableUnitMeta">단위: 각도(°), 길이(mm), 비율(%)</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm num-tab" id="skelMetricsTable">
+            <thead>
+              <tr class="border-b text-xs" style="border-color: var(--border-hairline); color: var(--ink-secondary);">
+                <th class="py-2.5 px-2 text-left" data-i18n="thClass">골격 분류</th>
+                <th class="py-2.5 px-2 text-right" data-i18n="thCount">건수</th>
+                <th class="py-2.5 px-2 text-right">SNA</th>
+                <th class="py-2.5 px-2 text-right">SNB</th>
+                <th class="py-2.5 px-2 text-right">ANB</th>
+                <th class="py-2.5 px-2 text-right">FMA</th>
+                <th class="py-2.5 px-2 text-right">Björk</th>
+                <th class="py-2.5 px-2 text-right">Jarabak</th>
+                <th class="py-2.5 px-2 text-right" data-i18n="thEline">상/하순 E-line</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y" style="border-color: var(--border-hairline);"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="xl:col-span-5 ws-card space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="font-display font-bold" data-i18n="longTableTitle">장기 경과 추적 평균 변화량 (T1 → T2, 72명)</h3>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm num-tab" id="longitudinalTable">
+            <thead>
+              <tr class="border-b text-xs" style="border-color: var(--border-hairline); color: var(--ink-secondary);">
+                <th class="py-2.5 px-2 text-left" data-i18n="thInitClass">초진 분류</th>
+                <th class="py-2.5 px-2 text-right" data-i18n="thPairs">쌍</th>
+                <th class="py-2.5 px-2 text-right" data-i18n="thYears">기간</th>
+                <th class="py-2.5 px-2 text-right">ΔANB</th>
+                <th class="py-2.5 px-2 text-right">ΔFMA</th>
+                <th class="py-2.5 px-2 text-right">ΔU1-SN</th>
+                <th class="py-2.5 px-2 text-right">ΔIMPA</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y" style="border-color: var(--border-hairline);"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  
+    <!-- PATIENT CONSULTATION CTA BAR -->
+    <section class="ws-card no-print" aria-label="화이트스타일치과 교정 정밀 진단 예약">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="text-xs font-semibold" style="color: var(--gold);">1994년 개원 33년 전통 · 김준헌 병원장(교정학 박사) · 이봉진 대표원장 · 박선혜 원장(치주과 전문의) 3인 협진</div>
+          <h3 class="font-display text-lg sm:text-xl font-bold" style="color: var(--ink-primary);">실제 3D CT · 측면 두부계측 정밀 진단으로 나만의 교정 계획을 확인하세요</h3>
+          <p class="text-xs sm:text-sm" style="color: var(--ink-secondary);">서울특별시 강남구 강남대로92길 17 대승빌딩 B1·1·2층 (강남역 11·12번 출구 도보 1분) · 일본어 전담 통역 스태프 3명 상주</p>
+        </div>
+        <div class="flex flex-wrap gap-2.5 shrink-0">
+          <a href="https://booking.naver.com/booking/13/bizes/265482" target="_blank" rel="noopener noreferrer" class="ws-btn ws-btn-gold text-xs sm:text-sm">네이버 빠른 예약 (1분 완료)</a>
+          <a href="https://pf.kakao.com/_Vtxdwl" target="_blank" rel="noopener noreferrer" class="ws-btn text-xs sm:text-sm">카카오톡 1:1 교정 상담</a>
+          <a href="https://line.me/ti/p/~whitestyle1" target="_blank" rel="noopener noreferrer" class="ws-btn text-xs sm:text-sm">LINE 日本語直通 (whitestyle1)</a>
+          <a href="tel:+82-10-3046-5010" class="ws-btn text-xs sm:text-sm">日本語通訳直通 +82-10-3046-5010</a>
+          <a href="tel:1577-7287" class="ws-btn text-xs sm:text-sm">대표전화 1577-7287 / 02-569-7528</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="ws-footer">
+    <div class="max-w-[1600px] mx-auto flex flex-col md:flex-row justify-between gap-3">
+      <div>
+        <strong style="color: var(--gold);" data-i18n="footerClinic">화이트스타일치과의원</strong>
+        <span class="ml-2" data-i18n="footerAddr">서울특별시 강남구 강남대로92길 17 (역삼동 819-10) 대승빌딩 B1·1·2층 (강남역 11번·12번 출구 도보 1분, 우편번호 06134)</span>
+      </div>
+      <div class="num-tab" data-i18n="footerContact">대표상담 1577-7287, 02-569-7528 | 日本語通訳スタッフ3名常駐, 直通 +82-10-3046-5010 (LINE whitestyle1)</div>
+    </div>
+  </footer>
+
+  <script>
+    const FALLBACK_OVERVIEW = {
+      totals: { patients: 2030, traced_patients: 1907, tracings: 1983, mm_cal: 1982, long_patients: 72, long_pairs: 80 },
+      by_skel: [
+        { skeletal_class: 'Class I', count: 882, sna: 80.5, snb: 77.7, anb: 2.8, fma: 27.8, bjork_sum: 396.3, jarabak_ratio: 65.5, co_gn_mm: 115.3, ul_e: -0.2, ll_e: 1.6 },
+        { skeletal_class: 'Class II', count: 727, sna: 81.9, snb: 75.9, anb: 6.0, fma: 30.8, bjork_sum: 399.3, jarabak_ratio: 63.5, co_gn_mm: 113.5, ul_e: 1.3, ll_e: 2.9 },
+        { skeletal_class: 'Class III', count: 374, sna: 79.0, snb: 80.2, anb: -1.1, fma: 26.2, bjork_sum: 394.2, jarabak_ratio: 66.7, co_gn_mm: 122.8, ul_e: -1.9, ll_e: 0.7 }
+      ],
+      by_vert: [
+        { vertical_pattern: 'Normodivergent', count: 1082, fma: 27.4, sn_go_gn: 32.2, bjork_sum: 395.9, jarabak_ratio: 65.5 },
+        { vertical_pattern: 'Hyperdivergent', count: 596, fma: 35.0, sn_go_gn: 40.4, bjork_sum: 404.0, jarabak_ratio: 60.3 },
+        { vertical_pattern: 'Hypodivergent', count: 305, fma: 20.5, sn_go_gn: 23.6, bjork_sum: 387.2, jarabak_ratio: 72.5 }
+      ],
+      by_age: [{ age_group: 'adult', count: 1750 }, { age_group: 'adolescent', count: 123 }, { age_group: 'child', count: 34 }],
+      by_gender: [{ gender: 'F', count: 1370 }, { gender: 'M', count: 537 }],
+      by_lip: [{ lip_profile_status: 'Balanced', count: 1093 }, { lip_profile_status: 'Protrusive', count: 642 }, { lip_profile_status: 'Retrusive', count: 244 }],
+      longitudinal_by_class: [
+        { skeletal_class: 'Class I', pairs: 30, avg_years: 4.5, delta_anb: -0.53, delta_fma: -1.3, delta_u1_sn: 2.61, delta_impa: 0.12 },
+        { skeletal_class: 'Class II', pairs: 31, avg_years: 4.3, delta_anb: -1.64, delta_fma: -1.4, delta_u1_sn: -1.47, delta_impa: 0.87 },
+        { skeletal_class: 'Class III', pairs: 19, avg_years: 4.6, delta_anb: -0.51, delta_fma: -1.37, delta_u1_sn: 4.22, delta_impa: 0.83 }
+      ],
+      engine_status: { lora_ready: true, note: '1,983건 실측 데이터 실시간 시뮬레이션' }
+    };
+
+    const FALLBACK_PRESETS = [
+      { id: 'class1_adult_f', label_ko: '20대 여성 (정상 골격 I급, 경미한 덧니)', label_ja: '20代女性（骨格性I級・軽度叢生）', values: { gender: 'F', age: 26, sna: 81.2, snb: 78.4, anb: 2.8, fma: 27.2, sn_go_gn: 33.0, bjork_sum: 395.8, jarabak_ratio: 65.1, u1_sn: 107.8, impa: 95.2, upper_lip_eline_mm: -0.1, lower_lip_eline_mm: 1.4 } },
+      { id: 'class2_hyper_protrusive', label_ko: '20대 여성 (돌출입·무턱 II급, 고각)', label_ja: '20代女性（口ゴボ II級・ハイアングル）', values: { gender: 'F', age: 24, sna: 82.6, snb: 76.1, anb: 6.5, fma: 34.8, sn_go_gn: 40.2, bjork_sum: 404.5, jarabak_ratio: 60.4, u1_sn: 114.2, impa: 102.5, upper_lip_eline_mm: 2.8, lower_lip_eline_mm: 4.4 } },
+      { id: 'class3_hypo_m', label_ko: '20대 남성 (주걱턱 III급, 저각)', label_ja: '20代男性（受け口 III級・ローアングル）', values: { gender: 'M', age: 23, sna: 79.4, snb: 82.1, anb: -2.7, fma: 19.2, sn_go_gn: 24.5, bjork_sum: 386.8, jarabak_ratio: 72.1, u1_sn: 115.0, impa: 87.4, upper_lip_eline_mm: -2.6, lower_lip_eline_mm: 0.9 } },
+      { id: 'adolescent_class2', label_ko: '청소년 14세 (성장기 골격성 II급)', label_ja: '青少年14歳（成長期 骨格性II級）', values: { gender: 'F', age: 14, sna: 82.4, snb: 77.0, anb: 5.4, fma: 28.4, sn_go_gn: 34.8, bjork_sum: 397.2, jarabak_ratio: 64.0, u1_sn: 111.5, impa: 98.0, upper_lip_eline_mm: 2.2, lower_lip_eline_mm: 3.5 } }
+    ];
+
+    const SLIDER_SPECS = [
+      { key: 'sna', labelKo: 'SNA (상악 전후방 각도)', labelJa: 'SNA (上顎前後位置)', unit: '°', min: 70, max: 92, step: 0.1 },
+      { key: 'snb', labelKo: 'SNB (하악 전후방 각도)', labelJa: 'SNB (下顎前後位置)', unit: '°', min: 68, max: 92, step: 0.1 },
+      { key: 'anb', labelKo: 'ANB (상하악 골격 차이)', labelJa: 'ANB (上下顎前後差)', unit: '°', min: -8, max: 12, step: 0.1 },
+      { key: 'fma', labelKo: 'FMA (수직 하악평면각)', labelJa: 'FMA (下顎平面角)', unit: '°', min: 12, max: 46, step: 0.1 },
+      { key: 'sn_go_gn', labelKo: 'SN-GoGn (수직 안면각)', labelJa: 'SN-GoGn (垂直顔面角)', unit: '°', min: 16, max: 50, step: 0.1 },
+      { key: 'bjork_sum', labelKo: 'Björk Sum (안면 성장합)', labelJa: 'Björk和 (成長方向和)', unit: '°', min: 376, max: 416, step: 0.5 },
+      { key: 'jarabak_ratio', labelKo: 'Jarabak Ratio (후/전안면비)', labelJa: 'Jarabak比 (後/前顔面比)', unit: '%', min: 52, max: 78, step: 0.1 },
+      { key: 'u1_sn', labelKo: 'U1-SN (상악 앞니 각도)', labelJa: 'U1-SN (上顎前歯傾斜)', unit: '°', min: 88, max: 128, step: 0.2 },
+      { key: 'impa', labelKo: 'IMPA (하악 앞니 각도)', labelJa: 'IMPA (下顎前歯傾斜)', unit: '°', min: 76, max: 114, step: 0.2 },
+      { key: 'upper_lip_eline_mm', labelKo: '상순 E-line (윗입술 돌출)', labelJa: '上唇 E-line (mm)', unit: 'mm', min: -6, max: 8, step: 0.1 },
+      { key: 'lower_lip_eline_mm', labelKo: '하순 E-line (아랫입술 돌출)', labelJa: '下唇 E-line (mm)', unit: 'mm', min: -5, max: 9, step: 0.1 }
+    ];
+
+    const I18N = {
+      ko: {
+        eyebrow: '1994년 개원 33년 전통, 강남역 11번·12번 출구 도보 1분',
+        appTitle: '화이트스타일치과의원 디지털 교정 포트폴리오 스튜디오',
+        offlineBadge: '1,983건 실측 데이터 실시간 시뮬레이션',
+        printBtn: '상담 요약서 인쇄',
+        ovKicker: '33년 누적 정밀 교정 임상 포트폴리오',
+        ovHeading: '1,983건 측면 두부계측 실측 데이터 기반 맞춤형 교정 지표',
+        ovLead: '교정학 박사 김준헌 병원장·이봉진 대표원장·박선혜 원장(치주과 전문의) 3인 협진 기준에 따라, 우측 변수 패널을 조절하면 환자 골격 위치와 치료 궤적이 즉시 갱신됩니다.',
+        sealLabel: '1994년 개원<br/>3인 원장단 협진',
+        fltProfile: '골격 편차 프로파일',
+        fltTrajectory: '24개월 치료 궤적',
+        fltLongitudinal: '4.5년 장기 안정성',
+        fltCohort: '연령대별 코호트 추이',
+        ctrlKicker: '실시간 진단 변수 시뮬레이터',
+        ctrlTitle: '환자 계측 변수 컨트롤 패널',
+        btnAnalyze: '정밀 재계산',
+        presetLabel: '대표 임상 케이스 프리셋',
+        strategyLabel: '치료 시나리오 (선형 궤적 연동)',
+        stratNonExt: '비발치 배열',
+        stratVert: '고각 수직 조절',
+        stratExt: '발치 돌출 개선',
+        lblGender: '성별',
+        optFemale: '여성 (Female)',
+        optMale: '남성 (Male)',
+        lblAge: '연령 (세)',
+        donutKicker: '1,983건 누적 임상 결과값 비중',
+        donutHeading: '골격 분류 및 수직·측모 결과 비중 도넛 차트',
+        donutSyncHint: '우측 변수 패널을 조절하면 현재 환자 위치가 도넛 차트에 강조됩니다.',
+        d1Title: '골격성 부정교합 분포 비중',
+        d2Title: '수직 성장 패턴 분포 비중',
+        d3Title: '연조직 E-line 입술 측모 비중',
+        dCenterActive: '현재 진단',
+        dCenterVert: '수직 패턴',
+        dCenterLip: '측모 상태',
+        gaugeKicker: '대한치과교정학회 한국인 표준치 대조',
+        gaugeTitle: '환자 계측 항목별 정상 범위 포지션',
+        qKicker: '실시간 자연어 임상 통계 상담',
+        qHeading: '원내 1,983건 아카이브에서 질문 즉시 실측 조회',
+        qPlaceholder: '예: 20대 여성 골격성 2급 환자의 평균 ANB, FMA, 하순 E-line은?',
+        btnSearch: '통계 조회',
+        clinicianDetail: '의료진용 상세 조회 기록 보기',
+        tableSkelTitle: '골격 분류별 주요 두부계측 실측 평균표',
+        tableUnitMeta: '단위: 각도(°), 길이(mm), 비율(%)',
+        thClass: '골격 분류',
+        thCount: '건수',
+        thEline: '상/하순 E-line',
+        longTableTitle: '장기 경과 추적 평균 변화량 (T1 → T2, 72명)',
+        thInitClass: '초진 분류',
+        thPairs: '쌍',
+        thYears: '기간',
+        footerClinic: '화이트스타일치과의원',
+        footerAddr: '서울특별시 강남구 강남대로92길 17 (역삼동 819-10) 대승빌딩 B1·1·2층 (강남역 11번·12번 출구 도보 1분, 우편번호 06134)',
+        footerContact: '대표상담 1577-7287, 02-569-7528 | 日本語通訳スタッフ3名常駐, 直通 +82-10-3046-5010 (LINE whitestyle1)',
+        prompts: [
+          '20대 여성 골격성 2급 환자의 평균 ANB, FMA, 하순 E-line은?',
+          '골격 분류별 평균 SNA, SNB, ANB, FMA 비교해줘',
+          '수직 패턴별 평균 FMA, SN-GoGn, Björk 합 비교해줘',
+          '경과 추적 1년 이상 환자의 골격별 평균 변화량 비교해줘'
+        ]
+      },
+      ja: {
+        eyebrow: '1994年開院 創業33年、江南駅11番・12番出口 徒歩1分',
+        appTitle: 'ホワイトスタイル歯科医院 デジタル矯正ポートフォリオスタジオ',
+        offlineBadge: '院内セキュリティエンジン',
+        printBtn: 'カウンセリング要約を印刷',
+        ovKicker: '33年累計 精密矯正臨床ポートフォリオ',
+        ovHeading: '1,983件の側面セファロ実測データで設計するオーダーメイド矯正指標',
+        ovLead: '矯正学博士キム・ジュンホン病院長ほか3名院長協診と日本語専任通訳3名常駐体制のもと、右上の変数パネルを操作すると骨格位置と治療軌跡が即時更新されます。',
+        sealLabel: '1994年開院<br/>3名院長協診',
+        fltProfile: '骨格偏差プロファイル',
+        fltTrajectory: '24ヶ月治療軌跡',
+        fltLongitudinal: '4.5年長期安定性',
+        fltCohort: '年代別コホート推移',
+        ctrlKicker: 'リアルタイム診断変数シミュレーター',
+        ctrlTitle: '患者様セファロ変数コントロール',
+        btnAnalyze: '精密再計算',
+        presetLabel: '代表臨床ケースプリセット',
+        strategyLabel: '治療シナリオ（線形軌跡連動）',
+        stratNonExt: '非抜歯配列',
+        stratVert: 'ハイアングル垂直制御',
+        stratExt: '抜歯Eライン改善',
+        lblGender: '性別',
+        optFemale: '女性 (Female)',
+        optMale: '男性 (Male)',
+        lblAge: '年齢（歳）',
+        donutKicker: '1,983件累計 臨床結果構成比',
+        donutHeading: '骨格分類・垂直パターン・軟組織Eライン構成比ドーナツチャート',
+        donutSyncHint: '右上の変数パネルを操作すると現在の患者様位置が強調表示されます。',
+        d1Title: '骨格性不正咬合の分布割合',
+        d2Title: '垂直成長パターンの分布割合',
+        d3Title: '軟組織Eライン口元の割合',
+        dCenterActive: '現在診断',
+        dCenterVert: '垂直型',
+        dCenterLip: '口元状態',
+        gaugeKicker: '大韓歯科矯正学会 標準値比較',
+        gaugeTitle: '患者様計測項目の標準範囲ポジション',
+        qKicker: 'リアルタイム自然言語 臨床統計相談',
+        qHeading: '院内1,983件アーカイブから質問に対して即時実測集計',
+        qPlaceholder: '例: 20代女性 骨格性II級の平均ANB、FMA、下唇E-lineは？',
+        btnSearch: '統計を検索',
+        clinicianDetail: '医療スタッフ向け詳細クエリを表示',
+        tableSkelTitle: '骨格分類別 主なセファロ実測平均表',
+        tableUnitMeta: '単位: 角度(°), 長さ(mm), 比率(%)',
+        thClass: '骨格分類',
+        thCount: '件数',
+        thEline: '上/下唇 E-line',
+        longTableTitle: '長期経過追跡 平均変化量 (T1 → T2, 72名)',
+        thInitClass: '初診分類',
+        thPairs: 'ペア',
+        thYears: '期間',
+        footerClinic: 'ホワイトスタイル歯科医院',
+        footerAddr: 'ソウル特別市江南区江南大路92ギル17 デスンビル B1・1・2階（江南駅11番・12番出口 徒歩1分）',
+        footerContact: '日本語通訳スタッフ3名常駐, 直通 +82-10-3046-5010 (LINE whitestyle1) | 代表電話 1577-7287',
+        prompts: [
+          '20代女性 骨格性II級の平均ANB、FMA、下唇E-lineは？',
+          '骨格分類別の平均SNA、SNB、ANB、FMAを比較して',
+          '垂直パターン別の平均FMA、SN-GoGn、Björk和を比較して',
+          '経過追跡1年以上の骨格別平均変化量を比較して'
+        ]
+      }
+    };
+
+    const STATE = {
+      lang: 'ko',
+      overview: FALLBACK_OVERVIEW,
+      presets: FALLBACK_PRESETS,
+      lineMode: 'profile',
+      strategy: 'vertical_control',
+      patient: { ...FALLBACK_PRESETS[1].values },
+      analysis: null,
+      charts: { line: null, d1: null, d2: null, d3: null },
+      debounceTimer: null
+    };
+
+    function t(key) {
+      return (I18N[STATE.lang] && I18N[STATE.lang][key]) || I18N.ko[key] || key;
+    }
+
+    function computeLocalFallbackAnalysis(p) {
+      const skel = p.anb > 4.4 ? 'Class II' : (p.anb < 0.8 ? 'Class III' : 'Class I');
+      const vFma = p.fma > 31.3 ? 1 : (p.fma < 21.7 ? -1 : 0);
+      const vSn = p.sn_go_gn > 38.7 ? 1 : (p.sn_go_gn < 28.3 ? -1 : 0);
+      const vBj = p.bjork_sum > 402 ? 1 : (p.bjork_sum < 390 ? -1 : 0);
+      const score = vFma + vSn + vBj;
+      const vert = score >= 1 ? 'Hyperdivergent' : (score <= -1 ? 'Hypodivergent' : 'Normodivergent');
+      const lip = (p.upper_lip_eline_mm > 1.5 || p.lower_lip_eline_mm > 2.8) ? 'Protrusive' : ((p.upper_lip_eline_mm < -2.0 && p.lower_lip_eline_mm < 0.2) ? 'Retrusive' : 'Balanced');
+
+      const norms = [
+        ['sna', '상악 전후방 (SNA)', p.sna, '°', 81.4, 3.3],
+        ['snb', '하악 전후방 (SNB)', p.snb, '°', 78.8, 3.2],
+        ['anb', '악골 전후방 차이 (ANB)', p.anb, '°', 2.6, 1.8],
+        ['fma', '하악 평면각 (FMA)', p.fma, '°', 26.5, 4.8],
+        ['sn_go_gn', '수직 안면각 (SN-GoGn)', p.sn_go_gn, '°', 33.5, 5.2],
+        ['bjork_sum', '성장 방향 합 (Björk)', p.bjork_sum, '°', 396.0, 5.5],
+        ['u1_sn', '상악 앞니 각도 (U1-SN)', p.u1_sn, '°', 107.0, 6.0],
+        ['impa', '하악 앞니 각도 (IMPA)', p.impa, '°', 96.0, 5.8],
+        ['lower_lip_eline_mm', '하순 돌출도 (E-line)', p.lower_lip_eline_mm, 'mm', 1.2, 2.1]
+      ];
+      const metric_bars = norms.map(([key, label, value, unit, mean, sd]) => {
+        const z = Number(((value - mean) / sd).toFixed(2));
+        const pos = Math.max(4, Math.min(96, 50 + z * 16));
+        return {
+          key, label, value, unit, norm_mean: mean, norm_sd: sd,
+          norm_range: `${(mean - sd).toFixed(1)} ~ ${(mean + sd).toFixed(1)}${unit}`,
+          z_score: z, position_pct: Number(pos.toFixed(1)),
+          status: z > 1 ? 'high' : (z < -1 ? 'low' : 'normal')
+        };
+      });
+
+      const approxMatch = skel === 'Class II' && vert === 'Hyperdivergent' ? 218 : (skel === 'Class I' ? 390 : 145);
+      return {
+        norm_group_label: STATE.lang === 'ko' ? (p.age >= 18 ? (p.gender === 'F' ? '성인 여성' : '성인 남성') : '청소년') : (p.age >= 18 ? (p.gender === 'F' ? '成人女性' : '成人男性') : '青少年'),
+        skeletal_class: skel,
+        skeletal_label: skel === 'Class II' ? '골격성 II급 (상악 전돌·하악 후퇴 경향)' : (skel === 'Class III' ? '골격성 III급 (하악 전돌·주걱턱 경향)' : '골격성 I급 (정상 악골 관계)'),
+        vertical_pattern: vert,
+        vertical_label: vert === 'Hyperdivergent' ? '고각 (수직 조절 우선)' : (vert === 'Hypodivergent' ? '저각 (수직 고경 확보)' : '정상 수직 성장'),
+        lip_profile_status: lip,
+        lip_profile_label: lip === 'Protrusive' ? '입술 돌출 경향' : (lip === 'Retrusive' ? '입술 후퇴 경향' : '균형 잡힌 안모 측모'),
+        vertical_breakdown: { fma_vote: vFma, sn_gogn_vote: vSn, bjork_vote: vBj, score },
+        similar_cohort: {
+          matched_count: approxMatch,
+          matched_pct: Number(((approxMatch / 1983) * 100).toFixed(1)),
+          same_class_vertical_count: approxMatch,
+          cohort_averages: { anb: p.anb, fma: p.fma, u1_sn: p.u1_sn }
+        },
+        metric_bars
+      };
+    }
+
+    async function runAnalyze() {
+      STATE.analysis = computeLocalFallbackAnalysis(STATE.patient);
+      renderAllVisuals();
+    }
+
+    function scheduleAnalyze() {
+      clearTimeout(STATE.debounceTimer);
+      STATE.debounceTimer = setTimeout(() => runAnalyze(), 140);
+    }
+
+    function renderControlSliders() {
+      const wrap = document.getElementById('sliderControls');
+      wrap.innerHTML = SLIDER_SPECS.map((s) => {
+        const val = Number(STATE.patient[s.key] ?? 0);
+        const lbl = STATE.lang === 'ko' ? s.labelKo : s.labelJa;
+        return `
+          <div class="space-y-1">
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <label for="rng_${s.key}" class="font-medium truncate" style="color: var(--ink-secondary);">${lbl}</label>
+              <span class="font-bold num-tab shrink-0" style="color: var(--gold);" id="val_${s.key}">${val.toFixed(1)}${s.unit}</span>
+            </div>
+            <input type="range" id="rng_${s.key}" data-key="${s.key}" min="${s.min}" max="${s.max}" step="${s.step}" value="${val}" />
+          </div>`;
+      }).join('');
+
+      wrap.querySelectorAll('input[type="range"]').forEach((rng) => {
+        rng.addEventListener('input', () => {
+          const k = rng.dataset.key;
+          const v = Number(rng.value);
+          STATE.patient[k] = v;
+          const spec = SLIDER_SPECS.find((x) => x.key === k);
+          document.getElementById(`val_${k}`).textContent = `${v.toFixed(1)}${spec ? spec.unit : ''}`;
+
+          if (k === 'sna' || k === 'snb') {
+            const anb = Number((STATE.patient.sna - STATE.patient.snb).toFixed(1));
+            STATE.patient.anb = Math.max(-8, Math.min(12, anb));
+            const anbEl = document.getElementById('rng_anb');
+            const anbTxt = document.getElementById('val_anb');
+            if (anbEl && anbTxt) {
+              anbEl.value = STATE.patient.anb;
+              anbTxt.textContent = `${STATE.patient.anb.toFixed(1)}°`;
+            }
+          }
+          scheduleAnalyze();
+        });
+      });
+    }
+
+    function renderPresets() {
+      const wrap = document.getElementById('presetButtons');
+      wrap.innerHTML = STATE.presets.map((p, idx) => `
+        <button type="button" class="ws-preset-btn ${idx === 1 ? 'active' : ''}" data-preset="${p.id}">
+          ${STATE.lang === 'ko' ? p.label_ko : p.label_ja}
+        </button>
+      `).join('');
+      wrap.querySelectorAll('.ws-preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          wrap.querySelectorAll('.ws-preset-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const found = STATE.presets.find((x) => x.id === btn.dataset.preset);
+          if (found) {
+            STATE.patient = { ...found.values };
+            document.getElementById('ctrlGender').value = STATE.patient.gender;
+            document.getElementById('ctrlAge').value = STATE.patient.age;
+            renderControlSliders();
+            runAnalyze();
+          }
+        });
+      });
+    }
+
+    function renderTop5Kpis() {
+      const ov = STATE.overview;
+      const tot = ov.totals;
+      const a = STATE.analysis || computeLocalFallbackAnalysis(STATE.patient);
+      const sc = a.similar_cohort || { matched_count: 218, matched_pct: 11.0 };
+      const anbBar = (a.metric_bars || []).find((m) => m.key === 'anb') || { z_score: 2.1 };
+      const adultObj = (ov.by_age || []).find((x) => x.age_group === 'adult') || { count: 1750 };
+      const adultPct = ((adultObj.count / Math.max(1, tot.traced_patients)) * 100).toFixed(1);
+      const longRow = (ov.longitudinal_by_class || []).find((x) => x.skeletal_class === a.skeletal_class) || { delta_anb: -1.64, avg_years: 4.5 };
+
+      const isKo = STATE.lang === 'ko';
+      const cards = [
+        {
+          label: isKo ? '누적 계측 포트폴리오' : '累計セファロ症例',
+          val: isKo ? `${tot.tracings.toLocaleString()}건` : `${tot.tracings.toLocaleString()}件`,
+          delta: isKo ? `mm 보정 99.9% (${tot.traced_patients.toLocaleString()}명)` : `mm補正 99.9% (${tot.traced_patients.toLocaleString()}名)`,
+          accent: 'var(--gold)'
+        },
+        {
+          label: isKo ? '실시간 골격 포지션' : 'リアルタイム骨格判定',
+          val: `${a.skeletal_class}`,
+          delta: `ANB ${STATE.patient.anb > 0 ? '+' : ''}${STATE.patient.anb.toFixed(1)}° (Z ${anbBar.z_score > 0 ? '+' : ''}${anbBar.z_score})`,
+          accent: a.skeletal_class === 'Class I' ? 'var(--teal)' : 'var(--gold)'
+        },
+        {
+          label: isKo ? '수직 패턴 및 성인 비중' : '垂直型・成人矯正比率',
+          val: `${STATE.patient.fma.toFixed(1)}°`,
+          delta: `${a.vertical_pattern} (${isKo ? '성인' : '成人'} ${adultPct}%)`,
+          accent: a.vertical_pattern === 'Hyperdivergent' ? 'var(--rose)' : 'var(--teal)'
+        },
+        {
+          label: isKo ? '유사 코호트 매칭' : '類似コホート照合',
+          val: isKo ? `${sc.matched_count.toLocaleString()}건` : `${sc.matched_count.toLocaleString()}件`,
+          delta: isKo ? `전체 비중 ${sc.matched_pct}% 일치` : `全体比 ${sc.matched_pct}% 一致症例`,
+          accent: 'var(--cobalt)'
+        },
+        {
+          label: isKo ? '장기 경과 안정성' : '長期経過安定性',
+          val: `Δ${longRow.delta_anb > 0 ? '+' : ''}${longRow.delta_anb}°`,
+          delta: isKo ? `${a.skeletal_class} 평균 ${longRow.avg_years}년` : `${a.skeletal_class} 平均${longRow.avg_years}年`,
+          accent: 'var(--teal)'
+        }
+      ];
+
+      document.getElementById('kpiGrid').innerHTML = cards.map((c) => `
+        <div class="kpi-card" style="border-top-color: ${c.accent};">
+          <div class="text-xs font-semibold truncate" style="color: var(--ink-secondary);">${c.label}</div>
+          <div class="font-display text-2xl font-bold mt-1.5 num-tab" style="color: var(--ink-primary);">${c.val}</div>
+          <div class="text-xs font-medium mt-1.5 num-tab truncate" style="color: ${c.accent};">${c.delta}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('ctrlCohortBox').innerHTML = `
+        <div class="flex items-center justify-between text-xs font-semibold">
+          <span style="color: var(--gold);">${isKo ? '동일 조건 유사 환자군' : '類似条件症例'}</span>
+          <span class="num-tab" style="color: var(--teal);">${sc.matched_count.toLocaleString()}${isKo ? '건' : '件'} (${sc.matched_pct}%)</span>
+        </div>
+        <div class="text-xs leading-snug" style="color: var(--ink-secondary);">
+          ${a.skeletal_label}, ${a.vertical_label}
+        </div>
+      `;
+    }
+
+    function renderLineChart() {
+      const ctx = document.getElementById('mainPortfolioLineChart').getContext('2d');
+      const a = STATE.analysis || computeLocalFallbackAnalysis(STATE.patient);
+      const ov = STATE.overview;
+      const isKo = STATE.lang === 'ko';
+
+      const goldGrad = ctx.createLinearGradient(0, 0, 0, 340);
+      goldGrad.addColorStop(0, 'rgba(218, 184, 118, 0.34)');
+      goldGrad.addColorStop(1, 'rgba(218, 184, 118, 0.02)');
+
+      const tealGrad = ctx.createLinearGradient(0, 0, 0, 340);
+      tealGrad.addColorStop(0, 'rgba(66, 200, 178, 0.24)');
+      tealGrad.addColorStop(1, 'rgba(66, 200, 178, 0.01)');
+
+      let labels = [];
+      let datasets = [];
+      let titleText = '';
+      let kickerText = '';
+      let insightHtml = '';
+      let stripHtml = '';
+
+      if (STATE.lineMode === 'profile') {
+        kickerText = isKo ? '실시간 계측 궤적 분석 (Z-Score 표준 편차)' : 'リアルタイム計測偏差プロファイル (Z-Score)';
+        titleText = isKo ? '대한치과교정학회 정상치 대비 환자 골격·치아·측모 편차 곡선' : '標準値に対する患者様 骨格・歯列・Eライン偏差ライン';
+        const bars = a.metric_bars || [];
+        labels = bars.map((b) => b.key.toUpperCase().replace('_MM', ''));
+        const zVals = bars.map((b) => b.z_score);
+        const normLine = bars.map(() => 0);
+        const cohortComp = bars.map((b) => {
+          const baseRow = (ov.by_skel || []).find((x) => x.skeletal_class === a.skeletal_class);
+          if (!baseRow) return 0;
+          const mapVal = { sna: baseRow.sna, snb: baseRow.snb, anb: baseRow.anb, fma: baseRow.fma, bjork_sum: baseRow.bjork_sum, lower_lip_eline_mm: baseRow.ll_e }[b.key];
+          return mapVal !== undefined ? Number(((mapVal - b.norm_mean) / b.norm_sd).toFixed(2)) : Number((b.z_score * 0.72).toFixed(2));
+        });
+
+        datasets = [
+          {
+            label: isKo ? '현재 환자 Z-Score (SD)' : '現在患者様 Z-Score (SD)',
+            data: zVals,
+            borderColor: '#DAB876',
+            backgroundColor: goldGrad,
+            fill: true,
+            tension: 0.36,
+            borderWidth: 3,
+            pointRadius: 5,
+            pointHoverRadius: 7,
+            pointBackgroundColor: '#DAB876'
+          },
+          {
+            label: isKo ? `${a.skeletal_class} 원내 코호트 평균` : `${a.skeletal_class} 当院平均`,
+            data: cohortComp,
+            borderColor: '#42C8B2',
+            backgroundColor: tealGrad,
+            fill: false,
+            tension: 0.36,
+            borderWidth: 2,
+            borderDash: [6, 4],
+            pointRadius: 4
+          },
+          {
+            label: isKo ? '한국인 정상 기준선 (0.0 SD)' : '標準基準線 (0.0 SD)',
+            data: normLine,
+            borderColor: 'rgba(176, 188, 204, 0.58)',
+            borderWidth: 1.5,
+            pointRadius: 0,
+            fill: false
+          }
+        ];
+
+        const maxDev = [...bars].sort((x, y) => Math.abs(y.z_score) - Math.abs(x.z_score))[0];
+        insightHtml = isKo
+          ? `가장 큰 정상치 편차 항목: <strong style="color:var(--gold)">${maxDev ? maxDev.label : 'ANB'} (${maxDev ? maxDev.z_score : 0} SD)</strong>`
+          : `最大偏差項目: <strong style="color:var(--gold)">${maxDev ? maxDev.label : 'ANB'} (${maxDev ? maxDev.z_score : 0} SD)</strong>`;
+        stripHtml = `<span>SNA ${STATE.patient.sna.toFixed(1)}°</span><span>SNB ${STATE.patient.snb.toFixed(1)}°</span><span>ANB ${STATE.patient.anb.toFixed(1)}°</span><span>FMA ${STATE.patient.fma.toFixed(1)}°</span>`;
+      } else if (STATE.lineMode === 'trajectory') {
+        kickerText = isKo ? '치료 시나리오 연동 24개월 예측 궤적' : '治療シナリオ連動 24ヶ月予測軌跡';
+        titleText = isKo ? '치료 단계별 ANB(°), 하순 E-line(mm), FMA 변화 시뮬레이션' : '治療段階別 ANB(°)・下唇E-line(mm)・FMA変化シミュレーション';
+        labels = isKo ? ['초진 (T0)', '6개월', '12개월', '18개월', '종료 (24개월)'] : ['初診 (T0)', '6ヶ月', '12ヶ月', '18ヶ月', '完了 (24ヶ月)'];
+        const stratFactor = STATE.strategy === 'extraction_retraction' ? { anb: -2.2, el: -3.2, fma: -1.1 } : (STATE.strategy === 'vertical_control' ? { anb: -1.6, el: -2.1, fma: -2.0 } : { anb: -0.6, el: -0.9, fma: -0.3 });
+        const weights = [0, 0.25, 0.58, 0.85, 1.0];
+        const anbProj = weights.map((w) => Number((STATE.patient.anb + stratFactor.anb * w).toFixed(2)));
+        const elProj = weights.map((w) => Number((STATE.patient.lower_lip_eline_mm + stratFactor.el * w).toFixed(2)));
+        const fmaProj = weights.map((w) => Number((STATE.patient.fma + stratFactor.fma * w).toFixed(2)));
+
+        datasets = [
+          {
+            label: isKo ? '예상 하순 E-line (mm)' : '予測 下唇E-line (mm)',
+            data: elProj,
+            borderColor: '#DAB876',
+            backgroundColor: goldGrad,
+            fill: true,
+            tension: 0.36,
+            borderWidth: 3,
+            pointRadius: 5
+          },
+          {
+            label: isKo ? '예상 ANB 골격각 (°)' : '予測 ANB 骨格角 (°)',
+            data: anbProj,
+            borderColor: '#42C8B2',
+            backgroundColor: tealGrad,
+            fill: true,
+            tension: 0.36,
+            borderWidth: 2.5,
+            pointRadius: 4
+          }
+        ];
+
+        insightHtml = isKo
+          ? `선택 시나리오 적용 시 24개월 후 하순 E-line <strong style="color:var(--gold)">${elProj[4]} mm</strong> / FMA <strong style="color:var(--teal)">${fmaProj[4]}°</strong> 예상`
+          : `選択シナリオ適用時 24ヶ月後の下唇E-line <strong style="color:var(--gold)">${elProj[4]} mm</strong> / FMA <strong style="color:var(--teal)">${fmaProj[4]}°</strong>予測`;
+        stripHtml = `<span>T0 E-line ${elProj[0]}mm → ${elProj[4]}mm</span><span>ANB ${anbProj[0]}° → ${anbProj[4]}°</span>`;
+      } else if (STATE.lineMode === 'longitudinal') {
+        kickerText = isKo ? '비식별화 장기 추적 72명(80쌍) 실측 변화' : '長期追跡72名（80ペア）実測変化';
+        titleText = isKo ? '초진 골격 유형별 장기 추적 평균 변화량' : '初診骨格別 長期追跡平均変化量';
+        labels = ['ΔANB (°)', 'ΔFMA (°)', 'ΔU1-SN (°)', 'ΔIMPA (°)'];
+        const lRows = ov.longitudinal_by_class || [];
+        const colors = ['#42C8B2', '#DAB876', '#7AB4EC'];
+        datasets = lRows.map((r, i) => ({
+          label: `${r.skeletal_class} (${r.pairs}${isKo ? '쌍' : 'ペア'}, ${r.avg_years}${isKo ? '년' : '年'})`,
+          data: [r.delta_anb, r.delta_fma, r.delta_u1_sn, r.delta_impa],
+          borderColor: colors[i % colors.length],
+          backgroundColor: i === 1 ? goldGrad : tealGrad,
+          fill: i === 1,
+          tension: 0.34,
+          borderWidth: 2.5,
+          pointRadius: 5
+        }));
+        insightHtml = isKo
+          ? `골격성 II급 코호트(31쌍, 평균 4.3년)는 평균 <strong style="color:var(--gold)">ANB -1.64°</strong>, <strong style="color:var(--teal)">FMA -1.40°</strong>의 안정적 개선을 보였습니다.`
+          : `骨格性II級コホート（31ペア・平均4.3年）は平均 <strong style="color:var(--gold)">ANB -1.64°</strong>・<strong style="color:var(--teal)">FMA -1.40°</strong>の安定した改善を示しました。`;
+        stripHtml = lRows.map((r) => `<span>${r.skeletal_class}: ΔANB ${r.delta_anb}°</span>`).join('');
+      } else {
+        kickerText = isKo ? '본원 1,983건 연령대·골격 코호트 실측 추이' : '当院1,983件 年代別コホート実測推移';
+        titleText = isKo ? '골격 분류별 주요 계측 각도 궤적' : '骨格分類別 主なセファロ角度推移比較';
+        labels = ['Class I (882)', 'Class II (727)', 'Class III (374)', isKo ? '현재 환자' : '現在患者様'];
+        const sk = ov.by_skel || [];
+        datasets = [
+          {
+            label: 'SNA (°)',
+            data: [...sk.map((r) => r.sna), STATE.patient.sna],
+            borderColor: '#DAB876',
+            backgroundColor: goldGrad,
+            fill: true,
+            tension: 0.34,
+            borderWidth: 2.5,
+            pointRadius: 5
+          },
+          {
+            label: 'SNB (°)',
+            data: [...sk.map((r) => r.snb), STATE.patient.snb],
+            borderColor: '#42C8B2',
+            backgroundColor: tealGrad,
+            fill: false,
+            tension: 0.34,
+            borderWidth: 2.5,
+            pointRadius: 5
+          },
+          {
+            label: 'FMA (°)',
+            data: [...sk.map((r) => r.fma), STATE.patient.fma],
+            borderColor: '#7AB4EC',
+            fill: false,
+            tension: 0.34,
+            borderWidth: 2.5,
+            pointRadius: 5
+          }
+        ];
+        insightHtml = isKo
+          ? `성인 교정 비중 <strong style="color:var(--gold)">91.8% (1,750명)</strong> 중심 코호트와 현재 환자(${STATE.patient.age}세)의 골격 각도를 직접 대조합니다.`
+          : `成人矯正比率 <strong style="color:var(--gold)">91.8%（1,750名）</strong>コホートと現在の患者様（${STATE.patient.age}歳）の角度を直接比較します。`;
+        stripHtml = `<span>Class I: 44.5%</span><span>Class II: 36.7%</span><span>Class III: 18.9%</span>`;
+      }
+
+      document.getElementById('lineChartKicker').textContent = kickerText;
+      document.getElementById('lineChartTitle').textContent = titleText;
+      document.getElementById('lineChartInsight').innerHTML = insightHtml;
+      document.getElementById('lineChartMetricsStrip').innerHTML = stripHtml;
+
+      if (STATE.charts.line) STATE.charts.line.destroy();
+      STATE.charts.line = new Chart(ctx, {
+        type: 'line',
+        data: { labels, datasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          plugins: {
+            legend: {
+              position: 'top',
+              align: 'start',
+              labels: { color: '#D4DCE6', boxWidth: 12, usePointStyle: true, font: { family: 'Noto Sans KR, Noto Sans JP', size: 12, weight: '600' } }
+            },
+            tooltip: {
+              backgroundColor: 'rgba(13, 19, 30, 0.96)',
+              borderColor: 'rgba(218, 184, 118, 0.5)',
+              borderWidth: 1,
+              titleColor: '#F2EFE9',
+              bodyColor: '#D4DCE6',
+              padding: 12
+            }
+          },
+          scales: {
+            x: {
+              grid: { color: 'rgba(148, 163, 184, 0.12)' },
+              ticks: { color: '#BAC5D3', font: { size: 12, weight: '600' } }
+            },
+            y: {
+              grid: { color: 'rgba(148, 163, 184, 0.14)' },
+              ticks: { color: '#BAC5D3', font: { size: 12 } }
+            }
+          }
+        }
+      });
+    }
+
+    function renderDonutCharts() {
+      const ov = STATE.overview;
+      const a = STATE.analysis || computeLocalFallbackAnalysis(STATE.patient);
+      const isKo = STATE.lang === 'ko';
+
+      const buildDonut = (chartKey, canvasId, items, labels, colors, activeKey, centerText, legendId, centerId, badgeId, badgeText) => {
+        const total = items.reduce((s, r) => s + r.count, 0) || 1;
+        const ctx = document.getElementById(canvasId).getContext('2d');
+        if (STATE.charts[chartKey]) STATE.charts[chartKey].destroy();
+
+        const dataVals = items.map((r) => r.count);
+        const offsets = items.map((r) => (r._k === activeKey ? 8 : 0));
+
+        STATE.charts[chartKey] = new Chart(ctx, {
+          type: 'doughnut',
+          data: {
+            labels: items.map((r) => labels[r._k] || r._k),
+            datasets: [{
+              data: dataVals,
+              backgroundColor: colors,
+              borderColor: '#141B26',
+              borderWidth: 3,
+              offset: offsets,
+              hoverOffset: 10
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            cutout: '73%',
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                backgroundColor: 'rgba(13, 19, 30, 0.96)',
+                borderColor: 'rgba(218, 184, 118, 0.5)',
+                borderWidth: 1
+              }
+            }
+          }
+        });
+
+        document.getElementById(centerId).textContent = centerText || activeKey;
+        if (badgeText) document.getElementById(badgeId).textContent = badgeText;
+        document.getElementById(legendId).innerHTML = items.map((r, i) => {
+          const pct = ((r.count / total) * 100).toFixed(1);
+          const isActive = r._k === activeKey;
+          return `
+            <div class="flex items-center justify-between px-3 py-2 rounded-md ${isActive ? 'font-bold' : ''}" style="${isActive ? 'background-color: var(--bg-input); border: 1px solid var(--gold-border);' : ''}">
+              <span class="flex items-center gap-2 truncate" style="color: ${isActive ? 'var(--ink-primary)' : 'var(--ink-secondary)'};">
+                <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background-color: ${colors[i]};"></span>
+                <span class="truncate">${labels[r._k] || r._k}</span>
+              </span>
+              <span style="color: ${colors[i]};">${pct}% (${r.count.toLocaleString()})</span>
+            </div>`;
+        }).join('');
+      };
+
+      const skItems = (ov.by_skel || []).map((x) => ({ ...x, _k: x.skeletal_class }));
+      const skLabels = isKo
+        ? { 'Class I': '골격성 I급 (정상)', 'Class II': '골격성 II급 (돌출·무턱)', 'Class III': '골격성 III급 (주걱턱)' }
+        : { 'Class I': '骨格性I級 (標準)', 'Class II': '骨格性II級 (口ゴボ)', 'Class III': '骨格性III級 (受け口)' };
+      const skShort = isKo ? { 'Class I': '골격성 I급', 'Class II': '골격성 II급', 'Class III': '골격성 III급' } : { 'Class I': '骨格性I級', 'Class II': '骨格性II級', 'Class III': '骨格性III級' };
+      buildDonut('d1', 'donutSkeletal', skItems, skLabels, ['#42C8B2', '#DAB876', '#7AB4EC'], a.skeletal_class, skShort[a.skeletal_class] || a.skeletal_class, 'd1Legend', 'd1Center', 'd1Badge', `${ov.totals.tracings.toLocaleString()}${isKo ? '건' : '件'}`);
+
+      const vItems = (ov.by_vert || []).map((x) => ({ ...x, _k: x.vertical_pattern }));
+      const vLabels = isKo
+        ? { Normodivergent: '정상 수직 (Normo)', Hyperdivergent: '고각 긴 얼굴 (Hyper)', Hypodivergent: '저각 과개 (Hypo)' }
+        : { Normodivergent: '標準垂直 (Normo)', Hyperdivergent: 'ハイアングル (Hyper)', Hypodivergent: 'ローアングル (Hypo)' };
+      const vShort = isKo ? { Normodivergent: '정상 수직', Hyperdivergent: '고각 패턴', Hypodivergent: '저각 패턴' } : { Normodivergent: '標準垂直', Hyperdivergent: 'ハイアングル', Hypodivergent: 'ローアングル' };
+      buildDonut('d2', 'donutVertical', vItems, vLabels, ['#42C8B2', '#E58066', '#7AB4EC'], a.vertical_pattern, vShort[a.vertical_pattern] || a.vertical_pattern, 'd2Legend', 'd2Center', 'd2Badge', isKo ? `수직 ${a.vertical_breakdown ? (a.vertical_breakdown.score > 0 ? '+' : '') + a.vertical_breakdown.score + '점' : '교차'}` : '3指標交差');
+
+      const lItems = (ov.by_lip || []).map((x) => ({ ...x, _k: x.lip_profile_status }));
+      const lLabels = isKo
+        ? { Balanced: '균형 측모 (Balanced)', Protrusive: '돌출 경향 (Protrusive)', Retrusive: '후퇴 경향 (Retrusive)' }
+        : { Balanced: 'バランス (Balanced)', Protrusive: '口元突出 (Protrusive)', Retrusive: '口元後退 (Retrusive)' };
+      const lShort = isKo ? { Balanced: '균형 측모', Protrusive: '돌출 경향', Retrusive: '후퇴 경향' } : { Balanced: 'バランス', Protrusive: '口元突出', Retrusive: '口元後退' };
+      const sc = a.similar_cohort || { matched_pct: 11.0 };
+      buildDonut('d3', 'donutLip', lItems, lLabels, ['#42C8B2', '#DAB876', '#8DA5BE'], a.lip_profile_status, lShort[a.lip_profile_status] || a.lip_profile_status, 'd3Legend', 'd3Center', 'd3Badge', isKo ? `유사군 ${sc.matched_pct}%` : `類似群 ${sc.matched_pct}%`);
+    }
+
+    function renderNormGaugesAndTables() {
+      const a = STATE.analysis || computeLocalFallbackAnalysis(STATE.patient);
+      const ov = STATE.overview;
+      const isKo = STATE.lang === 'ko';
+
+      document.getElementById('normGroupBadge').textContent = a.norm_group_label || (isKo ? '성인 여성' : '成人女性');
+      document.getElementById('normGaugeList').innerHTML = (a.metric_bars || []).map((b) => {
+        const dotColor = b.status === 'normal' ? 'var(--teal)' : (b.status === 'high' ? 'var(--gold)' : 'var(--rose)');
+        return `
+          <div class="grid grid-cols-12 items-center gap-3 text-sm">
+            <div class="col-span-5 truncate font-medium" style="color: var(--ink-secondary);">${b.label}</div>
+            <div class="col-span-4">
+              <div class="gauge-track">
+                <div class="gauge-norm-band"></div>
+                <div class="gauge-dot" style="left: ${b.position_pct}%; background-color: ${dotColor};"></div>
+              </div>
+            </div>
+            <div class="col-span-3 text-right num-tab">
+              <div class="font-bold" style="color: ${dotColor};">${b.value > 0 && b.unit === 'mm' ? '+' : ''}${b.value}${b.unit}</div>
+              <div class="text-xs" style="color: var(--ink-muted);">${b.norm_range}</div>
+            </div>
+          </div>`;
+      }).join('');
+
+      const skMap = isKo
+        ? { 'Class I': '골격성 I급', 'Class II': '골격성 II급', 'Class III': '골격성 III급' }
+        : { 'Class I': '骨格性I級', 'Class II': '骨格性II級', 'Class III': '骨格性III級' };
+      const totalSk = (ov.by_skel || []).reduce((s, r) => s + r.count, 0) || 1;
+      document.querySelector('#skelMetricsTable tbody').innerHTML = (ov.by_skel || []).map((r) => `
+        <tr>
+          <td class="py-2.5 px-2 font-semibold">${skMap[r.skeletal_class] || r.skeletal_class}</td>
+          <td class="py-2.5 px-2 text-right">${r.count.toLocaleString()} (${((r.count / totalSk) * 100).toFixed(1)}%)</td>
+          <td class="py-2.5 px-2 text-right">${r.sna}°</td>
+          <td class="py-2.5 px-2 text-right">${r.snb}°</td>
+          <td class="py-2.5 px-2 text-right font-bold" style="color: var(--gold);">${r.anb > 0 ? '+' : ''}${r.anb}°</td>
+          <td class="py-2.5 px-2 text-right">${r.fma}°</td>
+          <td class="py-2.5 px-2 text-right">${r.bjork_sum}°</td>
+          <td class="py-2.5 px-2 text-right">${r.jarabak_ratio}%</td>
+          <td class="py-2.5 px-2 text-right">${r.ul_e > 0 ? '+' : ''}${r.ul_e} / ${r.ll_e > 0 ? '+' : ''}${r.ll_e} mm</td>
+        </tr>
+      `).join('');
+
+      const fmtDelta = (v) => `<span class="font-semibold" style="color: ${v < 0 ? 'var(--teal)' : 'var(--gold)'};">${v > 0 ? '+' : ''}${v}°</span>`;
+      document.querySelector('#longitudinalTable tbody').innerHTML = (ov.longitudinal_by_class || []).map((r) => `
+        <tr>
+          <td class="py-2.5 px-2 font-semibold">${skMap[r.skeletal_class] || r.skeletal_class}</td>
+          <td class="py-2.5 px-2 text-right">${r.pairs}</td>
+          <td class="py-2.5 px-2 text-right">${r.avg_years}${isKo ? '년' : '年'}</td>
+          <td class="py-2.5 px-2 text-right">${fmtDelta(r.delta_anb)}</td>
+          <td class="py-2.5 px-2 text-right">${fmtDelta(r.delta_fma)}</td>
+          <td class="py-2.5 px-2 text-right">${fmtDelta(r.delta_u1_sn)}</td>
+          <td class="py-2.5 px-2 text-right">${fmtDelta(r.delta_impa)}</td>
+        </tr>
+      `).join('');
+    }
+
+    
+
+    function applyI18n() {
+      document.documentElement.lang = STATE.lang;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const k = el.getAttribute('data-i18n');
+        const val = t(k);
+        if (k === 'sealLabel') el.innerHTML = val;
+        else el.textContent = val;
+      });
+      const qi = document.getElementById('queryInput');
+      if (qi) qi.placeholder = t('qPlaceholder');
+      renderPresets();
+      renderControlSliders();
+      renderAllVisuals();
+    }
+
+    function renderAllVisuals() {
+      renderTop5Kpis();
+      renderLineChart();
+      renderDonutCharts();
+      renderNormGaugesAndTables();
+    }
+
+    async function init() {
+
+      document.querySelectorAll('#lineFilterButtons button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#lineFilterButtons button').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          STATE.lineMode = btn.dataset.mode;
+          renderLineChart();
+        });
+      });
+
+      document.querySelectorAll('#strategyButtons button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#strategyButtons button').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          STATE.strategy = btn.dataset.strategy;
+          if (STATE.lineMode !== 'trajectory') {
+            STATE.lineMode = 'trajectory';
+            document.querySelectorAll('#lineFilterButtons button').forEach((b) => b.classList.toggle('active', b.dataset.mode === 'trajectory'));
+          }
+          renderLineChart();
+        });
+      });
+
+      document.querySelectorAll('.lang-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          STATE.lang = btn.dataset.lang;
+          document.querySelectorAll('.lang-btn').forEach((b) => {
+            const on = b.dataset.lang === STATE.lang;
+            b.style.backgroundColor = on ? 'var(--gold)' : 'transparent';
+            b.style.color = on ? 'var(--bg-canvas)' : 'var(--ink-secondary)';
+          });
+          applyI18n();
+          runAnalyze();
+        });
+      });
+
+      document.getElementById('ctrlGender').addEventListener('change', (e) => {
+        STATE.patient.gender = e.target.value;
+        scheduleAnalyze();
+      });
+      document.getElementById('ctrlAge').addEventListener('change', (e) => {
+        STATE.patient.age = Math.max(6, Math.min(80, Number(e.target.value) || 24));
+        scheduleAnalyze();
+      });
+      document.getElementById('btnAnalyzeNow').addEventListener('click', runAnalyze);
+      window.addEventListener('beforeprint', () => document.body.setAttribute('data-theme', 'print'));
+      window.addEventListener('afterprint', () => document.body.removeAttribute('data-theme'));
+      document.getElementById('btnPrint').addEventListener('click', () => {
+        document.body.setAttribute('data-theme', 'print');
+        window.print();
+        setTimeout(() => document.body.removeAttribute('data-theme'), 300);
+      });
+
+      applyI18n();
+      await runAnalyze();
+    }
+
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>

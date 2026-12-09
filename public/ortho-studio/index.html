@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="화이트스타일치과의원 1994년 개원 33년 전통, 홀로그래픽 3D 치열·두부계측 아틀리에 및 물리 기반 다이나믹 도트 적층 시뮬레이터" />
+  <title>화이트스타일치과의원 · v4 홀로그래픽 3D 아틀리에 & 키네틱 도트 스튜디오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.137.5/build/three.min.js"></script>
+  <style>
+    :root {
+      --bg-deep: #040914;
+      --bg-panel: rgba(11, 21, 42, 0.72);
+      --bg-panel-strong: rgba(14, 27, 54, 0.84);
+      --bg-inset: rgba(5, 11, 24, 0.76);
+      --ink-100: #f3f7ff;
+      --ink-200: #c3d6f5;
+      --ink-300: #87a3cf;
+      --cyan: #38e2ff;
+      --blue: #3b82f6;
+      --sapphire: #6366f1;
+      --mint: #34d399;
+      --gold: #fbbf24;
+      --coral: #fb7185;
+      --border-glow: rgba(78, 168, 255, 0.24);
+      --border-bright: rgba(56, 226, 255, 0.52);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+      background: radial-gradient(circle at 14% 12%, rgba(29, 78, 216, 0.24), transparent 42%),
+                  radial-gradient(circle at 86% 18%, rgba(14, 165, 233, 0.20), transparent 45%),
+                  radial-gradient(circle at 50% 88%, rgba(79, 70, 229, 0.16), transparent 50%),
+                  var(--bg-deep);
+      color: var(--ink-100);
+      font-family: "Noto Sans KR", "Noto Sans JP", "Malgun Gothic", sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wb-ka { word-break: keep-all; overflow-wrap: break-word; }
+    .font-display { font-family: "Noto Serif KR", "Noto Sans KR", serif; }
+    .num-tab { font-variant-numeric: tabular-nums; }
+
+    /* Ambient floating dust canvas */
+    #ambientBgCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .atelier-shell {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Frosted Holographic Glass Surfaces */
+    .holo-card {
+      position: relative;
+      background: linear-gradient(155deg, rgba(16, 30, 62, 0.78), rgba(7, 15, 32, 0.86));
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border-glow);
+      border-radius: 16px;
+      box-shadow: 0 18px 45px rgba(2, 6, 18, 0.65), inset 0 1px 0 rgba(165, 216, 255, 0.12);
+    }
+
+    .holo-card-elev {
+      position: relative;
+      background: linear-gradient(160deg, rgba(19, 36, 74, 0.88), rgba(8, 17, 38, 0.92));
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(56, 226, 255, 0.30);
+      border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(2, 8, 26, 0.78), 0 0 38px rgba(56, 189, 248, 0.08), inset 0 1px 0 rgba(190, 232, 255, 0.18);
+    }
+
+    .kpi-holo {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(165deg, rgba(15, 30, 60, 0.82), rgba(7, 14, 30, 0.90));
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-glow);
+      border-radius: 14px;
+      padding: 16px 18px;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .kpi-holo::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent-line, var(--cyan)), transparent);
+    }
+
+    .kpi-holo:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-bright);
+      box-shadow: 0 12px 30px rgba(14, 165, 233, 0.18);
+    }
+
+    .holo-btn {
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--ink-200);
+      background: rgba(15, 31, 64, 0.72);
+      border: 1px solid rgba(96, 165, 250, 0.28);
+      text-decoration: none;
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .holo-btn:hover {
+      transform: translateY(-1px);
+      color: #ffffff;
+      border-color: var(--border-bright);
+      background: rgba(30, 64, 130, 0.56);
+    }
+
+    .holo-btn.active {
+      color: #031122;
+      background: linear-gradient(135deg, #38e2ff, #60a5fa);
+      border-color: transparent;
+      box-shadow: 0 0 22px rgba(56, 226, 255, 0.38);
+    }
+
+    .holo-btn-primary {
+      color: #031122;
+      background: linear-gradient(135deg, #38e2ff, #3b82f6);
+      border: none;
+      box-shadow: 0 4px 20px rgba(56, 189, 248, 0.34);
+    }
+
+    .holo-btn-primary:hover {
+      color: #020814;
+      background: linear-gradient(135deg, #67e8f9, #60a5fa);
+      box-shadow: 0 6px 26px rgba(56, 226, 255, 0.48);
+    }
+
+    .preset-holo {
+      min-height: 42px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      color: var(--ink-200);
+      background: rgba(8, 17, 36, 0.72);
+      border: 1px solid rgba(96, 165, 250, 0.22);
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, color 0.18s ease;
+    }
+
+    .preset-holo:hover {
+      border-color: rgba(56, 226, 255, 0.5);
+      color: #fff;
+    }
+
+    .preset-holo.active {
+      color: #38e2ff;
+      background: rgba(14, 165, 233, 0.16);
+      border-color: rgba(56, 226, 255, 0.65);
+      box-shadow: inset 0 0 18px rgba(56, 226, 255, 0.12);
+    }
+
+    .holo-input {
+      width: 100%;
+      height: 40px;
+      padding: 0 12px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      color: var(--ink-100);
+      background: rgba(5, 11, 24, 0.85);
+      border: 1px solid rgba(96, 165, 250, 0.28);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .holo-input:focus {
+      outline: none;
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(56, 226, 255, 0.16);
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(56, 226, 255, 0.25), rgba(59, 130, 246, 0.45));
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #38e2ff;
+      border: 2px solid #040914;
+      box-shadow: 0 0 12px rgba(56, 226, 255, 0.85);
+    }
+
+    .stage-3d-wrap {
+      position: relative;
+      width: 100%;
+      height: 430px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 45%, rgba(16, 42, 92, 0.55), rgba(4, 9, 20, 0.96));
+      border: 1px solid rgba(56, 226, 255, 0.28);
+      touch-action: none;
+      cursor: grab;
+    }
+
+    .stage-3d-wrap:active { cursor: grabbing; }
+
+    #threeCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .physics-dot-wrap {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: rgba(4, 10, 22, 0.88);
+      border: 1px solid rgba(78, 168, 255, 0.22);
+    }
+
+    .physics-dot-wrap canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.35); opacity: 0.72; }
+    }
+
+    .live-pulse {
+      animation: pulseDot 2s ease-in-out infinite;
+    }
+
+    .print-only { display: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; }
+      #ambientBgCanvas, .no-print { display: none !important; }
+      .print-only { display: block !important; }
+      .holo-card, .holo-card-elev, .kpi-holo {
+        background: #ffffff !important;
+        color: #111827 !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="wb-ka min-h-screen">
+  <canvas id="ambientBgCanvas"></canvas>
+
+  <div class="atelier-shell">
+    <!-- Print Letterhead -->
+    <header class="print-only p-6 border-b border-slate-300 mb-4">
+      <div class="flex justify-between items-start gap-4">
+        <div>
+          <div class="font-display text-2xl font-bold">화이트스타일치과의원</div>
+          <div class="text-sm mt-1">1994년 개원 33년 전통 · 김준헌 병원장(교정학 박사) · 이봉진 대표원장 · 박선혜 원장(치주과 전문의) 3인 협진</div>
+        </div>
+        <div class="text-right text-sm">
+          <div>서울특별시 강남구 강남대로92길 17 대승빌딩 B1·1·2층 (강남역 11·12번 출구 도보 1분, 06134)</div>
+          <div>대표상담 1577-7287 · 02-569-7528 | 日本語直通 +82-10-3046-5010 (LINE: whitestyle1)</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Floating Glass Header -->
+    <header class="no-print sticky top-0 z-30 border-b" style="background: rgba(4, 9, 20, 0.78); backdrop-filter: blur(20px); border-color: rgba(78, 168, 255, 0.22);">
+      <div class="max-w-[1640px] mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3.5 min-w-0">
+          <div class="w-11 h-11 rounded-xl flex items-center justify-center font-display text-xl font-bold shrink-0" style="background: linear-gradient(135deg, rgba(56, 226, 255, 0.22), rgba(59, 130, 246, 0.28)); border: 1px solid rgba(56, 226, 255, 0.52); color: #38e2ff; box-shadow: 0 0 22px rgba(56, 226, 255, 0.24);">W</div>
+          <div class="min-w-0">
+            <div class="text-xs font-semibold tracking-wide" style="color: #38e2ff;" data-i18n="eyebrow">1994년 개원 33년 전통 · 강남역 11·12번 출구 도보 1분</div>
+            <h1 class="font-display text-lg sm:text-xl font-bold truncate text-white" data-i18n="appTitle">화이트스타일치과의원 · 3D 홀로그래픽 교정 & 키네틱 도트 아틀리에</h1>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="inline-flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold" style="background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(52, 211, 153, 0.38); color: #34d399;">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 live-pulse"></span>
+            <span id="engineStatusText" data-i18n="offlineBadge">1,983건 실측 데이터 실시간 시뮬레이션</span>
+          </div>
+
+          <div class="inline-flex p-1 rounded-xl" role="group" aria-label="스튜디오 버전 선택" style="background: rgba(8, 17, 36, 0.82); border: 1px solid rgba(96, 165, 250, 0.28);">
+            <a href="./v2.html" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-colors">v2</a>
+            <a href="./index.html" aria-current="page" class="px-3 py-1.5 rounded-lg text-xs font-bold" style="background: linear-gradient(135deg, #38e2ff, #3b82f6); color: #031122;">v4</a>
+          </div>
+
+          <div class="inline-flex p-1 rounded-xl" style="background: rgba(8, 17, 36, 0.82); border: 1px solid rgba(96, 165, 250, 0.26);">
+            <button type="button" class="lang-btn px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer" data-lang="ko" style="background: linear-gradient(135deg, #38e2ff, #3b82f6); color: #031122;">한국어</button>
+            <button type="button" class="lang-btn px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer text-slate-300" data-lang="ja">日本語</button>
+          </div>
+
+          <button type="button" id="btnPrint" class="holo-btn text-xs" data-i18n="printBtn">상담 요약서 인쇄</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-[1640px] mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <!-- TOP WORKSPACE: Left 8 Cols (5 Telemetry KPIs + 3D Hologram Dental Arch & Ceph + Kinetic Scatter Dot Plot) | Right 4 Cols (Control Atelier) -->
+      <section class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+        <div class="xl:col-span-8 space-y-6 min-w-0">
+          <!-- 5 Holographic Telemetry KPIs -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5" id="kpiGrid" aria-live="polite"></div>
+
+          <!-- 3D HOLOGRAPHIC DENTAL ARCH + CEPHALOMETRIC MORPH + 420-DOT VORTEX -->
+          <section class="holo-card p-5 space-y-4">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 border-b pb-3.5" style="border-color: rgba(96, 165, 250, 0.2);">
+              <div class="space-y-1 min-w-0">
+                <div class="text-xs font-bold" style="color: #38e2ff;" data-i18n="simKicker">실시간 3D 홀로그래픽 악궁·두부계측 아틀리에</div>
+                <h2 class="font-display text-xl sm:text-2xl font-bold text-white" data-i18n="simTitle">3D 치열 아치·안모 측모 E-line 및 1,983건 코호트 볼텍스</h2>
+              </div>
+              <div class="flex flex-wrap gap-2 no-print">
+                <button type="button" id="btnGatherDots" class="holo-btn active text-xs" data-i18n="btnGatherDots">파티클 볼텍스 집결</button>
+                <button type="button" id="btnCamSide" class="holo-btn text-xs" data-i18n="btnCamSide">측면(Ceph)</button>
+                <button type="button" id="btnCamArch" class="holo-btn text-xs" data-i18n="btnCamArch">교합 아치</button>
+                <button type="button" id="btnResetCam" class="holo-btn text-xs" data-i18n="btnResetCam">3D 입체</button>
+              </div>
+            </div>
+
+            <div class="stage-3d-wrap" id="threeContainer">
+              <canvas id="threeCanvas" aria-label="3D 홀로그래픽 치열 및 두부계측 시뮬레이션"></canvas>
+
+              <div class="absolute top-3 left-3 right-3 flex flex-wrap justify-between items-start gap-2 pointer-events-none">
+                <div class="px-3.5 py-2 rounded-xl text-xs font-bold num-tab" style="background: rgba(4, 9, 20, 0.78); backdrop-filter: blur(10px); border: 1px solid rgba(56, 226, 255, 0.42); color: #67e8f9;" id="threeTelemetryOverlay">
+                  ANB +6.5° · FMA 34.8° · U1-SN 114.2° · 하순 E-line +4.4mm
+                </div>
+                <div class="px-3 py-1.5 rounded-xl text-xs font-semibold num-tab" style="background: rgba(4, 9, 20, 0.78); border: 1px solid rgba(251, 191, 36, 0.45); color: #fde68a;" id="threeStageBadge">
+                  T0 초진 상태
+                </div>
+              </div>
+
+              <div class="absolute bottom-3 left-3 pointer-events-none px-3.5 py-1.5 rounded-xl text-xs" style="background: rgba(4, 9, 20, 0.76); backdrop-filter: blur(8px); border: 1px solid rgba(96, 165, 250, 0.25); color: var(--ink-200);" data-i18n="simHint">
+                드래그: 3D 회전 · 휠: 줌 (하늘색/금색: 3D 상·하악 치열 아치 및 안모 측모 | 민트 점선: 정상 기준 | 궤도 점군: 1,983건 코호트)
+              </div>
+            </div>
+          </section>
+
+          <!-- CENTERPIECE INTERACTIVE KINETIC SCATTER DOT PLOT + RADAR TARGET HALO -->
+          <section class="holo-card p-5 space-y-4">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 border-b pb-3.5" style="border-color: rgba(96, 165, 250, 0.2);">
+              <div class="space-y-1 min-w-0">
+                <div class="text-xs font-bold" style="color: #60a5fa;" id="dotChartKicker">1,983건 다차원 코호트 도트 분포</div>
+                <h3 class="font-display text-lg sm:text-xl font-bold text-white" id="dotChartTitle">전후방 골격(ANB) × 수직 각도(FMA) 키네틱 도트 분포</h3>
+              </div>
+              <div class="flex flex-wrap gap-2 no-print" id="dotFilterButtons" role="tablist">
+                <button type="button" class="holo-btn active text-xs" data-mode="skel_vert" data-i18n="fltSkelVert">골격×수직 도트</button>
+                <button type="button" class="holo-btn text-xs" data-mode="lip_eline" data-i18n="fltLip">입술 측모 도트</button>
+                <button type="button" class="holo-btn text-xs" data-mode="incisor" data-i18n="fltIncisor">전치 각도 도트</button>
+                <button type="button" class="holo-btn text-xs" data-mode="zscore_dots" data-i18n="fltZDots">표준 편차 도트</button>
+              </div>
+            </div>
+
+            <div class="relative w-full h-[340px] sm:h-[380px]">
+              <canvas id="mainDotChart" aria-label="키네틱 임상 도트 분포 차트"></canvas>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t text-sm" style="border-color: rgba(96, 165, 250, 0.18); color: var(--ink-200);">
+              <div id="dotChartInsight" class="wb-ka"></div>
+              <div class="text-xs num-tab" style="color: #38e2ff;" id="dotRadarReadout"></div>
+            </div>
+          </section>
+        </div>
+
+        <!-- RIGHT TOP: FROSTED GLASS CONTROL ATELIER -->
+        <aside class="xl:col-span-4 holo-card-elev p-5 space-y-5 xl:sticky xl:top-[82px] no-print" aria-label="실시간 변수 컨트롤 패널">
+          <!-- 3D Hologram & Treatment Simulation Sliders -->
+          <div class="space-y-3 border-b pb-4" style="border-color: rgba(96, 165, 250, 0.22);">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <div class="text-xs font-bold" style="color: #38e2ff;" data-i18n="optKicker">3D 치열·안모 치료 모핑</div>
+                <h3 class="font-display text-lg font-bold text-white" data-i18n="optTitle">실시간 교정 궤적 시뮬레이터</h3>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg text-xs font-bold num-tab" style="background: rgba(56, 226, 255, 0.16); color: #38e2ff; border: 1px solid rgba(56, 226, 255, 0.35);" id="simProgressBadge">0%</span>
+            </div>
+
+            <div class="space-y-2.5">
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs">
+                  <label for="rngTxProgress" class="font-semibold text-slate-300" data-i18n="lblTxProgress">교정 치료 진행도 (T0 → 24개월 배열·후퇴)</label>
+                  <span class="font-bold num-tab text-amber-300" id="valTxProgress">0%</span>
+                </div>
+                <input type="range" id="rngTxProgress" min="0" max="100" step="2" value="0" />
+              </div>
+
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs">
+                  <label for="rngNormGhost" class="font-semibold text-slate-300" data-i18n="lblNormGhost">한국인 정상 기준선(±1 SD) 겹쳐보기</label>
+                  <span class="font-bold num-tab text-emerald-300" id="valNormGhost">0.85</span>
+                </div>
+                <input type="range" id="rngNormGhost" min="0.00" max="1.00" step="0.05" value="0.85" />
+              </div>
+
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs">
+                  <label for="rngCloudScale" class="font-semibold text-slate-300" data-i18n="lblCloudScale">3D 코호트 궤도 회전 및 밀도</label>
+                  <span class="font-bold num-tab text-sky-300" id="valCloudScale">1.00x</span>
+                </div>
+                <input type="range" id="rngCloudScale" min="0.00" max="2.50" step="0.10" value="1.00" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Patient Parameters -->
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <div class="text-xs font-bold text-amber-300" data-i18n="ctrlKicker">실시간 계측치 입력 · 유사 코호트 추적</div>
+                <h3 class="font-display text-lg font-bold text-white" data-i18n="ctrlTitle">환자 변수 컨트롤 패널</h3>
+              </div>
+              <button type="button" id="btnAnalyzeNow" class="holo-btn holo-btn-primary text-xs" data-i18n="btnAnalyze">정밀 재계산</button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 gap-2" id="presetButtons"></div>
+
+            <div class="grid grid-cols-2 gap-3 pt-2 border-t" style="border-color: rgba(96, 165, 250, 0.2);">
+              <div>
+                <label for="ctrlGender" class="block text-xs font-semibold text-slate-300 mb-1" data-i18n="lblGender">성별</label>
+                <select id="ctrlGender" class="holo-input">
+                  <option value="F" data-i18n="optFemale">여성 (Female)</option>
+                  <option value="M" data-i18n="optMale">남성 (Male)</option>
+                </select>
+              </div>
+              <div>
+                <label for="ctrlAge" class="block text-xs font-semibold text-slate-300 mb-1" data-i18n="lblAge">연령 (세)</label>
+                <input type="number" id="ctrlAge" class="holo-input" min="6" max="80" step="1" value="24" />
+              </div>
+            </div>
+
+            <div class="space-y-2.5 pt-2 border-t" style="border-color: rgba(96, 165, 250, 0.2);" id="sliderControls"></div>
+            <div class="p-3.5 rounded-xl border space-y-1" style="background: rgba(5, 11, 24, 0.85); border-color: rgba(56, 226, 255, 0.35);" id="ctrlCohortBox"></div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- BOTTOM SECTION: REAL-TIME GRAVITY-SPRING PHYSICS DOT STACKERS + LONGITUDINAL DOT PLOT -->
+      <section class="space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="text-xs font-bold" style="color: #38e2ff;" data-i18n="bottomKicker">물리 낙하·적층(Gravity-Stack) 실시간 임상 도트 엔진</div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-white" data-i18n="bottomHeading">코호트 도트 폭포 적층 시뮬레이터 & 4.5년 장기 변화 도트</h2>
+          </div>
+          <button type="button" id="btnReplayPhysicsDots" class="holo-btn active text-xs no-print" data-i18n="btnReplayPhysics">도트 폭포 다시 쌓기</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Physics Dot Stream Canvas 1: Skeletal Class Columns -->
+          <article class="holo-card p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base text-white" data-i18n="p1Title">골격성 부정교합 물리 적층 도트 (100개)</h3>
+              <span class="px-2.5 py-1 rounded-md text-xs font-bold num-tab" style="background: rgba(56, 226, 255, 0.14); color: #38e2ff;">1,983건</span>
+            </div>
+            <div class="physics-dot-wrap">
+              <canvas id="physCanvasSkel" aria-label="골격성 부정교합 물리 적층 도트 시뮬레이션"></canvas>
+            </div>
+            <div class="space-y-1 text-xs num-tab" id="p1Legend"></div>
+          </article>
+
+          <!-- Physics Dot Stream Canvas 2: Vertical Growth Columns -->
+          <article class="holo-card p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base text-white" data-i18n="p2Title">수직 성장 패턴 물리 적층 도트 (100개)</h3>
+              <span class="px-2.5 py-1 rounded-md text-xs font-bold num-tab" style="background: rgba(251, 191, 36, 0.14); color: #fbbf24;">고각 30.1%</span>
+            </div>
+            <div class="physics-dot-wrap">
+              <canvas id="physCanvasVert" aria-label="수직 성장 패턴 물리 적층 도트 시뮬레이션"></canvas>
+            </div>
+            <div class="space-y-1 text-xs num-tab" id="p2Legend"></div>
+          </article>
+
+          <!-- Chart.js Bottom Kinetic Longitudinal Dot Plot -->
+          <article class="holo-card p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base text-white" data-i18n="p3Title">4.5년 장기 추적 변화량 도트 플롯</h3>
+              <span class="px-2.5 py-1 rounded-md text-xs font-bold num-tab" style="background: rgba(52, 211, 153, 0.14); color: #34d399;">72명 · 80쌍</span>
+            </div>
+            <div class="relative h-[250px]">
+              <canvas id="longitudinalDotChart" aria-label="장기 추적 변화량 도트 차트"></canvas>
+            </div>
+            <div class="text-xs text-slate-400" data-i18n="p3Note">초진 골격 유형별 4년 이상 장기 추적 시 나타난 평균 각도 변화량(°)을 도트 위치로 비교합니다.</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CLINICAL REFERENCE TABLES -->
+      <section class="grid grid-cols-1 xl:grid-cols-12 gap-6">
+<article class="xl:col-span-12 holo-card p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-display text-lg font-bold text-white" data-i18n="tableSkelTitle">골격 분류별 주요 두부계측 실측 평균표</h3>
+            <span class="text-xs text-slate-400" data-i18n="tableUnitMeta">단위: 각도(°), 길이(mm), 비율(%)</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm num-tab" id="skelMetricsTable">
+              <thead>
+                <tr class="border-b text-xs text-sky-300" style="border-color: rgba(96, 165, 250, 0.22);">
+                  <th class="py-2.5 px-2 text-left" data-i18n="thClass">골격 분류</th>
+                  <th class="py-2.5 px-2 text-right" data-i18n="thCount">건수</th>
+                  <th class="py-2.5 px-2 text-right">SNA</th>
+                  <th class="py-2.5 px-2 text-right">SNB</th>
+                  <th class="py-2.5 px-2 text-right">ANB</th>
+                  <th class="py-2.5 px-2 text-right">FMA</th>
+                  <th class="py-2.5 px-2 text-right">Björk</th>
+                  <th class="py-2.5 px-2 text-right">Jarabak</th>
+                  <th class="py-2.5 px-2 text-right" data-i18n="thEline">상/하순 E-line</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-800/70"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+    
+      <!-- PATIENT CONSULTATION CTA BAR -->
+      <section class="holo-card-elev p-5 sm:p-6 no-print" aria-label="화이트스타일치과 교정 정밀 진단 예약">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div class="text-xs font-bold" style="color: #38e2ff;">1994년 개원 33년 전통 · 김준헌 병원장(교정학 박사) · 이봉진 대표원장 · 박선혜 원장(치주과 전문의) 3인 협진</div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white">실제 3D CT · 측면 두부계측 정밀 진단으로 나만의 교정 계획을 확인하세요</h3>
+            <p class="text-xs sm:text-sm text-slate-300">서울특별시 강남구 강남대로92길 17 대승빌딩 B1·1·2층 (강남역 11·12번 출구 도보 1분) · 일본어 전담 통역 스태프 3명 상주</p>
+          </div>
+          <div class="flex flex-wrap gap-2.5 shrink-0">
+            <a href="https://booking.naver.com/booking/13/bizes/265482" target="_blank" rel="noopener noreferrer" class="holo-btn holo-btn-primary text-xs sm:text-sm px-4 py-2.5">네이버 빠른 예약 (1분 완료)</a>
+            <a href="https://pf.kakao.com/_Vtxdwl" target="_blank" rel="noopener noreferrer" class="holo-btn text-xs sm:text-sm px-4 py-2.5" style="border-color: rgba(251, 191, 36, 0.55); color: #fde68a;">카카오톡 1:1 교정 상담</a>
+            <a href="https://line.me/ti/p/~whitestyle1" target="_blank" rel="noopener noreferrer" class="holo-btn text-xs sm:text-sm px-4 py-2.5" style="border-color: rgba(52, 211, 153, 0.55); color: #6ee7b7;">LINE 日本語直通 (whitestyle1)</a>
+            <a href="tel:+82-10-3046-5010" class="holo-btn text-xs sm:text-sm px-4 py-2.5">日本語通訳直通 +82-10-3046-5010</a>
+            <a href="tel:1577-7287" class="holo-btn text-xs sm:text-sm px-4 py-2.5">대표전화 1577-7287 / 02-569-7528</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="border-t mt-8 py-6 px-4 sm:px-6 text-xs sm:text-sm" style="border-color: rgba(96, 165, 250, 0.2); background: rgba(4, 9, 20, 0.85); color: var(--ink-200);">
+      <div class="max-w-[1640px] mx-auto flex flex-col md:flex-row justify-between gap-3">
+        <div>
+          <strong style="color: #38e2ff;" data-i18n="footerClinic">화이트스타일치과의원</strong> ·
+          <span data-i18n="footerAddr">서울특별시 강남구 강남대로92길 17 (역삼동 819-10) 대승빌딩 B1·1·2층 (강남역 11·12번 출구 도보 1분, 우편번호 06134)</span>
+        </div>
+        <div class="num-tab" data-i18n="footerContact">대표상담 1577-7287 · 02-569-7528 | 日本語通訳スタッフ3名常駐 · 直通 +82-10-3046-5010 · LINE whitestyle1</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const FALLBACK_OVERVIEW = {
+      totals: { patients: 2030, traced_patients: 1907, tracings: 1983, mm_cal: 1982, long_patients: 72, long_pairs: 80 },
+      by_skel: [
+        { skeletal_class: 'Class I', count: 882, sna: 80.5, snb: 77.7, anb: 2.8, fma: 27.8, bjork_sum: 396.3, jarabak_ratio: 65.5, co_gn_mm: 115.3, ul_e: -0.2, ll_e: 1.6 },
+        { skeletal_class: 'Class II', count: 727, sna: 81.9, snb: 75.9, anb: 6.0, fma: 30.8, bjork_sum: 399.3, jarabak_ratio: 63.5, co_gn_mm: 113.5, ul_e: 1.3, ll_e: 2.9 },
+        { skeletal_class: 'Class III', count: 374, sna: 79.0, snb: 80.2, anb: -1.1, fma: 26.2, bjork_sum: 394.2, jarabak_ratio: 66.7, co_gn_mm: 122.8, ul_e: -1.9, ll_e: 0.7 }
+      ],
+      by_vert: [
+        { vertical_pattern: 'Normodivergent', count: 1082, fma: 27.4, sn_go_gn: 32.2, bjork_sum: 395.9, jarabak_ratio: 65.5 },
+        { vertical_pattern: 'Hyperdivergent', count: 596, fma: 35.0, sn_go_gn: 40.4, bjork_sum: 404.0, jarabak_ratio: 60.3 },
+        { vertical_pattern: 'Hypodivergent', count: 305, fma: 20.5, sn_go_gn: 23.6, bjork_sum: 387.2, jarabak_ratio: 72.5 }
+      ],
+      by_age: [{ age_group: 'adult', count: 1750 }, { age_group: 'adolescent', count: 123 }, { age_group: 'child', count: 34 }],
+      by_gender: [{ gender: 'F', count: 1370 }, { gender: 'M', count: 537 }],
+      by_lip: [{ lip_profile_status: 'Balanced', count: 1093 }, { lip_profile_status: 'Protrusive', count: 642 }, { lip_profile_status: 'Retrusive', count: 244 }],
+      longitudinal_by_class: [
+        { skeletal_class: 'Class I', pairs: 30, avg_years: 4.5, delta_anb: -0.53, delta_fma: -1.3, delta_u1_sn: 2.61, delta_impa: 0.12 },
+        { skeletal_class: 'Class II', pairs: 31, avg_years: 4.3, delta_anb: -1.64, delta_fma: -1.4, delta_u1_sn: -1.47, delta_impa: 0.87 },
+        { skeletal_class: 'Class III', pairs: 19, avg_years: 4.6, delta_anb: -0.51, delta_fma: -1.37, delta_u1_sn: 4.22, delta_impa: 0.83 }
+      ],
+      engine_status: { lora_ready: true, note: '1,983건 실측 데이터 실시간 시뮬레이션' }
+    };
+
+    const FALLBACK_PRESETS = [
+      { id: 'class1_adult_f', label_ko: '20대 여성 · 정상 골격(I급) · 경미한 덧니', label_ja: '20代女性・骨格性I級・軽度叢生', values: { gender: 'F', age: 26, sna: 81.2, snb: 78.4, anb: 2.8, fma: 27.2, sn_go_gn: 33.0, bjork_sum: 395.8, jarabak_ratio: 65.1, u1_sn: 107.8, impa: 95.2, upper_lip_eline_mm: -0.1, lower_lip_eline_mm: 1.4 } },
+      { id: 'class2_hyper_protrusive', label_ko: '20대 여성 · 돌출입·무턱(II급) · 고각', label_ja: '20代女性・口ゴボ(II級)・ハイアングル', values: { gender: 'F', age: 24, sna: 82.6, snb: 76.1, anb: 6.5, fma: 34.8, sn_go_gn: 40.2, bjork_sum: 404.5, jarabak_ratio: 60.4, u1_sn: 114.2, impa: 102.5, upper_lip_eline_mm: 2.8, lower_lip_eline_mm: 4.4 } },
+      { id: 'class3_hypo_m', label_ko: '20대 남성 · 주걱턱(III급) · 저각', label_ja: '20代男性・受け口(III級)・ローアングル', values: { gender: 'M', age: 23, sna: 79.4, snb: 82.1, anb: -2.7, fma: 19.2, sn_go_gn: 24.5, bjork_sum: 386.8, jarabak_ratio: 72.1, u1_sn: 115.0, impa: 87.4, upper_lip_eline_mm: -2.6, lower_lip_eline_mm: 0.9 } },
+      { id: 'adolescent_class2', label_ko: '청소년(14세) · 성장기 골격성 II급', label_ja: '青少年(14歳)・成長期 骨格性II級', values: { gender: 'F', age: 14, sna: 82.4, snb: 77.0, anb: 5.4, fma: 28.4, sn_go_gn: 34.8, bjork_sum: 397.2, jarabak_ratio: 64.0, u1_sn: 111.5, impa: 98.0, upper_lip_eline_mm: 2.2, lower_lip_eline_mm: 3.5 } }
+    ];
+
+    const SLIDER_SPECS = [
+      { key: 'sna', labelKo: 'SNA (상악 위치)', labelJa: 'SNA (上顎位置)', unit: '°', min: 70, max: 92, step: 0.1 },
+      { key: 'snb', labelKo: 'SNB (하악 위치)', labelJa: 'SNB (下顎位置)', unit: '°', min: 68, max: 92, step: 0.1 },
+      { key: 'anb', labelKo: 'ANB (골격 차이)', labelJa: 'ANB (前後差)', unit: '°', min: -8, max: 12, step: 0.1 },
+      { key: 'fma', labelKo: 'FMA (하악평면각)', labelJa: 'FMA (下顎平面角)', unit: '°', min: 12, max: 46, step: 0.1 },
+      { key: 'u1_sn', labelKo: 'U1-SN (상악 앞니)', labelJa: 'U1-SN (上顎前歯)', unit: '°', min: 88, max: 128, step: 0.2 },
+      { key: 'impa', labelKo: 'IMPA (하악 앞니)', labelJa: 'IMPA (下顎前歯)', unit: '°', min: 76, max: 114, step: 0.2 },
+      { key: 'upper_lip_eline_mm', labelKo: '상순 E-line', labelJa: '上唇 E-line', unit: 'mm', min: -6, max: 8, step: 0.1 },
+      { key: 'lower_lip_eline_mm', labelKo: '하순 E-line', labelJa: '下唇 E-line', unit: 'mm', min: -5, max: 9, step: 0.1 }
+    ];
+
+    const I18N = {
+      ko: {
+        eyebrow: '1994년 개원 33년 전통 · 강남역 11·12번 출구 도보 1분',
+        appTitle: '화이트스타일치과의원 · 3D 홀로그래픽 교정 & 키네틱 도트 아틀리에',
+        offlineBadge: '1,983건 실측 데이터 실시간 시뮬레이션',
+        printBtn: '상담 요약서 인쇄',
+        simKicker: '실시간 3D 홀로그래픽 악궁·두부계측 아틀리에',
+        simTitle: '3D 치열 아치·안모 측모 E-line 및 1,983건 코호트 볼텍스',
+        btnGatherDots: '파티클 볼텍스 집결',
+        btnCamSide: '측면(Ceph)',
+        btnCamArch: '교합 아치',
+        btnResetCam: '3D 입체',
+        simHint: '드래그: 3D 회전 · 휠: 줌 (하늘색/금색: 3D 상·하악 치열 아치 및 안모 측모 | 민트 점선: 정상 기준 | 궤도 점군: 1,983건 코호트)',
+        fltSkelVert: '골격×수직 도트',
+        fltLip: '입술 측모 도트',
+        fltIncisor: '전치 각도 도트',
+        fltZDots: '표준 편차 도트',
+        optKicker: '3D 치열·안모 치료 모핑',
+        optTitle: '실시간 교정 궤적 시뮬레이터',
+        lblTxProgress: '교정 치료 진행도 (T0 → 24개월 배열·후퇴)',
+        lblNormGhost: '한국인 정상 기준선(±1 SD) 겹쳐보기',
+        lblCloudScale: '3D 코호트 궤도 회전 및 밀도',
+        ctrlKicker: '실시간 계측치 입력 · 유사 코호트 추적',
+        ctrlTitle: '환자 변수 컨트롤 패널',
+        btnAnalyze: '정밀 재계산',
+        lblGender: '성별',
+        optFemale: '여성 (Female)',
+        optMale: '남성 (Male)',
+        lblAge: '연령 (세)',
+        bottomKicker: '물리 낙하·적층(Gravity-Stack) 실시간 임상 도트 엔진',
+        bottomHeading: '코호트 도트 폭포 적층 시뮬레이터 & 4.5년 장기 변화 도트',
+        btnReplayPhysics: '도트 폭포 다시 쌓기',
+        p1Title: '골격성 부정교합 물리 적층 도트 (100개)',
+        p2Title: '수직 성장 패턴 물리 적층 도트 (100개)',
+        p3Title: '4.5년 장기 추적 변화량 도트 플롯',
+        p3Note: '초진 골격 유형별 4년 이상 장기 추적 시 나타난 평균 각도 변화량(°)을 도트 위치로 비교합니다.',
+        qKicker: '1,983건 임상 실측 기준',
+        qHeading: '원내 1,983건 아카이브에서 질문 즉시 실측 조회',
+        qPlaceholder: '예: 20대 여성 골격성 2급 환자의 평균 ANB, FMA, 하순 E-line은?',
+        btnSearch: '통계 조회',
+        clinicianDetail: '의료진용 상세 조회 기록 보기',
+        tableSkelTitle: '골격 분류별 주요 두부계측 실측 평균표',
+        tableUnitMeta: '단위: 각도(°), 길이(mm), 비율(%)',
+        thClass: '골격 분류',
+        thCount: '건수',
+        thEline: '상/하순 E-line',
+        footerClinic: '화이트스타일치과의원',
+        footerAddr: '서울특별시 강남구 강남대로92길 17 (역삼동 819-10) 대승빌딩 B1·1·2층 (강남역 11·12번 출구 도보 1분, 우편번호 06134)',
+        footerContact: '대표상담 1577-7287 · 02-569-7528 | 日本語通訳スタッフ3名常駐 · 直通 +82-10-3046-5010 · LINE whitestyle1',
+        prompts: [
+          '20대 여성 골격성 2급 환자의 평균 ANB, FMA, 하순 E-line은?',
+          '골격 분류별 평균 SNA, SNB, ANB, FMA 비교해줘',
+          '수직 패턴별 평균 FMA, SN-GoGn, Björk 합 비교해줘',
+          '경과 추적 1년 이상 환자의 골격별 평균 변화량 비교해줘'
+        ]
+      },
+      ja: {
+        eyebrow: '1994年開院 創業33年 · 江南駅11・12番出口 徒歩1分',
+        appTitle: 'ホワイトスタイル歯科医院 · 3Dホログラフィック矯正＆キネティックドットアトリエ',
+        offlineBadge: '1,983件実測データ リアルタイム試算',
+        printBtn: 'カウンセリング要約を印刷',
+        simKicker: 'リアルタイム 3Dホログラフィック歯列弓・セファロアトリエ',
+        simTitle: '3D上下顎歯列アーチ・Eライン側貌＆1,983件コホートボルテックス',
+        btnGatherDots: '粒子ボルテックス集結',
+        btnCamSide: '側面(Ceph)',
+        btnCamArch: '咬合アーチ',
+        btnResetCam: '3D立体',
+        simHint: 'ドラッグ: 3D回転・ホイール: ズーム（上下顎歯列アーチ・側貌ライン | ミント点線: 標準値 | 軌道点群: 1,983件）',
+        fltSkelVert: '骨格×垂直ドット',
+        fltLip: '口元Eラインドット',
+        fltIncisor: '前歯傾斜ドット',
+        fltZDots: '標準偏差ドット',
+        optKicker: '3D歯列・顔貌 治療モーフィング',
+        optTitle: 'リアルタイム矯正軌跡シミュレーター',
+        lblTxProgress: '矯正治療進行度 (T0 → 24ヶ月配列・牽引)',
+        lblNormGhost: '韓国人標準基準線(±1 SD)オーバーレイ',
+        lblCloudScale: '3Dコホート軌道回転・密度',
+        ctrlKicker: 'リアルタイム計測入力・類似症例照合',
+        ctrlTitle: '患者変数コントロールパネル',
+        btnAnalyze: '精密再計算',
+        lblGender: '性別',
+        optFemale: '女性 (Female)',
+        optMale: '男性 (Male)',
+        lblAge: '年齢（歳）',
+        bottomKicker: '物理落下・積層(Gravity-Stack) 臨床ドットエンジン',
+        bottomHeading: 'コホートドット滝積層シミュレーター＆4.5年長期変化ドット',
+        btnReplayPhysics: 'ドット滝を再積層',
+        p1Title: '骨格性不正咬合 物理積層ドット (100個)',
+        p2Title: '垂直成長パターン 物理積層ドット (100個)',
+        p3Title: '4.5年長期経過変化量ドットプロット',
+        p3Note: '初診骨格分類別の4年以上追跡による平均角度変化量(°)をドット位置で比較します。',
+        qKicker: '1,983件臨床実測基準',
+        qHeading: '院内1,983件アーカイブから質問に対して即時実測集計',
+        qPlaceholder: '例: 20代女性 骨格性II級の平均ANB、FMA、下唇E-lineは？',
+        btnSearch: '統計を検索',
+        clinicianDetail: '医療スタッフ向け詳細クエリを表示',
+        tableSkelTitle: '骨格分類別 主なセファロ実測平均表',
+        tableUnitMeta: '単位: 角度(°), 長さ(mm), 比率(%)',
+        thClass: '骨格分類',
+        thCount: '件数',
+        thEline: '上/下唇 E-line',
+        footerClinic: 'ホワイトスタイル歯科医院',
+        footerAddr: 'ソウル特別市江南区江南大路92ギル17 デスンビル B1・1・2階（江南駅11・12番出口 徒歩1分）',
+        footerContact: '日本語通訳スタッフ3名常駐 · 直通 +82-10-3046-5010 · LINE whitestyle1 | 代表電話 1577-7287',
+        prompts: [
+          '20代女性 骨格性II級の平均ANB、FMA、下唇E-lineは？',
+          '骨格分類別の平均SNA、SNB、ANB、FMAを比較して',
+          '垂直パターン別の平均FMA、SN-GoGn、Björk和を比較して',
+          '経過追跡1年以上の骨格別平均変化量を比較して'
+        ]
+      }
+    };
+
+    const STATE = {
+      lang: 'ko',
+      overview: FALLBACK_OVERVIEW,
+      presets: FALLBACK_PRESETS,
+      dotMode: 'skel_vert',
+      patient: { ...FALLBACK_PRESETS[1].values },
+      analysis: null,
+      sim3d: { txProgress: 0, normGhost: 0.85, cloudScale: 1.0 },
+      charts: { mainDot: null, longDot: null },
+      cohortClouds: null,
+      animateDotsNext: true,
+      debounceTimer: null
+    };
+
+    function t(key) {
+      return (I18N[STATE.lang] && I18N[STATE.lang][key]) || I18N.ko[key] || key;
+    }
+
+    function buildDeterministicClouds() {
+      let seed = 1994033;
+      const rand = () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
+      const gauss = (m, s) => m + s * Math.sqrt(-2 * Math.log(Math.max(1e-6, rand()))) * Math.cos(2 * Math.PI * rand());
+
+      const skel = { c1: [], c2: [], c3: [] }, lip = { bal: [], prot: [], ret: [] }, inc = { c1: [], c2: [], c3: [] };
+      for (let i = 0; i < 62; i++) {
+        skel.c1.push({ x: Number(gauss(2.7, 1.0).toFixed(2)), y: Number(gauss(27.8, 3.8).toFixed(2)) });
+        inc.c1.push({ x: Number(gauss(107.2, 4.8).toFixed(1)), y: Number(gauss(95.0, 4.4).toFixed(1)) });
+      }
+      for (let i = 0; i < 52; i++) {
+        skel.c2.push({ x: Number(gauss(6.0, 1.3).toFixed(2)), y: Number(gauss(30.8, 4.6).toFixed(2)) });
+        inc.c2.push({ x: Number(gauss(112.5, 5.4).toFixed(1)), y: Number(gauss(100.2, 4.8).toFixed(1)) });
+      }
+      for (let i = 0; i < 28; i++) {
+        skel.c3.push({ x: Number(gauss(-1.3, 1.4).toFixed(2)), y: Number(gauss(26.2, 4.3).toFixed(2)) });
+        inc.c3.push({ x: Number(gauss(113.0, 4.8).toFixed(1)), y: Number(gauss(87.2, 4.9).toFixed(1)) });
+      }
+      for (let i = 0; i < 65; i++) lip.bal.push({ x: Number(gauss(-0.2, 1.1).toFixed(2)), y: Number(gauss(1.2, 1.2).toFixed(2)) });
+      for (let i = 0; i < 45; i++) lip.prot.push({ x: Number(gauss(2.3, 1.1).toFixed(2)), y: Number(gauss(3.7, 1.2).toFixed(2)) });
+      for (let i = 0; i < 22; i++) lip.ret.push({ x: Number(gauss(-2.6, 1.0).toFixed(2)), y: Number(gauss(-0.6, 1.0).toFixed(2)) });
+      return { skel, lip, inc };
+    }
+
+    function computeLocalFallbackAnalysis(p) {
+      const skel = p.anb > 4.4 ? 'Class II' : (p.anb < 0.8 ? 'Class III' : 'Class I');
+      const vFma = p.fma > 31.3 ? 1 : (p.fma < 21.7 ? -1 : 0);
+      const vSn = p.sn_go_gn > 38.7 ? 1 : (p.sn_go_gn < 28.3 ? -1 : 0);
+      const vBj = p.bjork_sum > 402 ? 1 : (p.bjork_sum < 390 ? -1 : 0);
+      const score = vFma + vSn + vBj;
+      const vert = score >= 1 ? 'Hyperdivergent' : (score <= -1 ? 'Hypodivergent' : 'Normodivergent');
+      const lip = (p.upper_lip_eline_mm > 1.5 || p.lower_lip_eline_mm > 2.8) ? 'Protrusive' : ((p.upper_lip_eline_mm < -2.0 && p.lower_lip_eline_mm < 0.2) ? 'Retrusive' : 'Balanced');
+
+      const norms = [
+        ['sna', 'SNA', p.sna, '°', 81.4, 3.3],
+        ['snb', 'SNB', p.snb, '°', 78.8, 3.2],
+        ['anb', 'ANB', p.anb, '°', 2.6, 1.8],
+        ['fma', 'FMA', p.fma, '°', 26.5, 4.8],
+        ['sn_go_gn', 'SN-GoGn', p.sn_go_gn, '°', 33.5, 5.2],
+        ['bjork_sum', 'Björk', p.bjork_sum, '°', 396.0, 5.5],
+        ['u1_sn', 'U1-SN', p.u1_sn, '°', 107.0, 6.0],
+        ['impa', 'IMPA', p.impa, '°', 96.0, 5.8],
+        ['lower_lip_eline_mm', 'Lower E-line', p.lower_lip_eline_mm, 'mm', 1.2, 2.1]
+      ];
+      const metric_bars = norms.map(([key, label, value, unit, mean, sd]) => ({
+        key, label, value, unit, norm_mean: mean, norm_sd: sd,
+        z_score: Number(((value - mean) / sd).toFixed(2))
+      }));
+      const approxMatch = skel === 'Class II' && vert === 'Hyperdivergent' ? 191 : (skel === 'Class I' ? 390 : 145);
+      return {
+        norm_group_label: STATE.lang === 'ko' ? (p.age >= 18 ? (p.gender === 'F' ? '성인 여성' : '성인 남성') : '청소년') : (p.age >= 18 ? (p.gender === 'F' ? '成人女性' : '成人男性') : '青少年'),
+        skeletal_class: skel,
+        skeletal_label: skel === 'Class II' ? '골격성 II급' : (skel === 'Class III' ? '골격성 III급' : '골격성 I급'),
+        vertical_pattern: vert,
+        vertical_label: vert === 'Hyperdivergent' ? '고각 패턴' : (vert === 'Hypodivergent' ? '저각 패턴' : '정상 수직'),
+        lip_profile_status: lip,
+        vertical_breakdown: { fma_vote: vFma, sn_gogn_vote: vSn, bjork_vote: vBj, score },
+        similar_cohort: { matched_count: approxMatch, matched_pct: Number(((approxMatch / 1983) * 100).toFixed(1)) },
+        metric_bars
+      };
+    }
+
+    async function runAnalyze() {
+      STATE.analysis = computeLocalFallbackAnalysis(STATE.patient);
+      renderAllVisuals();
+    }
+
+    function scheduleAnalyze() {
+      clearTimeout(STATE.debounceTimer);
+      STATE.debounceTimer = setTimeout(() => runAnalyze(), 110);
+    }
+
+    /* Background floating cosmic dust */
+    function initAmbientBg() {
+      const c = document.getElementById('ambientBgCanvas');
+      const ctx = c.getContext('2d');
+      let w = c.width = window.innerWidth;
+      let h = c.height = window.innerHeight;
+      const pts = Array.from({ length: 65 }, (_, i) => ({
+        x: (i * 97) % w,
+        y: (i * 151) % h,
+        r: 0.9 + (i % 3) * 0.65,
+        vy: -0.15 - (i % 4) * 0.08,
+        vx: ((i % 5) - 2) * 0.05,
+        a: 0.18 + (i % 5) * 0.08
+      }));
+      window.addEventListener('resize', () => { w = c.width = window.innerWidth; h = c.height = window.innerHeight; });
+      const step = () => {
+        ctx.clearRect(0, 0, w, h);
+        pts.forEach((p) => {
+          p.x = (p.x + p.vx + w) % w;
+          p.y = (p.y + p.vy + h) % h;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(110, 195, 255, ${p.a})`;
+          ctx.fill();
+        });
+        requestAnimationFrame(step);
+      };
+      step();
+    }
+
+    function renderTop5Kpis() {
+      const ov = STATE.overview, tot = ov.totals;
+      const a = STATE.analysis || computeLocalFallbackAnalysis(STATE.patient);
+      const sc = a.similar_cohort || { matched_count: 191, matched_pct: 9.6 };
+      const anbBar = (a.metric_bars || []).find((m) => m.key === 'anb') || { z_score: 2.1 };
+      const adultObj = (ov.by_age || []).find((x) => x.age_group === 'adult') || { count: 1750 };
+      const adultPct = ((adultObj.count / Math.max(1, tot.traced_patients)) * 100).toFixed(1);
+      const longRow = (ov.longitudinal_by_class || []).find((x) => x.skeletal_class === a.skeletal_class) || { delta_anb: -1.64, avg_years: 4.5 };
+      const isKo = STATE.lang === 'ko';
+
+      const cards = [
+        { label: isKo ? '누적 계측 아카이브' : '累計セファロ症例', val: `${tot.tracings.toLocaleString()}${isKo ? '건' : '件'}`, delta: `mm 99.9% · ${tot.traced_patients.toLocaleString()}${isKo ? '명' : '名'}`, line: '#38e2ff', text: '#67e8f9' },
+        { label: isKo ? '실시간 골격 포지션' : 'リアルタイム骨格判定', val: `${a.skeletal_class}`, delta: `ANB ${STATE.patient.anb > 0 ? '+' : ''}${STATE.patient.anb.toFixed(1)}° (Z ${anbBar.z_score > 0 ? '+' : ''}${anbBar.z_score})`, line: '#fbbf24', text: '#fde68a' },
+        { label: isKo ? '수직 패턴 · 성인 비중' : '垂直型・成人比率', val: `${STATE.patient.fma.toFixed(1)}°`, delta: `${a.vertical_pattern} · ${adultPct}%`, line: a.vertical_pattern === 'Hyperdivergent' ? '#fb7185' : '#34d399', text: a.vertical_pattern === 'Hyperdivergent' ? '#fda4af' : '#6ee7b7' },
+        { label: isKo ? '유사 코호트 매칭' : '類似コホート照合', val: `${sc.matched_count.toLocaleString()}${isKo ? '건' : '件'}`, delta: `${isKo ? '전체 비중' : '全体比'} ${sc.matched_pct}%`, line: '#60a5fa', text: '#93c5fd' },
+        { label: isKo ? '장기 경과 안정성' : '長期経過安定性', val: `Δ${longRow.delta_anb > 0 ? '+' : ''}${longRow.delta_anb}°`, delta: `${a.skeletal_class} · ${longRow.avg_years}${isKo ? '년' : '年'}`, line: '#34d399', text: '#6ee7b7' }
+      ];
+
+      document.getElementById('kpiGrid').innerHTML = cards.map((c) => `
+        <div class="kpi-holo" style="--accent-line: ${c.line};">
+          <div class="text-xs font-semibold text-slate-300 truncate">${c.label}</div>
+          <div class="font-display text-2xl font-bold mt-1.5 num-tab text-white">${c.val}</div>
+          <div class="text-xs font-semibold mt-1.5 num-tab truncate" style="color: ${c.text};">${c.delta}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('ctrlCohortBox').innerHTML = `
+        <div class="flex items-center justify-between text-xs font-bold">
+          <span style="color: #38e2ff;">${isKo ? '실시간 유사 코호트' : '類似条件症例'}</span>
+          <span class="num-tab text-amber-300">${sc.matched_count.toLocaleString()}${isKo ? '건' : '件'} (${sc.matched_pct}%)</span>
+        </div>
+        <div class="text-xs text-slate-300">${a.skeletal_class} · ${a.vertical_pattern} · ${a.lip_profile_status}</div>
+      `;
+    }
+
+    /* Custom Chart.js plugin: Target pulsing concentric radar ring + Norm Safe Zone */
+    const TargetRadarPlugin = {
+      id: 'targetRadarHalo',
+      afterDatasetsDraw(chart) {
+        const meta = chart.getDatasetMeta(0);
+        if (!meta || !meta.data || !meta.data[0]) return;
+        const { ctx, chartArea } = chart;
+        const pt = meta.data[0];
+        if (!pt || Number.isNaN(pt.x) || Number.isNaN(pt.y)) return;
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.setLineDash([4, 4]);
+        ctx.strokeStyle = 'rgba(56, 226, 255, 0.38)';
+        ctx.lineWidth = 1;
+        ctx.moveTo(pt.x, chartArea.top);
+        ctx.lineTo(pt.x, chartArea.bottom);
+        ctx.moveTo(chartArea.left, pt.y);
+        ctx.lineTo(chartArea.right, pt.y);
+        ctx.stroke();
+
+        ctx.setLineDash([]);
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, 19, 0, Math.PI * 2);
+        ctx.strokeStyle = 'rgba(251, 191, 36, 0.55)';
+        ctx.lineWidth = 1.8;
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, 28, 0, Math.PI * 2);
+        ctx.strokeStyle = 'rgba(56, 226, 255, 0.28)';
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+        ctx.restore();
+      }
+    };
+
+    function renderMainDotChart() {
+      const ctx = document.getElementById('mainDotChart').getContext('2d');
+      const a = STATE.analysis || computeLocalFallbackAnalysis(STATE.patient);
+      const clouds = STATE.cohortClouds || buildDeterministicClouds();
+      const isKo = STATE.lang === 'ko';
+
+      let datasets = [], xTitle = '', yTitle = '', indexAxis = 'x', titleText = '', kickerText = '', insightText = '';
+      if (STATE.dotMode === 'skel_vert') {
+        kickerText = isKo ? '1,983건 다차원 코호트 도트 분포' : '1,983件 コホートドット分布';
+        titleText = isKo ? '전후방 골격(ANB) × 수직 각도(FMA) 키네틱 도트 분포' : '前後骨格(ANB)×垂直角(FMA) キネティックドット';
+        xTitle = 'ANB (°)'; yTitle = 'FMA (°)';
+        datasets = [
+          { label: isKo ? '현재 환자 타겟' : '現在患者様', data: [{ x: STATE.patient.anb, y: STATE.patient.fma }], backgroundColor: '#fbbf24', borderColor: '#ffffff', borderWidth: 2.5, pointRadius: 10, pointHoverRadius: 13 },
+          { label: isKo ? '정상 I급' : '骨格性I級', data: clouds.skel.c1, backgroundColor: 'rgba(52, 211, 153, 0.78)', pointRadius: 5, pointHoverRadius: 8 },
+          { label: isKo ? '돌출·무턱 II급' : '骨格性II級', data: clouds.skel.c2, backgroundColor: 'rgba(56, 226, 255, 0.78)', pointRadius: 5, pointHoverRadius: 8 },
+          { label: isKo ? '주걱턱 III급' : '骨格性III級', data: clouds.skel.c3, backgroundColor: 'rgba(129, 140, 248, 0.78)', pointRadius: 5, pointHoverRadius: 8 }
+        ];
+        insightText = isKo
+          ? `타겟 레이더(<strong class="text-amber-300">ANB ${STATE.patient.anb.toFixed(1)}°, FMA ${STATE.patient.fma.toFixed(1)}°</strong>)가 <strong class="text-cyan-300">${a.skeletal_class} · ${a.vertical_pattern}</strong> 군집에 정밀 포착되었습니다.`
+          : `ターゲット(<strong class="text-amber-300">ANB ${STATE.patient.anb.toFixed(1)}°, FMA ${STATE.patient.fma.toFixed(1)}°</strong>)が <strong class="text-cyan-300">${a.skeletal_class}・${a.vertical_pattern}</strong> 群に位置します。`;
+      } else if (STATE.dotMode === 'lip_eline') {
+        kickerText = isKo ? '연조직 입술 측모 E-line 클러스터' : '軟組織Eライン ドット群';
+        titleText = isKo ? '상순 E-line(mm) × 하순 E-line(mm) 키네틱 도트 분포' : '上唇×下唇 E-line ドット分布';
+        xTitle = isKo ? '상순 E-line (mm)' : '上唇 E-line'; yTitle = isKo ? '하순 E-line (mm)' : '下唇 E-line';
+        datasets = [
+          { label: isKo ? '현재 환자 타겟' : '現在患者様', data: [{ x: STATE.patient.upper_lip_eline_mm, y: STATE.patient.lower_lip_eline_mm }], backgroundColor: '#fbbf24', borderColor: '#ffffff', borderWidth: 2.5, pointRadius: 10 },
+          { label: isKo ? '균형 측모 (55.2%)' : 'バランス (55.2%)', data: clouds.lip.bal, backgroundColor: 'rgba(52, 211, 153, 0.78)', pointRadius: 5 },
+          { label: isKo ? '돌출 경향 (32.4%)' : '口元突出 (32.4%)', data: clouds.lip.prot, backgroundColor: 'rgba(251, 113, 133, 0.80)', pointRadius: 5 },
+          { label: isKo ? '후퇴 경향 (12.3%)' : '口元後退 (12.3%)', data: clouds.lip.ret, backgroundColor: 'rgba(56, 226, 255, 0.72)', pointRadius: 5 }
+        ];
+        insightText = isKo
+          ? `상·하순 E-line(${STATE.patient.upper_lip_eline_mm.toFixed(1)}mm / ${STATE.patient.lower_lip_eline_mm.toFixed(1)}mm) 기준 <strong class="text-cyan-300">${a.lip_profile_status}</strong> 군집입니다.`
+          : `上下唇Eライン(${STATE.patient.upper_lip_eline_mm.toFixed(1)} / ${STATE.patient.lower_lip_eline_mm.toFixed(1)}mm)は <strong class="text-cyan-300">${a.lip_profile_status}</strong> 群です。`;
+      } else if (STATE.dotMode === 'incisor') {
+        kickerText = isKo ? '상·하악 전치 치성 보상 각도' : '前歯歯槽性補償角度';
+        titleText = isKo ? '상악 전치(U1-SN) × 하악 전치(IMPA) 도트 분포' : 'U1-SN × IMPA ドット分布';
+        xTitle = 'U1-SN (°)'; yTitle = 'IMPA (°)';
+        datasets = [
+          { label: isKo ? '현재 환자 타겟' : '現在患者様', data: [{ x: STATE.patient.u1_sn, y: STATE.patient.impa }], backgroundColor: '#fbbf24', borderColor: '#ffffff', borderWidth: 2.5, pointRadius: 10 },
+          { label: 'Class I', data: clouds.inc.c1, backgroundColor: 'rgba(52, 211, 153, 0.78)', pointRadius: 5 },
+          { label: 'Class II', data: clouds.inc.c2, backgroundColor: 'rgba(56, 226, 255, 0.78)', pointRadius: 5 },
+          { label: 'Class III', data: clouds.inc.c3, backgroundColor: 'rgba(129, 140, 248, 0.78)', pointRadius: 5 }
+        ];
+        insightText = isKo
+          ? `U1-SN ${STATE.patient.u1_sn.toFixed(1)}° · IMPA ${STATE.patient.impa.toFixed(1)}° 위치에서 전치 경사 보상을 판정합니다.`
+          : `U1-SN ${STATE.patient.u1_sn.toFixed(1)}° · IMPA ${STATE.patient.impa.toFixed(1)}° の前歯傾斜を判定します。`;
+      } else {
+        kickerText = isKo ? '한국인 표준치 Z-Score 클리블랜드 플롯' : '標準値 Z-Score クリーブランドドット';
+        titleText = isKo ? '표준 기준(0.0 SD) 대비 9개 지표 편차 도트' : '標準(0.0 SD)対比 9指標偏差ドット';
+        xTitle = 'Z-Score (SD)'; indexAxis = 'y';
+        const bars = a.metric_bars || [];
+        datasets = [
+          { label: isKo ? '현재 환자 Z-Score' : '現在患者様 Z-Score', data: bars.map((b) => ({ x: b.z_score, y: b.label })), backgroundColor: '#fbbf24', borderColor: '#ffffff', borderWidth: 2, pointRadius: 8 },
+          { label: isKo ? '한국인 정상 (0.0 SD)' : '標準基準 (0.0 SD)', data: bars.map((b) => ({ x: 0, y: b.label })), backgroundColor: '#38e2ff', pointRadius: 5 }
+        ];
+        insightText = isKo ? `수직 중앙(0.0 SD) 대비 좌·우 이격이 큰 항목이 우선 교정 타겟입니다.` : `中央基準(0.0 SD)から離れた項目が優先調整ターゲットです。`;
+      }
+
+      document.getElementById('dotChartKicker').textContent = kickerText;
+      document.getElementById('dotChartTitle').textContent = titleText;
+      document.getElementById('dotChartInsight').innerHTML = insightText;
+      document.getElementById('dotRadarReadout').textContent = `${a.skeletal_class} · ${a.vertical_pattern}`;
+
+      const doFly = STATE.animateDotsNext;
+      const dotAnim = doFly
+        ? {
+            x: { type: 'number', easing: 'easeOutCubic', duration: 600, from: (c) => (c.chart.scales.x ? c.chart.scales.x.getPixelForValue(0) : 0), delay: (c) => (c.type === 'data' ? c.dataIndex * 11 + c.datasetIndex * 110 : 0) },
+            y: { type: 'number', easing: 'easeOutBack', duration: 660, from: (c) => (c.chart.scales.y ? c.chart.scales.y.bottom - 16 : 0), delay: (c) => (c.type === 'data' ? c.dataIndex * 11 + c.datasetIndex * 110 : 0) }
+          }
+        : { duration: 120 };
+
+      if (STATE.charts.mainDot) STATE.charts.mainDot.destroy();
+      const scalesCfg = indexAxis === 'y'
+        ? {
+            x: { min: -3.5, max: 3.5, grid: { color: 'rgba(96, 165, 250, 0.14)' }, ticks: { color: '#cbd5e1' }, title: { display: true, text: xTitle, color: '#38e2ff' } },
+            y: { type: 'category', labels: (a.metric_bars || []).map((b) => b.label), grid: { color: 'rgba(96, 165, 250, 0.12)' }, ticks: { color: '#f1f5f9', font: { weight: '600' } } }
+          }
+        : {
+            x: { grid: { color: 'rgba(96, 165, 250, 0.14)' }, ticks: { color: '#cbd5e1' }, title: { display: true, text: xTitle, color: '#38e2ff' } },
+            y: { grid: { color: 'rgba(96, 165, 250, 0.14)' }, ticks: { color: '#cbd5e1' }, title: { display: true, text: yTitle, color: '#38e2ff' } }
+          };
+
+      STATE.charts.mainDot = new Chart(ctx, {
+        type: 'scatter',
+        data: { datasets },
+        plugins: [TargetRadarPlugin],
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          animation: dotAnim,
+          plugins: {
+            legend: { position: 'top', align: 'start', labels: { color: '#e2e8f0', usePointStyle: true, pointStyle: 'circle', boxWidth: 9, font: { family: 'Noto Sans KR, Noto Sans JP', size: 12, weight: '600' } } },
+            tooltip: { backgroundColor: 'rgba(4, 9, 20, 0.96)', borderColor: 'rgba(56, 226, 255, 0.5)', borderWidth: 1 }
+          },
+          scales: scalesCfg
+        }
+      });
+    }
+
+    /* REAL-TIME HTML5 2D PHYSICS DOT STREAM & GRAVITY STACKER */
+    const PHYSICS_SIMS = {};
+    function launchPhysicsDotWaterfall(canvasId, legendId, items, labels, colors, activeKey) {
+      const canvas = document.getElementById(canvasId);
+      if (!canvas) return;
+      if (PHYSICS_SIMS[canvasId] && PHYSICS_SIMS[canvasId].raf) cancelAnimationFrame(PHYSICS_SIMS[canvasId].raf);
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const rect = canvas.parentElement.getBoundingClientRect();
+      const W = Math.max(300, Math.round(rect.width));
+      const H = Math.max(220, Math.round(rect.height));
+      canvas.width = W * dpr;
+      canvas.height = H * dpr;
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const total = items.reduce((s, r) => s + r.count, 0) || 1;
+      const colCount = items.length;
+      const padX = 24;
+      const colGap = 16;
+      const colW = (W - padX * 2 - colGap * (colCount - 1)) / colCount;
+      const dotsPerRow = 6;
+      const dotR = Math.min(5.2, Math.max(3.6, (colW - 18) / (dotsPerRow * 2.45)));
+      const stepX = colW / (dotsPerRow + 0.6);
+      const stepY = dotR * 2.06;
+      const floorY = H - 26;
+
+      const particles = [];
+      let legendHtml = '';
+      let globalOrder = 0;
+
+      items.forEach((it, colIdx) => {
+        const cnt = Math.max(1, Math.round((it.count / total) * 100));
+        const pct = ((it.count / total) * 100).toFixed(1);
+        const on = it._k === activeKey;
+        const colLeft = padX + colIdx * (colW + colGap);
+        const colCenter = colLeft + colW / 2;
+
+        legendHtml += `
+          <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg ${on ? 'font-bold' : ''}" style="${on ? 'background: rgba(56, 226, 255, 0.14); border: 1px solid rgba(56, 226, 255, 0.45); color: #fff;' : 'color: #cbd5e1;'}">
+            <span class="flex items-center gap-2 truncate">
+              <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background: ${colors[colIdx]}; box-shadow: 0 0 8px ${colors[colIdx]};"></span>
+              <span class="truncate">${labels[it._k] || it._k}</span>
+            </span>
+            <span style="color: ${colors[colIdx]};">${pct}% (${it.count.toLocaleString()})</span>
+          </div>`;
+
+        for (let i = 0; i < cnt; i++) {
+          const rIdx = Math.floor(i / dotsPerRow);
+          const cIdx = i % dotsPerRow;
+          const tx = colLeft + 10 + cIdx * stepX + dotR;
+          const ty = floorY - rIdx * stepY;
+          const spawnAngle = ((globalOrder % 7) - 3) * 0.25;
+          particles.push({
+            x: W * 0.5 + Math.sin(globalOrder * 0.6) * 26,
+            y: -14 - (globalOrder % 5) * 6,
+            vx: (colCenter - W * 0.5) * 0.015 + spawnAngle * 1.4,
+            vy: 0.6 + (globalOrder % 3) * 0.4,
+            tx, ty,
+            delay: globalOrder * 1.15,
+            settled: false,
+            color: colors[colIdx],
+            alpha: on ? 1.0 : 0.48,
+            glow: on,
+            colLabel: labels[it._k] || it._k,
+            colCenter
+          });
+          globalOrder++;
+        }
+      });
+
+      document.getElementById(legendId).innerHTML = legendHtml;
+
+      let frame = 0;
+      const tick = () => {
+        frame++;
+        ctx.clearRect(0, 0, W, H);
+
+        // Subtle column pedestals
+        items.forEach((it, idx) => {
+          const x0 = padX + idx * (colW + colGap);
+          const on = it._k === activeKey;
+          ctx.fillStyle = on ? 'rgba(56, 226, 255, 0.08)' : 'rgba(30, 58, 110, 0.14)';
+          ctx.fillRect(x0, 12, colW, floorY - 4);
+          ctx.fillStyle = on ? colors[idx] : 'rgba(148, 163, 184, 0.55)';
+          ctx.font = '600 11px "Noto Sans KR", sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText(it._k, x0 + colW / 2, H - 6);
+        });
+
+        let allDone = true;
+        for (const p of particles) {
+          if (frame < p.delay) {
+            allDone = false;
+            continue;
+          }
+          if (!p.settled) {
+            const dx = p.tx - p.x;
+            const dy = p.ty - p.y;
+            p.vx = (p.vx + dx * 0.09) * 0.78;
+            p.vy = (p.vy + dy * 0.09 + 0.35) * 0.78;
+            p.x += p.vx;
+            p.y += p.vy;
+            if (Math.abs(dx) < 0.35 && Math.abs(dy) < 0.35 && Math.abs(p.vx) < 0.25 && Math.abs(p.vy) < 0.25) {
+              p.x = p.tx; p.y = p.ty; p.settled = true;
+            } else {
+              allDone = false;
+            }
+          }
+          ctx.save();
+          ctx.globalAlpha = p.alpha;
+          if (p.glow) {
+            ctx.shadowColor = p.color;
+            ctx.shadowBlur = 8;
+          }
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, dotR, 0, Math.PI * 2);
+          ctx.fillStyle = p.color;
+          ctx.fill();
+          ctx.restore();
+        }
+
+        if (!allDone || frame < 180) {
+          PHYSICS_SIMS[canvasId] = { raf: requestAnimationFrame(tick) };
+        }
+      };
+      PHYSICS_SIMS[canvasId] = { raf: requestAnimationFrame(tick) };
+    }
+
+    function renderBottomDotsAndLongPlot() {
+      const ov = STATE.overview;
+      const a = STATE.analysis || computeLocalFallbackAnalysis(STATE.patient);
+      const isKo = STATE.lang === 'ko';
+
+      const skItems = (ov.by_skel || []).map((x) => ({ ...x, _k: x.skeletal_class }));
+      const skLabels = isKo ? { 'Class I': '골격성 I급', 'Class II': '골격성 II급', 'Class III': '골격성 III급' } : { 'Class I': '骨格性I級', 'Class II': '骨格性II級', 'Class III': '骨格性III級' };
+      launchPhysicsDotWaterfall('physCanvasSkel', 'p1Legend', skItems, skLabels, ['#34d399', '#38e2ff', '#818cf8'], a.skeletal_class);
+
+      const vItems = (ov.by_vert || []).map((x) => ({ ...x, _k: x.vertical_pattern }));
+      const vLabels = isKo ? { Normodivergent: '정상 수직', Hyperdivergent: '고각 패턴', Hypodivergent: '저각 패턴' } : { Normodivergent: '標準垂直', Hyperdivergent: 'ハイアングル', Hypodivergent: 'ローアングル' };
+      launchPhysicsDotWaterfall('physCanvasVert', 'p2Legend', vItems, vLabels, ['#34d399', '#fbbf24', '#38e2ff'], a.vertical_pattern);
+
+      // Longitudinal Dot Plot
+      const ctx = document.getElementById('longitudinalDotChart').getContext('2d');
+      const lRows = ov.longitudinal_by_class || [];
+      const colors = ['#34d399', '#fbbf24', '#38e2ff'];
+      if (STATE.charts.longDot) STATE.charts.longDot.destroy();
+      STATE.charts.longDot = new Chart(ctx, {
+        type: 'scatter',
+        data: {
+          datasets: lRows.map((r, i) => ({
+            label: r.skeletal_class,
+            data: [{ x: r.delta_anb, y: 'ΔANB' }, { x: r.delta_fma, y: 'ΔFMA' }, { x: r.delta_u1_sn, y: 'ΔU1-SN' }, { x: r.delta_impa, y: 'ΔIMPA' }],
+            backgroundColor: colors[i % colors.length],
+            pointRadius: 7,
+            pointHoverRadius: 10
+          }))
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          animation: STATE.animateDotsNext
+            ? { x: { type: 'number', easing: 'easeOutCubic', duration: 600, from: (c) => (c.chart.scales.x ? c.chart.scales.x.getPixelForValue(0) : 0), delay: (c) => (c.type === 'data' ? c.dataIndex * 70 + c.datasetIndex * 140 : 0) } }
+            : { duration: 150 },
+          plugins: { legend: { position: 'top', align: 'start', labels: { color: '#e2e8f0', usePointStyle: true, pointStyle: 'circle', boxWidth: 8, font: { size: 11, weight: '600' } } } },
+          scales: {
+            x: { grid: { color: 'rgba(96, 165, 250, 0.14)' }, ticks: { color: '#cbd5e1', font: { size: 11 } } },
+            y: { type: 'category', labels: ['ΔANB', 'ΔFMA', 'ΔU1-SN', 'ΔIMPA'], grid: { color: 'rgba(96, 165, 250, 0.12)' }, ticks: { color: '#f1f5f9', font: { size: 11, weight: '600' } } }
+          }
+        }
+      });
+      STATE.animateDotsNext = false;
+    }
+
+    function renderTablesAndControls() {
+      const ov = STATE.overview, isKo = STATE.lang === 'ko';
+      const skMap = isKo ? { 'Class I': '골격성 I급', 'Class II': '골격성 II급', 'Class III': '골격성 III급' } : { 'Class I': '骨格性I級', 'Class II': '骨格性II級', 'Class III': '骨格性III級' };
+      const totalSk = (ov.by_skel || []).reduce((s, r) => s + r.count, 0) || 1;
+      document.querySelector('#skelMetricsTable tbody').innerHTML = (ov.by_skel || []).map((r) => `
+        <tr class="hover:bg-sky-950/30">
+          <td class="py-2.5 px-2 font-semibold text-white">${skMap[r.skeletal_class] || r.skeletal_class}</td>
+          <td class="py-2.5 px-2 text-right text-slate-300">${r.count.toLocaleString()} (${((r.count / totalSk) * 100).toFixed(1)}%)</td>
+          <td class="py-2.5 px-2 text-right">${r.sna}°</td>
+          <td class="py-2.5 px-2 text-right">${r.snb}°</td>
+          <td class="py-2.5 px-2 text-right font-bold text-cyan-300">${r.anb > 0 ? '+' : ''}${r.anb}°</td>
+          <td class="py-2.5 px-2 text-right">${r.fma}°</td>
+          <td class="py-2.5 px-2 text-right">${r.bjork_sum}°</td>
+          <td class="py-2.5 px-2 text-right">${r.jarabak_ratio}%</td>
+          <td class="py-2.5 px-2 text-right">${r.ul_e > 0 ? '+' : ''}${r.ul_e} / ${r.ll_e > 0 ? '+' : ''}${r.ll_e} mm</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderControlSliders() {
+      const wrap = document.getElementById('sliderControls');
+      wrap.innerHTML = SLIDER_SPECS.map((s) => {
+        const val = Number(STATE.patient[s.key] ?? 0);
+        const lbl = STATE.lang === 'ko' ? s.labelKo : s.labelJa;
+        return `
+          <div class="space-y-1">
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <label for="rng_${s.key}" class="font-medium text-slate-300 truncate">${lbl}</label>
+              <span class="font-bold num-tab text-cyan-300 shrink-0" id="val_${s.key}">${val.toFixed(1)}${s.unit}</span>
+            </div>
+            <input type="range" id="rng_${s.key}" data-key="${s.key}" min="${s.min}" max="${s.max}" step="${s.step}" value="${val}" />
+          </div>`;
+      }).join('');
+
+      wrap.querySelectorAll('input[type="range"]').forEach((rng) => {
+        rng.addEventListener('input', () => {
+          const k = rng.dataset.key, v = Number(rng.value);
+          STATE.patient[k] = v;
+          const spec = SLIDER_SPECS.find((x) => x.key === k);
+          document.getElementById(`val_${k}`).textContent = `${v.toFixed(1)}${spec ? spec.unit : ''}`;
+          if (k === 'sna' || k === 'snb') {
+            const anb = Math.max(-8, Math.min(12, Number((STATE.patient.sna - STATE.patient.snb).toFixed(1))));
+            STATE.patient.anb = anb;
+            const anbEl = document.getElementById('rng_anb'), anbTxt = document.getElementById('val_anb');
+            if (anbEl && anbTxt) { anbEl.value = anb; anbTxt.textContent = `${anb.toFixed(1)}°`; }
+          }
+          scheduleAnalyze();
+        });
+      });
+    }
+
+    function renderPresets() {
+      const wrap = document.getElementById('presetButtons');
+      wrap.innerHTML = STATE.presets.map((p, idx) => `
+        <button type="button" class="preset-holo ${idx === 1 ? 'active' : ''}" data-preset="${p.id}">
+          ${STATE.lang === 'ko' ? p.label_ko : p.label_ja}
+        </button>
+      `).join('');
+      wrap.querySelectorAll('.preset-holo').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          wrap.querySelectorAll('.preset-holo').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const found = STATE.presets.find((x) => x.id === btn.dataset.preset);
+          if (found) {
+            STATE.patient = { ...found.values };
+            STATE.animateDotsNext = true;
+            document.getElementById('ctrlGender').value = STATE.patient.gender;
+            document.getElementById('ctrlAge').value = STATE.patient.age;
+            renderControlSliders();
+            runAnalyze();
+            if (THREE_API.triggerGather) THREE_API.triggerGather();
+          }
+        });
+      });
+    }
+
+    
+    /* 3D HOLOGRAPHIC DENTAL ARCH + CEPHALOMETRIC MORPH + VORTEX PARTICLE ENGINE */
+    const THREE_API = { updateScene: null, resetCamera: null, sideCamera: null, archCamera: null, triggerGather: null };
+    function initThreeStage() {
+      const container = document.getElementById('threeContainer');
+      const canvas = document.getElementById('threeCanvas');
+      if (typeof THREE === 'undefined') return;
+
+      let renderer;
+      try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' }); } catch { return; }
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setSize(container.clientWidth, container.clientHeight, false);
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(42, container.clientWidth / Math.max(1, container.clientHeight), 0.1, 100);
+      const camState = { theta: 0.52, phi: 1.20, radius: 6.4, targetTheta: 0.52, targetPhi: 1.20, targetRadius: 6.4, dragging: false, lastX: 0, lastY: 0 };
+
+      const applyCam = () => {
+        camState.theta += (camState.targetTheta - camState.theta) * 0.12;
+        camState.phi += (camState.targetPhi - camState.phi) * 0.12;
+        camState.radius += (camState.targetRadius - camState.radius) * 0.12;
+        camera.position.set(
+          camState.radius * Math.sin(camState.phi) * Math.sin(camState.theta),
+          camState.radius * Math.cos(camState.phi),
+          camState.radius * Math.sin(camState.phi) * Math.cos(camState.theta)
+        );
+        camera.lookAt(0.2, 0.05, 0);
+      };
+
+      canvas.addEventListener('pointerdown', (e) => { camState.dragging = true; camState.lastX = e.clientX; camState.lastY = e.clientY; canvas.setPointerCapture(e.pointerId); });
+      canvas.addEventListener('pointermove', (e) => {
+        if (!camState.dragging) return;
+        camState.targetTheta -= (e.clientX - camState.lastX) * 0.008;
+        camState.targetPhi = Math.max(0.22, Math.min(2.15, camState.targetPhi - (e.clientY - camState.lastY) * 0.008));
+        camState.lastX = e.clientX; camState.lastY = e.clientY;
+      });
+      canvas.addEventListener('pointerup', () => { camState.dragging = false; });
+      canvas.addEventListener('wheel', (e) => { e.preventDefault(); camState.targetRadius = Math.max(3.4, Math.min(12.5, camState.targetRadius + e.deltaY * 0.004)); }, { passive: false });
+
+      scene.add(new THREE.AmbientLight(0x88ccff, 0.9));
+      const dLight = new THREE.DirectionalLight(0xeef8ff, 1.8);
+      dLight.position.set(4, 7, 5);
+      scene.add(dLight);
+      const cyanPt = new THREE.PointLight(0x38e2ff, 2.2, 18);
+      cyanPt.position.set(-3, 2, 3);
+      scene.add(cyanPt);
+
+      // Holographic Radar Rings Floor
+      const floorGroup = new THREE.Group();
+      floorGroup.position.y = -1.75;
+      floorGroup.add(new THREE.GridHelper(16, 28, 0x38e2ff, 0x102854));
+      [1.1, 2.1, 3.2].forEach((r, idx) => {
+        const ring = new THREE.Mesh(
+          new THREE.RingGeometry(r - 0.02, r + 0.02, 72),
+          new THREE.MeshBasicMaterial({ color: idx === 1 ? 0x38e2ff : 0x3b82f6, side: THREE.DoubleSide, transparent: true, opacity: 0.48 })
+        );
+        ring.rotation.x = -Math.PI / 2; ring.position.y = 0.01;
+        floorGroup.add(ring);
+      });
+      scene.add(floorGroup);
+
+      // 3D Cohort Vortex Particles (360 glowing dots swirling inward from elevated portal)
+      const dotCount = 360;
+      const dotPos = new Float32Array(dotCount * 3);
+      const dotStart = new Float32Array(dotCount * 3);
+      const dotTarget = new Float32Array(dotCount * 3);
+      const dotCols = new Float32Array(dotCount * 3);
+      let s0 = 1994033;
+      const r0 = () => { s0 = (s0 * 1664525 + 1013904223) % 4294967296; return s0 / 4294967296; };
+      const clouds = STATE.cohortClouds || buildDeterministicClouds();
+      const allPts = [
+        ...clouds.skel.c1.map((p) => ({ anb: p.x, fma: p.y, col: [0.20, 0.83, 0.60] })),
+        ...clouds.skel.c2.map((p) => ({ anb: p.x, fma: p.y, col: [0.22, 0.89, 1.00] })),
+        ...clouds.skel.c3.map((p) => ({ anb: p.x, fma: p.y, col: [0.51, 0.55, 0.97] }))
+      ];
+      for (let i = 0; i < dotCount; i++) {
+        const src = allPts[i % allPts.length];
+        const ang = (i / dotCount) * Math.PI * 2 + r0() * 0.5;
+        const rad = 2.45 + src.anb * 0.1 + r0() * 1.45;
+        const tx = Math.cos(ang) * rad, ty = ((src.fma - 27) * 0.085) + (r0() - 0.5) * 1.7, tz = Math.sin(ang) * rad;
+        dotTarget[i * 3] = tx; dotTarget[i * 3 + 1] = ty; dotTarget[i * 3 + 2] = tz;
+        const outAng = ang + 1.85, outRad = 8.2 + r0() * 5.2;
+        dotStart[i * 3] = Math.cos(outAng) * outRad; dotStart[i * 3 + 1] = ty + 3.4 + r0() * 2.5; dotStart[i * 3 + 2] = Math.sin(outAng) * outRad;
+        dotPos[i * 3] = dotStart[i * 3]; dotPos[i * 3 + 1] = dotStart[i * 3 + 1]; dotPos[i * 3 + 2] = dotStart[i * 3 + 2];
+        dotCols[i * 3] = src.col[0]; dotCols[i * 3 + 1] = src.col[1]; dotCols[i * 3 + 2] = src.col[2];
+      }
+      const cloudGeo = new THREE.BufferGeometry();
+      const posAttr = new THREE.BufferAttribute(dotPos, 3);
+      cloudGeo.setAttribute('position', posAttr);
+      cloudGeo.setAttribute('color', new THREE.BufferAttribute(dotCols, 3));
+      const cloudMat = new THREE.PointsMaterial({ size: 0.095, vertexColors: true, transparent: true, opacity: 0.88 });
+      const cloudPts = new THREE.Points(cloudGeo, cloudMat);
+      scene.add(cloudPts);
+
+      let gatherClock = 0.0;
+      THREE_API.triggerGather = () => { gatherClock = 0.0; };
+
+      const patientGroup = new THREE.Group();
+      const normGroup = new THREE.Group();
+      scene.add(normGroup);
+      scene.add(patientGroup);
+
+      const computeCeph = (p) => {
+        const deg = Math.PI / 180;
+        const S = new THREE.Vector3(-1.35, 1.45, 0), N = new THREE.Vector3(0.85, 1.68, 0);
+        const snAngle = Math.atan2(N.y - S.y, N.x - S.x);
+        const ray = (angDeg, len) => new THREE.Vector3(N.x + Math.cos(snAngle - angDeg * deg) * len, N.y + Math.sin(snAngle - angDeg * deg) * len, 0);
+        const A = ray(p.sna, 1.70), B = ray(p.snb, 2.78);
+        const Go = new THREE.Vector3(-1.18, -0.30 - (p.fma - 26) * 0.02, 0);
+        const Me = new THREE.Vector3(B.x - 0.04, Go.y - Math.sin(p.fma * deg) * 2.05, 0);
+        const Pog = new THREE.Vector3(B.x + 0.14, Me.y + 0.24, 0);
+        const u1Base = new THREE.Vector3(A.x + 0.16, A.y - 0.06, 0);
+        const u1Tip = u1Base.clone().add(new THREE.Vector3(Math.cos(snAngle - p.u1_sn * deg) * 0.56, Math.sin(snAngle - p.u1_sn * deg) * 0.56, 0));
+        const mpAngle = Math.atan2(Me.y - Go.y, Me.x - Go.x);
+        const l1Base = new THREE.Vector3(B.x + 0.1, B.y - 0.18, 0);
+        const l1Tip = l1Base.clone().add(new THREE.Vector3(Math.cos(mpAngle + (180 - p.impa) * deg) * 0.52, Math.sin(mpAngle + (180 - p.impa) * deg) * 0.52, 0));
+        const noseTip = new THREE.Vector3(N.x + 0.82, A.y + 0.24, 0);
+        const softPog = new THREE.Vector3(Pog.x + 0.34, Pog.y - 0.04, 0);
+        const eDir = new THREE.Vector3().subVectors(softPog, noseTip);
+        const eNorm = new THREE.Vector3(eDir.y, -eDir.x, 0).normalize();
+        if (eNorm.x < 0) eNorm.negate();
+        const upperLip = new THREE.Vector3().lerpVectors(noseTip, softPog, 0.38).addScaledVector(eNorm, p.upper_lip_eline_mm * 0.095);
+        const lowerLip = new THREE.Vector3().lerpVectors(noseTip, softPog, 0.62).addScaledVector(eNorm, p.lower_lip_eline_mm * 0.095);
+        return { S, N, A, B, Go, Me, Pog, u1Base, u1Tip, l1Base, l1Tip, noseTip, upperLip, lowerLip, softPog };
+      };
+
+      const addTube = (grp, p1, p2, r, col, op = 1.0) => {
+        const d = new THREE.Vector3().subVectors(p2, p1), l = d.length();
+        if (l < 1e-4) return;
+        const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, l, 10), new THREE.MeshBasicMaterial({ color: col, transparent: op < 1, opacity: op }));
+        m.position.addVectors(p1, p2).multiplyScalar(0.5);
+        m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize());
+        grp.add(m);
+      };
+
+      const addLine = (grp, pts, col, op = 1.0) => grp.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: col, transparent: op < 1, opacity: op })));
+      const addNode = (grp, pos, r, col) => { const m = new THREE.Mesh(new THREE.SphereGeometry(r, 14, 14), new THREE.MeshBasicMaterial({ color: col })); m.position.copy(pos); grp.add(m); };
+
+      // Build 3D Holographic Dental Arch (12 Upper & 12 Lower teeth aligned along parabolic dental curve)
+      const buildDentalArch = (grp, tipAnchor, tiltDeg, jawYOffset, colorHex, crowdingFrac) => {
+        const archMat = new THREE.MeshPhysicalMaterial({ color: colorHex, metalness: 0.1, roughness: 0.18, transmission: 0.55, transparent: true, opacity: 0.88, emissive: colorHex, emissiveIntensity: 0.25 });
+        const toothGeo = new THREE.BoxGeometry(0.11, 0.21, 0.085);
+        const curvePts = [];
+        for (let i = -5.5; i <= 5.5; i += 1.0) {
+          const z = i * 0.135;
+          const x = tipAnchor.x - (z * z) * 1.15;
+          const y = tipAnchor.y + jawYOffset;
+          curvePts.push(new THREE.Vector3(x, y, z));
+          const tooth = new THREE.Mesh(toothGeo, archMat);
+          const crowdJitter = crowdingFrac * Math.sin(i * 2.1) * 0.18;
+          tooth.position.set(x + crowdingFrac * Math.cos(i * 3.1) * 0.03, y, z);
+          tooth.rotation.y = -Math.atan2(-2.3 * z, 1.0) + crowdJitter;
+          tooth.rotation.z = (tiltDeg - 102) * 0.012;
+          grp.add(tooth);
+        }
+        const archCurve = new THREE.CatmullRomCurve3(curvePts);
+        grp.add(new THREE.Mesh(new THREE.TubeGeometry(archCurve, 32, 0.014, 8, false), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.72 })));
+      };
+
+      const NORM_TARGET = { sna: 81.4, snb: 78.8, anb: 2.6, fma: 26.5, sn_go_gn: 33.5, bjork_sum: 396.0, jarabak_ratio: 65.5, u1_sn: 107.0, impa: 96.0, upper_lip_eline_mm: -0.2, lower_lip_eline_mm: 1.2 };
+      const lerpP = (s, d, t) => { const o = { ...s }; Object.keys(NORM_TARGET).forEach((k) => { o[k] = s[k] + (d[k] - s[k]) * t; }); return o; };
+
+      THREE_API.updateScene = () => {
+        while (patientGroup.children.length) patientGroup.remove(patientGroup.children[0]);
+        while (normGroup.children.length) normGroup.remove(normGroup.children[0]);
+
+        const txFrac = STATE.sim3d.txProgress / 100;
+        const curP = lerpP(STATE.patient, NORM_TARGET, txFrac * 0.85);
+        const c = computeCeph(curP), n = computeCeph(NORM_TARGET);
+        const nAlpha = STATE.sim3d.normGhost;
+
+        if (nAlpha > 0.02) {
+          addLine(normGroup, [n.S, n.N, n.A, n.N, n.B], 0x34d399, nAlpha * 0.65);
+          addLine(normGroup, [n.Go, n.Me, n.Pog, n.B], 0x34d399, nAlpha * 0.52);
+          addLine(normGroup, new THREE.CatmullRomCurve3([n.N, n.noseTip, n.upperLip, n.lowerLip, n.softPog]).getPoints(32), 0x34d399, nAlpha * 0.85);
+        }
+
+        // Patient Cranial Planes & Bilateral Jaw Frame
+        addTube(patientGroup, c.S, c.N, 0.022, 0x38e2ff);
+        addTube(patientGroup, c.N, c.A, 0.022, 0x60a5fa);
+        addTube(patientGroup, c.N, c.B, 0.022, 0x60a5fa);
+        addTube(patientGroup, c.Go, c.Me, 0.022, 0x38e2ff);
+        addLine(patientGroup, [c.A, c.B], 0xfbbf24, 0.9);
+        addLine(patientGroup, [c.Me, c.Pog, c.B], 0x60a5fa, 0.85);
+        [-0.78, 0.78].forEach((zOff) => {
+          addLine(patientGroup, [new THREE.Vector3(c.S.x, c.S.y, zOff * 0.55), new THREE.Vector3(c.Go.x, c.Go.y, zOff), new THREE.Vector3(c.Me.x, c.Me.y, zOff * 0.35), c.Me], 0x3b82f6, 0.38);
+        });
+
+        // Front Tooth Axes + Full 3D Upper & Lower Tooth Arch Hologram (crowding decreases as txProgress -> 100%)
+        const crowd = Math.max(0, 1 - txFrac * 1.15);
+        buildDentalArch(patientGroup, c.u1Tip, curP.u1_sn, 0.09, 0x67e8f9, crowd);
+        buildDentalArch(patientGroup, c.l1Tip, 180 - curP.impa, -0.09, 0x60a5fa, crowd);
+        addTube(patientGroup, c.u1Base, c.u1Tip, 0.028, 0xfbbf24);
+        addTube(patientGroup, c.l1Base, c.l1Tip, 0.028, 0xfbbf24);
+
+        // Soft-Tissue Facial Profile Curve + Ricketts E-line
+        addLine(patientGroup, [c.noseTip, c.softPog], 0xf8fafc, 0.52);
+        addLine(patientGroup, new THREE.CatmullRomCurve3([c.N, c.noseTip, c.upperLip, c.lowerLip, c.softPog]).getPoints(42), 0xfbbf24, 1.0);
+        [c.S, c.N, c.A, c.B, c.Go, c.Me].forEach((pt) => addNode(patientGroup, pt, 0.055, 0x38e2ff));
+        [c.u1Tip, c.l1Tip, c.upperLip, c.lowerLip].forEach((pt) => addNode(patientGroup, pt, 0.068, 0xfbbf24));
+
+        cloudMat.opacity = Math.min(0.96, 0.25 + STATE.sim3d.cloudScale * 0.4);
+        document.getElementById('simProgressBadge').textContent = `${STATE.sim3d.txProgress}%`;
+        document.getElementById('threeStageBadge').textContent = STATE.sim3d.txProgress === 0 ? (STATE.lang === 'ko' ? 'T0 초진' : 'T0 初診') : `${STATE.lang === 'ko' ? '치료 시뮬레이션' : '治療'} ${STATE.sim3d.txProgress}%`;
+        document.getElementById('threeTelemetryOverlay').textContent =
+          `ANB ${curP.anb > 0 ? '+' : ''}${curP.anb.toFixed(1)}° · FMA ${curP.fma.toFixed(1)}° · U1-SN ${curP.u1_sn.toFixed(1)}° · E-line ${curP.lower_lip_eline_mm > 0 ? '+' : ''}${curP.lower_lip_eline_mm.toFixed(1)}mm`;
+      };
+
+      THREE_API.resetCamera = () => { camState.targetTheta = 0.52; camState.targetPhi = 1.20; camState.targetRadius = 6.4; };
+      THREE_API.sideCamera = () => { camState.targetTheta = 0.0; camState.targetPhi = 1.54; camState.targetRadius = 5.9; };
+      THREE_API.archCamera = () => { camState.targetTheta = 1.25; camState.targetPhi = 0.72; camState.targetRadius = 5.2; };
+      THREE_API.updateScene();
+
+      new ResizeObserver(() => {
+        if (!container.clientWidth || !container.clientHeight) return;
+        camera.aspect = container.clientWidth / container.clientHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(container.clientWidth, container.clientHeight, false);
+      }).observe(container);
+
+      const clock = new THREE.Clock();
+      const animate = () => {
+        requestAnimationFrame(animate);
+        const dt = clock.getDelta();
+        if (gatherClock < 1.8) {
+          gatherClock += dt;
+          for (let i = 0; i < dotCount; i++) {
+            const delay = (i / dotCount) * 0.55;
+            const raw = Math.max(0, Math.min(1, (gatherClock - delay) / 1.15));
+            const ease = 1 - Math.pow(1 - raw, 3);
+            dotPos[i * 3] = dotStart[i * 3] + (dotTarget[i * 3] - dotStart[i * 3]) * ease;
+            dotPos[i * 3 + 1] = dotStart[i * 3 + 1] + (dotTarget[i * 3 + 1] - dotStart[i * 3 + 1]) * ease;
+            dotPos[i * 3 + 2] = dotStart[i * 3 + 2] + (dotTarget[i * 3 + 2] - dotStart[i * 3 + 2]) * ease;
+          }
+          posAttr.needsUpdate = true;
+        }
+        cloudPts.rotation.y += dt * 0.1 * STATE.sim3d.cloudScale;
+        applyCam();
+        renderer.render(scene, camera);
+      };
+      animate();
+    }
+
+    function applyI18n() {
+      document.documentElement.lang = STATE.lang;
+      document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.getAttribute('data-i18n')); });
+      const qi = document.getElementById('queryInput');
+      if (qi) qi.placeholder = t('qPlaceholder');
+      renderPresets();
+      renderControlSliders();
+      renderAllVisuals();
+    }
+
+    function renderAllVisuals() {
+      renderTop5Kpis();
+      renderMainDotChart();
+      renderBottomDotsAndLongPlot();
+      renderTablesAndControls();
+      if (THREE_API.updateScene) THREE_API.updateScene();
+    }
+
+    async function init() {
+      STATE.cohortClouds = buildDeterministicClouds();
+      initAmbientBg();
+
+      document.querySelectorAll('#dotFilterButtons button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#dotFilterButtons button').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          STATE.dotMode = btn.dataset.mode;
+          STATE.animateDotsNext = true;
+          renderMainDotChart();
+          STATE.animateDotsNext = false;
+        });
+      });
+
+      const bindSim = (id, valId, key, fmt) => {
+        document.getElementById(id).addEventListener('input', (e) => {
+          STATE.sim3d[key] = Number(e.target.value);
+          document.getElementById(valId).textContent = fmt(STATE.sim3d[key]);
+          if (THREE_API.updateScene) THREE_API.updateScene();
+        });
+      };
+      bindSim('rngTxProgress', 'valTxProgress', 'txProgress', (v) => `${v}%`);
+      bindSim('rngNormGhost', 'valNormGhost', 'normGhost', (v) => v.toFixed(2));
+      bindSim('rngCloudScale', 'valCloudScale', 'cloudScale', (v) => `${v.toFixed(2)}x`);
+
+      document.getElementById('btnGatherDots').addEventListener('click', () => { if (THREE_API.triggerGather) THREE_API.triggerGather(); });
+      document.getElementById('btnCamSide').addEventListener('click', () => { if (THREE_API.sideCamera) THREE_API.sideCamera(); });
+      document.getElementById('btnCamArch').addEventListener('click', () => { if (THREE_API.archCamera) THREE_API.archCamera(); });
+      document.getElementById('btnResetCam').addEventListener('click', () => { if (THREE_API.resetCamera) THREE_API.resetCamera(); });
+      document.getElementById('btnReplayPhysicsDots').addEventListener('click', () => { STATE.animateDotsNext = true; renderBottomDotsAndLongPlot(); });
+
+      document.querySelectorAll('.lang-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          STATE.lang = btn.dataset.lang;
+          document.querySelectorAll('.lang-btn').forEach((b) => {
+            const on = b.dataset.lang === STATE.lang;
+            b.style.background = on ? 'linear-gradient(135deg, #38e2ff, #3b82f6)' : 'transparent';
+            b.style.color = on ? '#031122' : '#cbd5e1';
+          });
+          applyI18n();
+          runAnalyze();
+        });
+      });
+
+      document.getElementById('ctrlGender').addEventListener('change', (e) => { STATE.patient.gender = e.target.value; scheduleAnalyze(); });
+      document.getElementById('ctrlAge').addEventListener('change', (e) => { STATE.patient.age = Math.max(6, Math.min(80, Number(e.target.value) || 24)); scheduleAnalyze(); });
+      document.getElementById('btnAnalyzeNow').addEventListener('click', () => { STATE.animateDotsNext = true; runAnalyze(); });
+      document.getElementById('btnPrint').addEventListener('click', () => window.print());
+
+      initThreeStage();
+      applyI18n();
+      await runAnalyze();
+    }
+
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>

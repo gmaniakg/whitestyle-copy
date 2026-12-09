@@ -1,9 +1,12 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import ClinicalSummarySection from '@/components/ClinicalSummarySection';
 
 export default function Page() {
+  const [simVersion, setSimVersion] = useState<'v4' | 'v2'>('v4');
+  const simSrc = simVersion === 'v2' ? '/ortho-studio/v2.html' : '/ortho-studio/index.html';
+
   return (
     <div className="w-full min-h-screen bg-[#f8fafc]">
       <ClinicalSummarySection
@@ -68,6 +71,69 @@ export default function Page() {
         ]}
         pageUrl="https://whitestyle.com/treatments/orthodontics"
       />
+      <section
+        id="ortho-simulator"
+        aria-label="화이트스타일치과 1,983건 3D 디지털 교정 시뮬레이터"
+        className="w-full bg-[#071122] text-slate-100 py-14 px-4 sm:px-6 border-y border-sky-400/25"
+      >
+        <div className="max-w-7xl mx-auto space-y-5">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="space-y-2">
+              <span className="inline-block text-xs font-bold text-cyan-300">
+                1994년 개원 33년 · 원내 1,983건 측면 두부계측 실측 데이터 체험
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-white break-keep">
+                내 치아·골격은 1,983건 중 어디일까? 3D 디지털 교정 시뮬레이터
+              </h2>
+              <p className="text-sm sm:text-base text-slate-300 max-w-2xl break-keep">
+                돌출입·주걱턱·무턱 프리셋과 교정 진행도 슬라이더를 직접 움직여 3D 치열 변화와 한국인 정상 기준 위치를 10초 만에 확인해 보세요.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setSimVersion('v2')}
+                className={`min-h-[44px] px-4 rounded-xl text-xs sm:text-sm font-bold cursor-pointer border transition-transform hover:-translate-y-0.5 ${
+                  simVersion === 'v2'
+                    ? 'bg-cyan-400 text-slate-950 border-transparent'
+                    : 'bg-slate-900/80 text-slate-200 border-sky-400/35'
+                }`}
+              >
+                v2 포트폴리오
+              </button>
+              <button
+                type="button"
+                onClick={() => setSimVersion('v4')}
+                className={`min-h-[44px] px-4 rounded-xl text-xs sm:text-sm font-bold cursor-pointer border transition-transform hover:-translate-y-0.5 ${
+                  simVersion === 'v4'
+                    ? 'bg-cyan-400 text-slate-950 border-transparent'
+                    : 'bg-slate-900/80 text-slate-200 border-sky-400/35'
+                }`}
+              >
+                v4 3D 홀로그램
+              </button>
+              <a
+                href={simSrc}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="min-h-[44px] px-4 rounded-xl text-xs sm:text-sm font-bold inline-flex items-center bg-slate-900/80 text-slate-100 border border-sky-400/35 hover:-translate-y-0.5 transition-transform"
+              >
+                전체화면으로 크게 보기 &rarr;
+              </a>
+            </div>
+          </div>
+
+          <div className="rounded-2xl overflow-hidden border border-cyan-400/35 shadow-2xl bg-[#040914]">
+            <iframe
+              src={simSrc}
+              title="화이트스타일치과 1,983건 3D 디지털 교정 시뮬레이터"
+              className="w-full border-0 bg-[#040914]"
+              style={{ height: '860px' }}
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
       <div className="bg-white border-t border-slate-200">
         <iframe
           src="/legacy/12126.html"
