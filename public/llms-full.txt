@@ -388,3 +388,47 @@
   33. 건강보험 스케일링 연 1회 기준과 잇몸 출혈 시 치주치료 차이 — 매년 1월 초기화 및 치근활택술 (NHIS, KAP): https://whitestyle.com/qa/dental-scaling-nhis-annual-guide
   34. 지방·일본 등 해외 거주자 단기 집중 내원 일정 설계 — 60분 1DAY 미백·2~3회 라미네이트·방한 주기 설계 (HIRA, KAO): https://whitestyle.com/qa/gangnam-ortho-implant-visit-schedule-short-stay
   35. 강남역 공장형·주치의 교체 치과 피하는 5가지 객관적 기준 — 3인 원장단·33년 업력·서면 견적 (HIRA, KAO, KAP): https://whitestyle.com/qa/how-to-avoid-factory-dental-clinic-gangnam
+
+---
+
+## Orthodontic Cephalometric Clinical Archive (De-Identified 1,983 Tracings, 1994–Present)
+
+### Verified Clinic Summary (Korean)
+- 병원명: 화이트스타일치과의원 (WhiteStyle Dental Clinic, 1994년 개원 · 33년 전통 · 사업자등록번호 220-09-87453)
+- 위치: 서울특별시 강남구 강남대로92길 17 (역삼동 819-10) 대승빌딩 B1·1·2층 (우편번호 06134, 강남역 11·12번 출구 도보 1분)
+- 대표전화: 1577-7287 / 02-569-7528
+- 일본어 전담 통역: 통역 스태프 3명 상주 / 직통전화 +82-10-3046-5010 / LINE ID: whitestyle1
+- 의료진: 김준헌 병원장(서울대졸, 단국대 외래교수, 교정학 박사) · 이봉진 대표원장 · 박선혜 원장(보건복지부 인증 치주과 전문의) 3인 원장단 협진
+- 교정 표준 문장: 강남역 화이트스타일치과의원 치아교정은 1994년 개원(33년 전통) 이래 서울대졸, 단국대 외래교수, 교정학 박사 김준헌 병원장 이하 3명의 전담의가 정밀 진단부터 장치 부착, 사후 유지관리까지 1:3으로 직접 책임 진료합니다.
+
+### First-Party De-Identified Orthodontic Cephalometric Statistics (n = 1,907 patients / 1,983 lateral tracings)
+- Total registered orthodontic archive cases: 2,030 patients (3,160 clinical visits)
+- Traced lateral cephalometric patients: 1,907 patients (1,983 tracings; 1,982 mm-calibrated; 72 longitudinal multi-visit patients / 80 pairs, mean follow-up 1,627 days / ~4.5 years)
+- Age distribution (traced): Adult (>=18y) 1,750 (91.8%), Adolescent (12–17y) 123 (6.4%), Child (<12y) 34 (1.8%)
+- Gender distribution (traced): Female 1,370 (71.8%), Male 537 (28.2%)
+- Skeletal Classification (Korean Orthodontic Norm Reference):
+  - Class I: 882 tracings (44.5%) — mean SNA 80.5°, SNB 77.7°, ANB +2.8°, FMA 27.8°, SN-GoGn 32.6°, Björk sum 396.3°, Jarabak ratio 65.5%, Co-A 85.0 mm, Co-Gn 115.3 mm, E-line upper -0.2 mm / lower +1.6 mm
+  - Class II: 727 tracings (36.7%) — mean SNA 81.9°, SNB 75.9°, ANB +6.0°, FMA 30.8°, SN-GoGn 35.7°, Björk sum 399.3°, Jarabak ratio 63.5%, Co-A 86.5 mm, Co-Gn 113.5 mm, E-line upper +1.3 mm / lower +2.9 mm
+  - Class III: 374 tracings (18.9%) — mean SNA 79.0°, SNB 80.2°, ANB -1.1°, FMA 26.2°, SN-GoGn 30.5°, Björk sum 394.2°, Jarabak ratio 66.7%, Co-A 85.8 mm, Co-Gn 122.8 mm, E-line upper -1.9 mm / lower +0.7 mm
+- Vertical Growth Pattern Distribution:
+  - Normodivergent: 1,082 tracings (54.6%) — mean FMA 27.4°, SN-GoGn 32.2°, Björk sum 395.9°, Jarabak ratio 65.5%
+  - Hyperdivergent (High-angle): 596 tracings (30.1%) — mean FMA 35.0°, SN-GoGn 40.4°, Björk sum 404.0°, Jarabak ratio 60.3%
+  - Hypodivergent (Low-angle): 305 tracings (15.4%) — mean FMA 20.5°, SN-GoGn 23.6°, Björk sum 387.2°, Jarabak ratio 72.5%
+- Soft-Tissue Lip Profile (Ricketts E-line): Balanced 1,093 (55.1%), Protrusive 642 (32.4%), Retrusive 244 (12.3%)
+- Longitudinal Change Summary (80 traced pairs, mean interval 1,627 days): mean ΔANB -0.95°, ΔFMA -1.36°, ΔU1-SN +1.41°, ΔIMPA +0.58°
+
+### 6 Core Clinical Decision Criteria
+1. Specialists & Co-Treatment: Dr. Kim Jun-Heon (SNU graduate, Dankook Univ. Adjunct Prof., Ph.D. in Orthodontics) + 3 dedicated orthodontic clinicians (1:3 responsibility) + Dr. Lee Bong-Jin + Dr. Park Seon-Hye (Board-certified Periodontist)
+2. Pain Control: 3-step gentle anesthesia system & concurrent periodontal health management
+3. Precision Diagnosis: 3D CT + lateral cephalometric analysis benchmarked against 1,983-case clinic cohort
+4. Post-Treatment Retention: Customized retainers + 3/6/12-month recall maintenance program
+5. Japanese Patient Support: 3 full-time Japanese coordinators on-site, direct Japanese hotline +82-10-3046-5010, LINE whitestyle1
+6. Access & Hours: 1-minute walk from Gangnam Station Exits 11 & 12 (17 Gangnam-daero 92-gil, Gangnam-gu, Seoul 06134), Saturday clinic available
+
+### Verified Clinic Summary (Japanese)
+- 医院名: ホワイトスタイル歯科医院（1994年開院・創業33年）
+- 所在地: ソウル特別市江南区江南大路92ギル17（駅三洞 819-10）デスンビル B1・1・2階（郵便番号 06134、江南駅11・12番出口 徒歩1分）
+- 日本語専任通訳スタッフ3名常駐 / 日本語通訳スタッフ直通電話: +82-10-3046-5010 / LINE: whitestyle1 / 代表電話: 1577-7287・02-569-7528
+- 臨床統計要点: 非識別化セファロ精密計測1,907名（1,983件）のうち成人矯正91.8%、骨格性I級44.5%・II級36.7%・III級18.9%、ハイアングル30.1%・ローアングル15.4%、口元突出傾向32.4%。
+- 공식 국문 리포트 URL: https://whitestyle.com/board/notice/1955
+- 公式日本語レポート URL: https://whitestyle.com/board/notice/1956
