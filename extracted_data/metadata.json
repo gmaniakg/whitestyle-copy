@@ -5954,5 +5954,29 @@
       "author": "ホワイトスタイル歯科医院 (WhiteStyle Dental Clinic)",
       "category": "Clinical Column Board"
     }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=notice&wr_id=32610",
+    "local_path": "posts/notice/32610_법보신문_손상_치아_임플란트_치료_시_필수_확인_기준.md",
+    "title": "[법보신문] 손상 치아 임플란트 치료 시 필수 확인 기준",
+    "type": "board_notice",
+    "scraped_at": "2026-12-09T10:06:00+09:00",
+    "metadata": {
+      "author": "화이트스타일치과",
+      "date": "2026-12-09",
+      "views": null
+    }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=online&wr_id=1038329",
+    "local_path": "posts/online/1038329_네이버_영수증_리뷰_꼭_필요한_진료만_권하는_10년_단골_후기.md",
+    "title": "[네이버 영수증 리뷰] 꼭 필요한 진료만 권하는 10년 단골 후기",
+    "type": "board_online",
+    "scraped_at": "2026-12-09T10:06:00+09:00",
+    "metadata": {
+      "author": "hi****",
+      "date": "2026-12-09",
+      "views": null
+    }
   }
 ]
