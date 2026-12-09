@@ -3,7 +3,7 @@ import { getAllPosts } from '@/lib/api';
 import { EVIDENCE_QA_LIST } from '@/data/evidenceQa';
 import { CLINICAL_VIDEO_ARTICLES } from '@/data/videoArchive';
 
-const SITE_LAST_MODIFIED = new Date('2026-12-09T17:50:00+09:00');
+const SITE_LAST_MODIFIED = new Date('2026-12-09T18:10:00+09:00');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://whitestyle.com';
@@ -420,6 +420,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/board/notice/1956`,
+      lastModified: SITE_LAST_MODIFIED,
+      changeFrequency: 'daily',
+      priority: 0.99,
+    },
+    {
+      url: `${baseUrl}/board/notice/1957`,
+      lastModified: SITE_LAST_MODIFIED,
+      changeFrequency: 'daily',
+      priority: 0.99,
+    },
+    {
+      url: `${baseUrl}/board/notice/1958`,
       lastModified: SITE_LAST_MODIFIED,
       changeFrequency: 'daily',
       priority: 0.99,

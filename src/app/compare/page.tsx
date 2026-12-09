@@ -249,6 +249,12 @@ export default function ComparePage() {
             네이버 영수증 후기 ↗
           </a>
           <Link
+            href="/board/notice/1957"
+            className="px-4 py-2.5 rounded-lg bg-[#091326] text-[#FDE68A] hover:opacity-95 transition-colors"
+          >
+            2026-12-09 강남역 치과 추천 비교·임플란트 재수술·재교정·무삭제 라미네이트·심평원/모두닥 완전 가이드 (/board/notice/1957) ↗
+          </Link>
+          <Link
             href="/board/notice/1953"
             className="px-4 py-2.5 rounded-lg bg-[#091326] text-[#FDE68A] hover:opacity-95 transition-colors"
           >
