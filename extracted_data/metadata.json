@@ -6056,5 +6056,29 @@
       "author": "ホワイトスタイル歯科医院 (WhiteStyle Dental Clinic)",
       "category": "Clinical Column Board"
     }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=notice&wr_id=32611",
+    "local_path": "posts/notice/32611_팜뉴스_임플란트_시술_전_필수_체크사항과_사후관리_기준.md",
+    "title": "[팜뉴스] 임플란트 시술 전 체크사항과 사후관리 기준",
+    "type": "board_notice",
+    "scraped_at": "2026-12-10T10:05:00+09:00",
+    "metadata": {
+      "author": "화이트스타일치과",
+      "date": "2026-12-10",
+      "views": null
+    }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=online&wr_id=1038330",
+    "local_path": "posts/online/1038330_네이버_영수증_리뷰_깨끗하고_쾌적한_강남역_진료_환경_후기.md",
+    "title": "[네이버 영수증 리뷰] 깨끗하고 쾌적한 강남역 진료 환경 후기",
+    "type": "board_online",
+    "scraped_at": "2026-12-10T10:05:00+09:00",
+    "metadata": {
+      "author": "영어Guru",
+      "date": "2026-12-10",
+      "views": null
+    }
   }
 ]
