@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '강남역 무삭제·최소삭제 라미네이트 · 제로쉘 심미보철',
+  title: { absolute: '강남역 최소삭제 라미네이트·심미보철 | 화이트스타일치과의원' },
   description:
-    '1994년 개원 33년 전통 강남역 화이트스타일치과의원 자연치아 보존 중심 심미보철. 정밀 교합 진단 후 무삭제 제로쉘 또는 0.1~0.2mm 최소삭제 이지화이트 맞춤 세라믹과 3·6·12개월 보증 관리를 제공합니다.',
+    '자연치아 법랑질 보존을 최우선으로 무삭제 제로쉘·0.1~0.3mm 맞춤 세라믹과 임시 목업 사전 확인·보증 관리를 제공합니다.',
   alternates: { canonical: 'https://whitestyle.com/treatments/aesthetic' },
   openGraph: {
     title: '강남역 무삭제·최소삭제 라미네이트 · 제로쉘 심미보철 | 화이트스타일치과의원',

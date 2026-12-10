@@ -3,9 +3,9 @@ import Link from 'next/link';
 import { EVIDENCE_QA_LIST, type EvidenceQaItem } from '@/data/evidenceQa';
 
 export const metadata: Metadata = {
-  title: `근거 기반 치과 임상 Q&A ${EVIDENCE_QA_LIST.length}선 · 재수술·뼈이식·재교정·라미네이트`,
+  title: { absolute: '치과 임상 Q&A · 재수술·교정·라미네이트 | 화이트스타일' },
   description:
-    `임플란트 재수술·동종골 뼈이식·무치악 전체임플란트·만 65세 건보 30%·성인 재교정·무삭제 라미네이트 신경보호·심평원 가격 비교까지 국제 학술문헌과 3인 원장단 검수로 답하는 ${EVIDENCE_QA_LIST.length}대 핵심 Q&A.`,
+    '뼈이식·만65세 건보·성인 재교정·법랑질 보존 기준을 치의학 문헌과 33년 전통 3인 원장단 검수로 명쾌하게 답합니다.',
   alternates: { canonical: 'https://whitestyle.com/qa' },
   openGraph: {
     title: `근거 기반 치과 임상 Q&A ${EVIDENCE_QA_LIST.length}선 | 화이트스타일치과의원`,

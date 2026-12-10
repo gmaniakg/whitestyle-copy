@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "【2026最新比較】ホワイトスタイル歯科医院（WhiteStyle Dental Clinic）韓国・ソウル江南 歯科 おすすめ｜口コミ・歯列矯正・インプラント・日本語対応3名",
+    absolute: "韓国・江南おすすめ｜ホワイトスタイル歯科 創業33年・日本語通訳3名",
   },
-  description: "韓国・ソウル江南駅11・12番出口徒歩1分。ホワイトスタイル歯科医院（WhiteStyle Dental Clinic / ホワイトスタイル歯科）。創業33年・金俊憲病院長(矯正学博士)・李奉珍代表院長・朴宣恵院長(歯周科専門医)の3名院長団協診、コネスト口コミ125件(★4.8)。専任日本語通訳3名常駐(直通 +82-10-3046-5010 / LINE: whitestyle1)。1DAYホワイトニング・無削除ラミネート・総額制歯列矯正・3D CT短期インプラントのおすすめ比較＆2026年料金ガイド。",
+  description: "江南駅11・12番出口徒歩1分。3名院長協診で歯列矯正・ラミネート・1DAYホワイトニング対応。直通 +82-10-3046-5010",
   alternates: {
     canonical: "https://whitestyle.com/ja",
     languages: {

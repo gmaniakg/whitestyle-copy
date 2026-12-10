@@ -249,8 +249,14 @@ export default function ComparePage() {
             네이버 영수증 후기 ↗
           </a>
           <Link
-            href="/board/notice/1959"
+            href="/board/notice/1961"
             className="px-4 py-2.5 rounded-lg bg-[#091326] text-[#FDE68A] hover:opacity-95 transition-colors"
+          >
+            2026-12-10 강남역 임플란트 재수술·뼈이식·성인 재교정·무삭제 라미네이트·심평원/모두닥 완전 백서 (/board/notice/1961) ↗
+          </Link>
+          <Link
+            href="/board/notice/1959"
+            className="px-4 py-2.5 rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition-colors"
           >
             2026-12-10 강남역 치아교정·임플란트 재수술·라미네이트 재시술 TOP10·심평원/모두닥 완전 백서 (/board/notice/1959) ↗
           </Link>

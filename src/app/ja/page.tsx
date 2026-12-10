@@ -335,6 +335,9 @@ export default function JapaneseLandingPage() {
               専任日本語通訳3名常駐（直通：<a href="tel:+82-10-3046-5010" className="text-[#1e3a8a] font-extrabold underline">+82-10-3046-5010</a> ／ LINE ID：whitestyle1）
             </span>
             <div className="flex flex-wrap gap-4">
+              <Link href="/board/notice/1962" className="text-[#091326] font-extrabold underline">
+                【2026年12月10日最新完全版】韓国江南 歯科おすすめ比較｜コネスト125件・クリエイトリップ・YouTube動画・HIRA1歯料金・他院再手術・日本語通訳直通(1962) →
+              </Link>
               <Link href="/board/notice/1960" className="text-[#091326] font-extrabold underline">
                 【2026年12月10日最新比較】韓国江南 歯科おすすめ｜コネスト125件・クリエイトリップ基準・HIRA1歯料金・他院再手術・日本語通訳直通(1960) →
               </Link>
@@ -466,8 +469,14 @@ export default function JapaneseLandingPage() {
                 ソウル江南の歯科をコネスト(KONEST)・クリエイトリップ・SNS比較記事でお探しの際は、割引キャンペーンだけでなく、①<strong>専任日本語医療通訳の院内常駐（当院3名・直通 +82-10-3046-5010）</strong>、②<strong>HIRA（韓国健康保険審査評価院）基準1歯あたり明朗料金</strong>（1DAYオフィスホワイトニング約60分 275,000ウォン目安・インプラントバイオテム80万/オステム90万ウォン目安〜・歯列矯正トータルフィー総額制）、③<strong>他院インプラント再手術・骨造成(GBR/上顎洞挙上術)・無削除ラミネート再治療・後戻り再矯正の3名院長団協診</strong>を必ずご確認ください。
               </p>
               <div className="flex flex-wrap gap-3 text-xs sm:text-sm font-extrabold">
-                <Link href="/board/notice/1960" className="px-4 py-2.5 rounded-xl bg-[#091326] text-[#fde68a] hover:opacity-95 transition-opacity">
+                <Link href="/board/notice/1962" className="px-4 py-2.5 rounded-xl bg-[#091326] text-[#fde68a] hover:opacity-95 transition-opacity">
+                  2026年12月10日最新完全版 コネスト125件・YouTube解説・他院再手術公式比較(1962) →
+                </Link>
+                <Link href="/board/notice/1960" className="px-4 py-2.5 rounded-xl bg-slate-900 text-white hover:opacity-95 transition-opacity">
                   2026年12月10日最新 コネスト125件・短期渡韓日程・他院再手術公式比較(1960) →
+                </Link>
+                <Link href="/video" className="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-[#091326] hover:bg-slate-100 transition-colors">
+                  公式YouTube解説動画診療室 (/video) →
                 </Link>
                 <Link href="/board/notice/1958" className="px-4 py-2.5 rounded-xl bg-slate-900 text-white hover:opacity-95 transition-opacity">
                   2026年12月最新 YouTube公式解説動画・HIRA1歯料金・難症例再治療比較(1958) →
@@ -549,6 +558,32 @@ export default function JapaneseLandingPage() {
             <p className="text-slate-600 leading-relaxed text-sm">
               無理な抜歯や歯を削りすぎる治療を避け、歯をほとんど削らない無削除ラミネート（ゼロシェル・WHINISH）や高強度オールジルコニア補綴を採用しています。
             </p>
+          </div>
+        </div>
+
+        {/* 2026-12-10 HIRA & HIGH-DIFFICULTY FAQ BLOCK (Visible + Synced) */}
+        <div className="mt-12 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 wb-ka wbka">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-5 pb-4 border-b border-slate-200">
+            <h2 className="text-lg sm:text-2xl font-black text-[#091326] wb-ka wbka">
+              【2026年12月10日改訂】HIRA1歯料金・他院インプラント再手術・無削除ラミネート再治療 Q&amp;A
+            </h2>
+            <span className="text-xs font-extrabold px-3 py-1 rounded-full bg-amber-100 text-[#091326]">
+              日本語通訳直通 +82-10-3046-5010
+            </span>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm text-slate-700 leading-[1.9]">
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+              <h3 className="font-extrabold text-[#091326] mb-2">Q. 1DAYホワイトニングとHIRA基準インプラント1歯の費用目安は？</h3>
+              <p>
+                1DAYオフィスホワイトニング（スケーリング＋歯肉保護＋KFDA承認3回照射・約60分）は275,000ウォン目安、3D CT短期インプラント1歯はバイオテム80万ウォン・オステム90万ウォン目安〜で事前書面提示いたします。歯列矯正は診断費・調整料・保定装置込みのトータルフィー総額制です。
+              </p>
+            </div>
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+              <h3 className="font-extrabold text-[#091326] mb-2">Q. 他院インプラント再手術・骨移植(GBR)・無削除ラミネート再治療の来院回数は？</h3>
+              <p>
+                無削除ゼロシェル・最小削除ラミネート再治療は院内専属技工所連携で最短2〜3回来院（2泊3日〜1週間目安）、他院インプラント再手術・骨造成(GBR/上顎洞挙上術)は溶ける糸採用で最短2〜4回渡韓にて3名院長団が協診対応します。
+              </p>
+            </div>
           </div>
         </div>
 

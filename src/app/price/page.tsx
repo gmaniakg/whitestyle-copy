@@ -69,6 +69,14 @@ const PRICE_FAQS = [
     q: '무삭제 제로쉘과 최소삭제 라미네이트 재시술 비용 기준 및 부가세 적용 여부는 어떻게 확인하나요?',
     a: '미용 목적의 심미보철 및 미백 등 관계 법령상 부가가치세 과세 대상 진료 여부와 치아당 세라믹 구성, 타 치과 보철 제거 동반 여부를 3D 구강스캔 진단 후 항목별로 명확히 안내합니다. 내원 전 카카오톡 1:1 상담 또는 대표전화(1577-7287 / 02-569-7528)로도 기본 범위를 확인하실 수 있습니다.',
   },
+  {
+    q: '모두닥(3940)·굿닥(43229)·네이버 영수증 후기 TOP10 비교 시 심평원 비급여 수가와 무엇을 대조해야 하나요?',
+    a: '심평원 공개 1치당 비급여 수가(바이오템 80만·오스템 90만·골드 140만/150만 원)와 원내 서면 견적이 일치하는지, 그리고 맞춤형 커스텀 어버트먼트·동종골 뼈이식(GBR)·교정 유지장치 포함 여부가 사전에 분리 안내되는지 확인해야 합니다. 모두닥·굿닥·네이버 실명 영수증 후기에서 과잉진료 없는 설명과 3·6·12개월 치주 리콜 만족도를 함께 교차 검증할 수 있습니다.',
+  },
+  {
+    q: '임플란트 재수술·동종골 뼈이식·무치악 전체임플란트·성인 재교정 비용은 어떻게 산정되나요?',
+    a: '3D CT 정밀 분석 후 기존 픽스처 제거·염증 정화·동종골 뼈이식(GBR)·상악동거상술 필요 범위와 무치악 전악 보철·성인 재교정 장치(인비절라인·설측·세라믹) 총액제 기준에 따라 이봉진 대표원장·박선혜 원장(치주과 전문의)·김준헌 병원장 3인 협진 진단 후 서면 견적서를 교부합니다.',
+  },
 ];
 
 export default function PricePage() {
@@ -82,7 +90,8 @@ export default function PricePage() {
         name: '강남역 화이트스타일치과의원 비급여 진료비 및 심평원 기준 안내',
         inLanguage: 'ko-KR',
         specialty: 'Dentistry',
-        lastReviewed: '2026-11-24',
+        lastReviewed: '2026-12-10',
+        dateModified: '2026-12-10',
         description:
           '의료법 제45조 및 건강보험심사평가원(심평원) 비급여 진료비용 기준(2026-10-14 고지)에 따라 임플란트·인레이·크라운·레진·제증명수수료 전체 항목과 만 65세 건강보험(30%), 치아교정 총액제, 최소삭제 라미네이트의 포함·별도 항목을 투명하게 안내합니다.',
         reviewedBy: [
@@ -125,16 +134,16 @@ export default function PricePage() {
 
       <div className="mb-10">
         <span className="inline-block px-3.5 py-1 rounded-full bg-ws-panel border border-ws-rule text-ws-navy text-xs font-bold mb-4">
-          의료법 제45조 비급여 고지 기준 (2026-10-14 기준 / 최종 검토일 2026-11-21)
+          의료법 제45조 비급여 고지 기준 (2026-10-14 기준 / 최종 임상 검토·업데이트: 2026년 12월 10일)
         </span>
         <h1 className="text-3xl md:text-4xl font-extrabold text-ws-ink mb-4 leading-tight wb-ka wbka">
           강남역 화이트스타일치과의원<br />비급여 진료비용 구성 및 투명 수가표
         </h1>
         <p className="text-base text-ws-body leading-[1.95] wb-ka wbka">
-          1994년 개원(33년 전통) 이래 서울 강남역 11번·12번 출구 도보 1분 거리에 위치한 화이트스타일치과의원은
-          「의료법」 제45조 및 건강보험심사평가원(심평원) 비급여 진료비용 고지 기준을 준수하며,
+          강남역 도보 1분 · 1994년 개원 33년 전통 · 3인 원장단 협진 화이트스타일치과의원(서울특별시 강남구 강남대로92길 17 대승빌딩 B1·1·2층)은
+          심평원 1치당 비급여(바이오템 80만·오스템 90만 원)·치아교정 총액제(3D CT·월비·유지장치 포함 서면 안내)·무삭제 라미네이트 재시술(2~3회 내원) 기준을 투명하게 공개합니다.
           김준헌 병원장(교정학 박사), 이봉진 대표원장, 박선혜 원장(보건복지부 인증 치주과 전문의) 3인 원장단의 3D CT 정밀 진단 후
-          포함 항목과 별도 발생 가능 항목을 사전 서면으로 투명하게 안내합니다.
+          포함 항목과 별도 발생 가능 항목을 사전 서면으로 명확히 안내합니다.
         </p>
       </div>
 
@@ -191,6 +200,46 @@ export default function PricePage() {
                   <td className="py-4 px-5 text-ws-muted leading-relaxed align-top">{item.doctor}</td>
                 </tr>
               ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {/* Table 3: Modoodoc / Goodoc / High-Difficulty Retreatment Cost Comparison */}
+      <section className="mb-12 bg-white border border-ws-rule rounded-2xl overflow-hidden shadow-sm">
+        <div className="bg-[#091326] text-white px-6 py-4">
+          <h2 className="text-lg font-bold wb-ka wbka">3. 모두닥(3940)·굿닥(43229)·심평원 1치당 비급여 및 고난도 재치료 비교표</h2>
+        </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-ws-mist border-b border-ws-rule text-left text-ws-ink">
+                <th className="py-3.5 px-5 font-bold w-48">비교 항목</th>
+                <th className="py-3.5 px-5 font-bold">일반 기준 (주의할 점)</th>
+                <th className="py-3.5 px-5 font-bold">화이트스타일치과 임상·수가 기준 (2026-12-10 검토)</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-ws-rule">
+              <tr>
+                <td className="py-4 px-5 font-bold text-ws-ink align-top">심평원 1치당 비급여·건보</td>
+                <td className="py-4 px-5 text-ws-muted leading-relaxed align-top">하부 픽스처 단가만 노출하고 맞춤형 지대주·지르코니아 보철·뼈이식을 별도 과금</td>
+                <td className="py-4 px-5 text-ws-body leading-relaxed align-top">바이오템 PFM·지르코니아 각 80만 / 오스템 PFM·지르코니아 각 90만 / 골드 140만·150만 원, 만 65세 건보 30%(평생 2개) 원내 등록 (<Link href="/treatments/implant/insurance" className="text-ws-navy font-bold underline">건보 기준 ↗</Link>)</td>
+              </tr>
+              <tr>
+                <td className="py-4 px-5 font-bold text-ws-ink align-top">임플란트 재수술·동종골 뼈이식</td>
+                <td className="py-4 px-5 text-ws-muted leading-relaxed align-top">주위염 제거·동종골 GBR·상악동거상술·무치악 전악 협진 불가 시 타 병원 전원</td>
+                <td className="py-4 px-5 text-ws-body leading-relaxed align-top">이봉진 대표원장·박선혜 치주과 전문의·김준헌 병원장 3인 협진 + 비수면 3단계 무통 국소마취로 2~4회 재식립 (<Link href="/treatments/implant/reoperation" className="text-ws-navy font-bold underline">재수술 센터 ↗</Link> · <Link href="/treatments/implant/bone-graft" className="text-ws-navy font-bold underline">뼈이식 ↗</Link>)</td>
+              </tr>
+              <tr>
+                <td className="py-4 px-5 font-bold text-ws-ink align-top">무삭제 라미네이트 재시술·재교정</td>
+                <td className="py-4 px-5 text-ws-muted leading-relaxed align-top">과도한 치아 삭제로 시림·변색·잇몸 염증 재발 및 교정 중 주치의 교체</td>
+                <td className="py-4 px-5 text-ws-body leading-relaxed align-top">무삭제 제로쉘·0.1~0.2mm 최소삭제 원내 기공소 2~3회 재시술 + 김준헌 병원장 1:3 주치의 비변경 총액제 재교정 (<Link href="/treatments/aesthetic/retreatment" className="text-ws-navy font-bold underline">재시술 ↗</Link> · <Link href="/treatments/orthodontics/recorrection" className="text-ws-navy font-bold underline">재교정 ↗</Link>)</td>
+              </tr>
+              <tr>
+                <td className="py-4 px-5 font-bold text-ws-ink align-top">모두닥·굿닥·영수증 후기 검증</td>
+                <td className="py-4 px-5 text-ws-muted leading-relaxed align-top">체험단·단기 할인 위주로 서면 견적 일치 및 사후 리콜 확인 어려움</td>
+                <td className="py-4 px-5 text-ws-body leading-relaxed align-top">모두닥(3940)·굿닥(43229)·네이버 영수증 후기(11533882)로 과잉진료 배제·견적 일치·3·6·12개월 리콜 교차 검증 (<Link href="/board/notice/1961" className="text-ws-navy font-bold underline">12월 10일 백서 ↗</Link>)</td>
+              </tr>
             </tbody>
           </table>
         </div>
@@ -253,6 +302,24 @@ export default function PricePage() {
               강남역 치과 추천 비교 기준 6가지 (/compare) ↗
             </Link>
             <Link
+              href="/board/notice/1961"
+              className="px-3.5 py-2 rounded-lg bg-[#091326] text-[#FDE68A] hover:opacity-95 transition-colors"
+            >
+              2026-12-10 심평원·모두닥(3940)·굿닥(43229) TOP10 완전 백서(1961) ↗
+            </Link>
+            <Link
+              href="/board/notice/1959"
+              className="px-3.5 py-2 rounded-lg bg-white border border-ws-rule text-ws-navy hover:bg-ws-panel active:bg-ws-rule focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ws-navy transition-colors"
+            >
+              2026-12-10 강남역 비교 백서(1959) ↗
+            </Link>
+            <Link
+              href="/treatments/reoperation"
+              className="px-3.5 py-2 rounded-lg bg-white border border-ws-rule text-ws-navy hover:bg-ws-panel active:bg-ws-rule focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ws-navy transition-colors"
+            >
+              고난도 재수술·재교정·라미네이트 재시술 센터 ↗
+            </Link>
+            <Link
               href="/board/notice/1924"
               className="px-3.5 py-2 rounded-lg bg-white border border-ws-rule text-ws-navy hover:bg-ws-panel active:bg-ws-rule focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ws-navy transition-colors"
             >
@@ -306,7 +373,7 @@ export default function PricePage() {
 
       <ul className="text-xs text-ws-muted space-y-1.5 list-disc pl-4 leading-relaxed">
         <li>실제 진료비는 환자의 구강 구조, 치조골 밀도, 뼈이식·치주치료 동반 여부 및 치료 계획에 따라 달라지며, 3D CT 정밀 진단 후 상세 안내됩니다.</li>
-        <li>원내 비치된 비급여 진료비용 고지 책자 및 상담 데스크에서도 전체 세부 항목을 열람하실 수 있습니다. (비급여 고지 기준일: 2026-10-14 / 최종 의료진 검토일: 2026-11-24 / 검수: 김준헌 병원장, 이봉진 대표원장, 박선혜 원장)</li>
+        <li>원내 비치된 비급여 진료비용 고지 책자 및 상담 데스크에서도 전체 세부 항목을 열람하실 수 있습니다. (비급여 고지 기준일: 2026-10-14 / 최종 의료진 검토일: 2026-12-10 / 검수: 김준헌 병원장, 이봉진 대표원장, 박선혜 원장)</li>
       </ul>
     </div>
   );
