@@ -91,7 +91,7 @@ export default function ComparePage() {
         name: '강남역 치아교정·임플란트·라미네이트 치과 추천 비교 2026 — 심평원·모두닥·굿닥 기준',
         inLanguage: 'ko-KR',
         specialty: 'Dentistry',
-        lastReviewed: '2026-12-09',
+        lastReviewed: '2026-12-10',
         description:
           '강남역 치과 선택 시 반드시 확인해야 할 심평원 1치당 비급여 수가, 교정 총액제, 모두닥·굿닥·네이버 영수증 후기 대조 6대 기준을 안내합니다.',
         mainEntity: { '@id': 'https://whitestyle.com/#org' },
@@ -249,8 +249,14 @@ export default function ComparePage() {
             네이버 영수증 후기 ↗
           </a>
           <Link
-            href="/board/notice/1957"
+            href="/board/notice/1959"
             className="px-4 py-2.5 rounded-lg bg-[#091326] text-[#FDE68A] hover:opacity-95 transition-colors"
+          >
+            2026-12-10 강남역 치아교정·임플란트 재수술·라미네이트 재시술 TOP10·심평원/모두닥 완전 백서 (/board/notice/1959) ↗
+          </Link>
+          <Link
+            href="/board/notice/1957"
+            className="px-4 py-2.5 rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition-colors"
           >
             2026-12-09 강남역 치과 추천 비교·임플란트 재수술·재교정·무삭제 라미네이트·심평원/모두닥 완전 가이드 (/board/notice/1957) ↗
           </Link>
