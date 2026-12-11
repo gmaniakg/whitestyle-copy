@@ -28,8 +28,8 @@ export default function JapaneseOrthodonticsPage() {
         url: 'https://whitestyle.com/ja/orthodontics',
         name: 'ソウル江南 ホワイトスタイル歯科 歯列矯正・インビザライン・トータルフィー総額制公式案内',
         inLanguage: 'ja',
-        lastReviewed: '2026-12-05',
-        dateModified: '2026-12-05',
+        lastReviewed: '2026-12-11',
+        dateModified: '2026-12-11',
         specialty: 'Orthodontics',
         description:
           'ソウル江南駅ホワイトスタイル歯科医院の歯列矯正は、1994年開院（創業33年）以来、ソウル大学校歯科大学卒・檀国大外来教授・矯正学博士の金俊憲（キム・ジュンホン）病院長が、3D CT・Quick-Ceph精密診断から装置装着、毎月の調整、保定管理まで主治医変更なしで1対1で直接担当し、月々の調整料・保定装置費・精密診断費を含む明朗なトータルフィー制度（総額制）を採用しています。',
@@ -69,6 +69,42 @@ export default function JapaneseOrthodonticsPage() {
             },
           },
         ],
+      },
+      {
+        '@type': 'VideoObject',
+        '@id': 'https://whitestyle.com/ja/orthodontics#video-3d-simulator',
+        name: 'キム・ジュンホン病院長が直接紹介｜10秒で試せる3D矯正シミュレーター無料公開（1,983件）',
+        description:
+          'ソウル江南ホワイトスタイル歯科の金俊憲病院長が、1,983件のセファロデータに基づく3D矯正シミュレーターを日本語でご案内します。',
+        thumbnailUrl: 'https://i.ytimg.com/vi/JdesdGApqsI/hqdefault.jpg',
+        uploadDate: '2026-12-10T00:29:54+09:00',
+        contentUrl: 'https://www.youtube.com/shorts/JdesdGApqsI',
+        embedUrl: 'https://www.youtube-nocookie.com/embed/JdesdGApqsI',
+        inLanguage: 'ja',
+      },
+      {
+        '@type': 'VideoObject',
+        '@id': 'https://whitestyle.com/ja/orthodontics#video-ceph-1983',
+        name: 'ソウル江南 矯正セファロ1,983件統計｜成人91.8%・口ゴボ・ハイアングル精密診断',
+        description:
+          '成人矯正91.8%・ハイアングル骨格分析を含む1,983件のセファロ統計データに基づく精密矯正診断基準を日本語で解説します。',
+        thumbnailUrl: 'https://i.ytimg.com/vi/8C1LL-3GNhI/hqdefault.jpg',
+        uploadDate: '2026-12-09T19:55:20+09:00',
+        contentUrl: 'https://youtu.be/8C1LL-3GNhI',
+        embedUrl: 'https://www.youtube-nocookie.com/embed/8C1LL-3GNhI',
+        inLanguage: 'ja',
+      },
+      {
+        '@type': 'VideoObject',
+        '@id': 'https://whitestyle.com/ja/orthodontics#video-director-kim-ceph',
+        name: 'キム・ジュンホン病院長が直接解説｜ソウル江南 矯正セファロ1,983件骨格基準（成人91.8%）',
+        description:
+          'ソウル大卒・矯正学博士の金俊憲病院長が直接、口ゴボ・非抜歯／抜歯判断の骨格基準を1,983件の実データとともに解説します。',
+        thumbnailUrl: 'https://i.ytimg.com/vi/LRKR6Cr8mIA/hqdefault.jpg',
+        uploadDate: '2026-12-09T20:42:34+09:00',
+        contentUrl: 'https://youtu.be/LRKR6Cr8mIA',
+        embedUrl: 'https://www.youtube-nocookie.com/embed/LRKR6Cr8mIA',
+        inLanguage: 'ja',
       },
     ],
   };
@@ -231,6 +267,78 @@ export default function JapaneseOrthodonticsPage() {
                 </tr>
               </tbody>
             </table>
+          </div>
+        </section>
+
+        {/* Official Japanese Orthodontics Video Guide */}
+        <section id="ortho-jp-videos" className="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 wb-ka wbka">
+          <div className="mb-8">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#091326] text-[#fde68a] text-xs font-extrabold mb-3">
+              セファロ1,983件データ・日本語動画解説
+            </span>
+            <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-2 wb-ka wbka">
+              金俊憲病院長による矯正精密診断・3Dシミュレーター解説動画
+            </h2>
+            <p className="text-sm text-slate-600 leading-[1.85]">
+              成人矯正91.8%・口ゴボ・ハイアングル骨格分析の基準と、10秒で試せる3D矯正シミュレーターを日本語ショート動画でご確認いただけます。
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {[
+              {
+                id: 'JdesdGApqsI',
+                badge: '3D矯正シミュレーター',
+                title: '10秒で試せる3D矯正シミュレーター無料公開（1,983件）',
+                href: 'https://www.youtube.com/shorts/JdesdGApqsI',
+              },
+              {
+                id: '8C1LL-3GNhI',
+                badge: 'セファロ1,983件統計',
+                title: 'ソウル江南 矯正セファロ1,983件統計｜成人91.8%・口ゴボ精密診断',
+                href: 'https://youtu.be/8C1LL-3GNhI',
+              },
+              {
+                id: 'LRKR6Cr8mIA',
+                badge: '病院長 直接解説',
+                title: 'キム・ジュンホン病院長が直接解説｜矯正セファロ骨格基準',
+                href: 'https://youtu.be/LRKR6Cr8mIA',
+              },
+            ].map((vid) => (
+              <article
+                key={vid.id}
+                className="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden flex flex-col"
+              >
+                <div className="relative w-full aspect-[9/16] bg-[#091326]">
+                  <iframe
+                    src={`https://www.youtube-nocookie.com/embed/${vid.id}?rel=0&modestbranding=1`}
+                    title={vid.title}
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                    className="absolute inset-0 w-full h-full border-0"
+                  />
+                </div>
+                <div className="p-4 flex-1 flex flex-col justify-between">
+                  <div>
+                    <span className="inline-block px-2.5 py-0.5 rounded-md bg-amber-100 text-[#091326] text-[11px] font-extrabold mb-2">
+                      {vid.badge}
+                    </span>
+                    <h3 className="text-sm font-black text-slate-900 leading-snug mb-3 wb-ka wbka">
+                      {vid.title}
+                    </h3>
+                  </div>
+                  <a
+                    href={vid.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center w-full py-2 px-3 rounded-xl bg-[#091326] hover:bg-[#102347] text-[#fde68a] text-xs font-extrabold transition-colors"
+                  >
+                    YouTubeで視聴する ↗
+                  </a>
+                </div>
+              </article>
+            ))}
           </div>
         </section>
 

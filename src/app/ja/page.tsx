@@ -104,6 +104,54 @@ export default function JapaneseLandingPage() {
           },
         ],
       },
+      {
+        '@type': 'VideoObject',
+        '@id': 'https://whitestyle.com/ja#video-3d-simulator',
+        name: 'キム・ジュンホン病院長が直接紹介｜10秒で試せる3D矯正シミュレーター無料公開（1,983件）',
+        description:
+          'ソウル江南ホワイトスタイル歯科の金俊憲病院長が、1,983件のセファロ骨格データをもとに10秒で確認できる3D矯正シミュレーターを日本語でご案内します。',
+        thumbnailUrl: 'https://i.ytimg.com/vi/JdesdGApqsI/hqdefault.jpg',
+        uploadDate: '2026-12-10T00:29:54+09:00',
+        contentUrl: 'https://www.youtube.com/shorts/JdesdGApqsI',
+        embedUrl: 'https://www.youtube-nocookie.com/embed/JdesdGApqsI',
+        inLanguage: 'ja',
+      },
+      {
+        '@type': 'VideoObject',
+        '@id': 'https://whitestyle.com/ja#video-ceph-1983',
+        name: 'ソウル江南 矯正セファロ1,983件統計｜成人91.8%・口ゴボ・ハイアングル精密診断',
+        description:
+          '成人矯正91.8%・ハイアングル骨格分析を含む1,983件のセファロ統計データに基づく精密矯正診断基準を日本語で分かりやすく解説します。',
+        thumbnailUrl: 'https://i.ytimg.com/vi/8C1LL-3GNhI/hqdefault.jpg',
+        uploadDate: '2026-12-09T19:55:20+09:00',
+        contentUrl: 'https://youtu.be/8C1LL-3GNhI',
+        embedUrl: 'https://www.youtube-nocookie.com/embed/8C1LL-3GNhI',
+        inLanguage: 'ja',
+      },
+      {
+        '@type': 'VideoObject',
+        '@id': 'https://whitestyle.com/ja#video-director-kim-ceph',
+        name: 'キム・ジュンホン病院長が直接解説｜ソウル江南 矯正セファロ1,983件骨格基準（成人91.8%）',
+        description:
+          'ソウル大卒・矯正学博士の金俊憲病院長が直接、口ゴボ・非抜歯／抜歯判断の骨格基準を1,983件の実データとともに解説します。',
+        thumbnailUrl: 'https://i.ytimg.com/vi/LRKR6Cr8mIA/hqdefault.jpg',
+        uploadDate: '2026-12-09T20:42:34+09:00',
+        contentUrl: 'https://youtu.be/LRKR6Cr8mIA',
+        embedUrl: 'https://www.youtube-nocookie.com/embed/LRKR6Cr8mIA',
+        inLanguage: 'ja',
+      },
+      {
+        '@type': 'VideoObject',
+        '@id': 'https://whitestyle.com/ja#video-3directors-team',
+        name: '歯医者さんがこんなに楽しくていいの？！3名院長ダンスパーティー（創業33年・江南駅）',
+        description:
+          '創業33年・3名専門医院長団の温かいチームワークをお届けする公式ショート動画。安心して通える江南駅ホワイトスタイル歯科の雰囲気をご覧ください。',
+        thumbnailUrl: 'https://i.ytimg.com/vi/vAdUbOAEnNQ/hqdefault.jpg',
+        uploadDate: '2026-12-11T20:05:27+09:00',
+        contentUrl: 'https://www.youtube.com/shorts/vAdUbOAEnNQ',
+        embedUrl: 'https://www.youtube-nocookie.com/embed/vAdUbOAEnNQ',
+        inLanguage: 'ja',
+      },
     ],
   };
 
@@ -886,6 +934,115 @@ export default function JapaneseLandingPage() {
               </a>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* 4.5 OFFICIAL JAPANESE VIDEO GALLERY (公式日本語動画ギャラリー) */}
+      <section id="jp-official-videos" className="py-16 px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto wb-ka wbka">
+        <div className="text-center mb-10">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-[#091326] text-[#fde68a] text-xs font-extrabold tracking-wide mb-3">
+            OFFICIAL JAPANESE VIDEOS ｜ 2026年12月最新
+          </span>
+          <h2 className="text-2xl sm:text-4xl font-black text-slate-900 mb-3 wb-ka wbka">
+            日本語でわかる公式動画ガイド（院長直接解説・3D矯正・チーム紹介）
+          </h2>
+          <p className="text-sm sm:text-base text-slate-600 max-w-3xl mx-auto leading-[1.85]">
+            1,983件のセファロ骨格データに基づく矯正精密診断、10秒3Dシミュレーターのご案内、そして3名院長団の温かいチームワークまで、ご来院前に日本語動画で分かりやすくご確認いただけます。
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {[
+            {
+              id: 'JdesdGApqsI',
+              badge: '3D矯正シミュレーター',
+              date: '2026.12.10',
+              title: '10秒で試せる3D矯正シミュレーター無料公開（1,983件データ）',
+              desc: '金俊憲病院長が直接ご紹介。ご自身の骨格バランスを10秒でチェックできる無料シミュレーションをご案内します。',
+              href: 'https://www.youtube.com/shorts/JdesdGApqsI',
+            },
+            {
+              id: '8C1LL-3GNhI',
+              badge: 'セファロ1,983件統計',
+              date: '2026.12.09',
+              title: 'ソウル江南 矯正セファロ1,983件統計｜成人91.8%・口ゴボ精密診断',
+              desc: '成人矯正91.8%・ハイアングル骨格分析など、客観的データに基づく抜歯・非抜歯の精密診断基準を解説します。',
+              href: 'https://youtu.be/8C1LL-3GNhI',
+            },
+            {
+              id: 'LRKR6Cr8mIA',
+              badge: '金俊憲病院長 直接解説',
+              date: '2026.12.09',
+              title: 'キム・ジュンホン病院長が直接解説｜矯正セファロ骨格基準',
+              desc: 'ソウル大卒・矯正学博士の病院長が、口元突出・骨格バランスを崩さないための安全診断ポイントを直接語ります。',
+              href: 'https://youtu.be/LRKR6Cr8mIA',
+            },
+            {
+              id: 'vAdUbOAEnNQ',
+              badge: '3名院長団 チーム紹介',
+              date: '2026.12.11',
+              title: '歯医者さんがこんなに楽しくていいの？！3名院長ダンスパーティー',
+              desc: '創業33年・3名専門医院長団の仲の良さと温かい雰囲気をお届けするショート動画。歯科が苦手な方も安心の環境です。',
+              href: 'https://www.youtube.com/shorts/vAdUbOAEnNQ',
+            },
+          ].map((vid) => (
+            <article
+              key={vid.id}
+              className="bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow overflow-hidden flex flex-col"
+            >
+              <div className="relative w-full aspect-[9/16] bg-[#091326]">
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${vid.id}?rel=0&modestbranding=1`}
+                  title={vid.title}
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                  className="absolute inset-0 w-full h-full border-0"
+                />
+              </div>
+              <div className="p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-2.5">
+                    <span className="px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200 text-[#091326] text-[11px] font-extrabold">
+                      {vid.badge}
+                    </span>
+                    <span className="text-[11px] font-bold text-slate-500 tabular-nums">{vid.date}</span>
+                  </div>
+                  <h3 className="text-sm sm:text-base font-black text-slate-900 leading-snug mb-2 wb-ka wbka">
+                    {vid.title}
+                  </h3>
+                  <p className="text-xs text-slate-600 leading-[1.75] mb-4 wb-ka wbka">
+                    {vid.desc}
+                  </p>
+                </div>
+                <a
+                  href={vid.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center w-full py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-[#102347] text-[#fde68a] text-xs font-extrabold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c5a880]"
+                >
+                  YouTubeで大きく見る ↗
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+          <Link
+            href="/ja/orthodontics"
+            className="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-[#091326] hover:bg-[#102347] text-[#fde68a] font-extrabold text-sm text-center transition-colors"
+          >
+            歯列矯正・トータルフィー総額制の詳細を見る →
+          </Link>
+          <a
+            href="https://line.me/ti/p/~whitestyle1"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-[#06C755] hover:bg-[#05b34c] text-white font-extrabold text-sm text-center transition-colors"
+          >
+            💬 動画を見て気になった点をLINEで日本語相談
+          </a>
         </div>
       </section>
 
