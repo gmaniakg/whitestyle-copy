@@ -95,18 +95,6 @@ export default function JapaneseOrthodonticsPage() {
         embedUrl: 'https://www.youtube-nocookie.com/embed/8C1LL-3GNhI',
         inLanguage: 'ja',
       },
-      {
-        '@type': 'VideoObject',
-        '@id': 'https://whitestyle.com/ja/orthodontics#video-director-kim-ceph',
-        name: 'キム・ジュンホン病院長が直接解説｜ソウル江南 矯正セファロ1,983件骨格基準（成人91.8%）',
-        description:
-          'ソウル大卒・矯正学博士の金俊憲病院長が直接、口ゴボ・非抜歯／抜歯判断の骨格基準を1,983件の実データとともに解説します。',
-        thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-director-kim.jpg',
-        uploadDate: '2026-12-09T20:42:34+09:00',
-        contentUrl: 'https://youtu.be/LRKR6Cr8mIA',
-        embedUrl: 'https://www.youtube-nocookie.com/embed/LRKR6Cr8mIA',
-        inLanguage: 'ja',
-      },
     ],
   };
 
@@ -286,7 +274,7 @@ export default function JapaneseOrthodonticsPage() {
           </div>
 
           <JaVideoGallery
-            columns={3}
+            columns={2}
             compact
             videos={[
               {
@@ -302,13 +290,6 @@ export default function JapaneseOrthodonticsPage() {
                 title: 'ソウル江南 矯正セファロ1,983件統計｜成人91.8%・口ゴボ精密診断',
                 href: 'https://youtu.be/8C1LL-3GNhI',
                 poster: '/images/ja-videos/jp-ceph-1983.jpg',
-              },
-              {
-                id: 'LRKR6Cr8mIA',
-                badge: '病院長 直接解説',
-                title: 'キム・ジュンホン病院長が直接解説｜矯正セファロ骨格基準',
-                href: 'https://youtu.be/LRKR6Cr8mIA',
-                poster: '/images/ja-videos/jp-director-kim.jpg',
               },
             ]}
           />

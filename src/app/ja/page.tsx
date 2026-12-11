@@ -131,26 +131,14 @@ export default function JapaneseLandingPage() {
       },
       {
         '@type': 'VideoObject',
-        '@id': 'https://whitestyle.com/ja#video-director-kim-ceph',
-        name: 'キム・ジュンホン病院長が直接解説｜ソウル江南 矯正セファロ1,983件骨格基準（成人91.8%）',
-        description:
-          'ソウル大卒・矯正学博士の金俊憲病院長が直接、口ゴボ・非抜歯／抜歯判断の骨格基準を1,983件の実データとともに解説します。',
-        thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-director-kim.jpg',
-        uploadDate: '2026-12-09T20:42:34+09:00',
-        contentUrl: 'https://youtu.be/LRKR6Cr8mIA',
-        embedUrl: 'https://www.youtube-nocookie.com/embed/LRKR6Cr8mIA',
-        inLanguage: 'ja',
-      },
-      {
-        '@type': 'VideoObject',
         '@id': 'https://whitestyle.com/ja#video-3directors-team',
         name: 'キム・ジュンホン病院長が日本語でご案内｜3名院長ダンスパーティー（創業33年・江南駅）',
         description:
           '金俊憲病院長の日本語ナレーション付きでお届けする、創業33年・3名専門医院長団の温かいチームワーク動画。安心して通える江南駅ホワイトスタイル歯科の雰囲気をご覧ください。',
         thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-3directors-team.jpg',
-        uploadDate: '2026-12-12T00:15:43+09:00',
-        contentUrl: 'https://www.youtube.com/shorts/if18MRNPeJ8',
-        embedUrl: 'https://www.youtube-nocookie.com/embed/if18MRNPeJ8',
+        uploadDate: '2026-12-12T00:49:58+09:00',
+        contentUrl: 'https://www.youtube.com/shorts/gTl9x-jgHBk',
+        embedUrl: 'https://www.youtube-nocookie.com/embed/gTl9x-jgHBk',
         inLanguage: 'ja',
       },
     ],
@@ -953,7 +941,7 @@ export default function JapaneseLandingPage() {
         </div>
 
         <JaVideoGallery
-          columns={4}
+          columns={3}
           videos={[
             {
               id: 'JdesdGApqsI',
@@ -974,21 +962,12 @@ export default function JapaneseLandingPage() {
               poster: '/images/ja-videos/jp-ceph-1983.jpg',
             },
             {
-              id: 'LRKR6Cr8mIA',
-              badge: '金俊憲病院長 直接解説',
-              date: '2026.12.09',
-              title: 'キム・ジュンホン病院長が直接解説｜矯正セファロ骨格基準',
-              desc: 'ソウル大卒・矯正学博士の病院長が、口元突出・骨格バランスを崩さないための安全診断ポイントを直接語ります。',
-              href: 'https://youtu.be/LRKR6Cr8mIA',
-              poster: '/images/ja-videos/jp-director-kim.jpg',
-            },
-            {
-              id: 'if18MRNPeJ8',
+              id: 'gTl9x-jgHBk',
               badge: '病院長 日本語ナレーション',
               date: '2026.12.12',
               title: 'キム・ジュンホン病院長が日本語でご案内｜3名院長ダンスパーティー',
               desc: '金俊憲病院長の日本語ナレーション付きで、創業33年・3名専門医院長団の仲の良さと温かい雰囲気をお届けします。',
-              href: 'https://www.youtube.com/shorts/if18MRNPeJ8',
+              href: 'https://www.youtube.com/shorts/gTl9x-jgHBk',
               poster: '/images/ja-videos/jp-3directors-team.jpg',
             },
           ]}

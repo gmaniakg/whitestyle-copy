@@ -14,7 +14,7 @@ export interface JaVideoItem {
 
 interface JaVideoGalleryProps {
   videos: JaVideoItem[];
-  columns?: 3 | 4;
+  columns?: 2 | 3 | 4;
   compact?: boolean;
 }
 
@@ -26,9 +26,11 @@ export default function JaVideoGallery({
   const [playingIds, setPlayingIds] = useState<Record<string, boolean>>({});
 
   const gridClass =
-    columns === 3
-      ? 'grid grid-cols-1 md:grid-cols-3 gap-6'
-      : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6';
+    columns === 2
+      ? 'grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto'
+      : columns === 3
+        ? 'grid grid-cols-1 md:grid-cols-3 gap-6'
+        : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6';
 
   return (
     <div className={gridClass}>
