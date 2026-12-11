@@ -1,7 +1,7 @@
-# Graph Report - whitestyle-copy  (2026-12-10)
+# Graph Report - whitestyle-copy  (2026-12-11)
 
 ## Corpus Check
-- 270 files · ~1,127,936 words
+- 270 files · ~1,134,760 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 213 file(s) not represented in the graph (top: .woff2 102, .css 48, .woff 21)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `49a6078d`
+- Built from commit: `d22efb70`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -883,16 +883,16 @@ Nodes (18): addClass(), Clones(), cloneDeep(), computeCloneCount(), destroy(), g
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `next` connect `next` to `package.json`, `consult/route.ts`, `HomeView.tsx`, `app/components/KonestArchiveSection.tsx`, `react`, `MarkdownRenderer.tsx`, `FadeIn`, `auth-options.ts`, `AestheticSiloNav`, `qa/[slug]/page.tsx`, `completions/route.ts`, `server.ts`, `verify-member/route.ts`, `article/[id]/page.tsx`, `suneung/page.tsx`, `HwataMessengerDock.tsx`, `evidenceQa.ts`, `server.ts`, `game/page.tsx`, `MessengerClient.tsx`, `seo.ts`, `dependencies`, `buildHwataCorsHeaders`, `prisma.ts`, `lead-notify/route.ts`, `LoungeClientView.tsx`, `consult/page.tsx`, `notice/[id]/page.tsx`, `warranty/page.tsx`, `PriceDirectoryClient.tsx`, `glossary/page.tsx`, `MembersAdminClient.tsx`, `src/components/Navbar.tsx`, `recorrection/page.tsx`, `clinic-facts/page.tsx`, `react`, `models/route.ts`?**
-  _High betweenness centrality (0.064) - this node is a cross-community bridge._
+  _High betweenness centrality (0.070) - this node is a cross-community bridge._
 - **What connects `RFC-1321` to the rest of the system?**
   _1 weakly-connected nodes found - possible missing edges._
 - **Should `lottie-player.js` be split into smaller, more focused modules?**
   _Cohesion score 0.012476722532588455 - nodes in this community are weakly interconnected._
-- **Why does `styles()` connect `Slide$1` to `lottie-player.js`?**
-  _High betweenness centrality (0.063) - this node is a cross-community bridge._
+- **Why does `G()` connect `.frame` to `Sortable.min.js`, `accessories-fx6.js`, `a`, `.frame`, `splide-extension-video.min.js`?**
+  _High betweenness centrality (0.060) - this node is a cross-community bridge._
 - **Should `mir_common.js` be split into smaller, more focused modules?**
   _Cohesion score 0.023529411764705882 - nodes in this community are weakly interconnected._
-- **Why does `destroy()` connect `Slide$1` to `Pagination`?**
-  _High betweenness centrality (0.063) - this node is a cross-community bridge._
+- **Why does `styles()` connect `Slide$1` to `lottie-player.js`?**
+  _High betweenness centrality (0.059) - this node is a cross-community bridge._
 - **Should `Sortable.min.js` be split into smaller, more focused modules?**
   _Cohesion score 0.10853658536585366 - nodes in this community are weakly interconnected._

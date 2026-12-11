@@ -127,6 +127,12 @@ export default async function NoticeListPage() {
             강남역 치과 선택 핵심 비교 바로가기 — 심평원 1치당 수가(바이오템 80만·오스템 90만) · 3인 원장단 책임 협진 · 비수면 3단계 무통 국소마취 · 일본어 전담 통역 3명 상주(+82-10-3046-5010)
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', fontSize: '0.875rem', fontWeight: 700, marginBottom: '1.15rem' }}>
+            <Link href="/board/notice/1963" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#091326', color: '#FDE68A', textDecoration: 'none' }}>
+              2026-12-11 강남역 임플란트 재수술·동종골 뼈이식·전체임플란트·성인 재교정·무삭제 라미네이트 재시술·심평원/모두닥/굿닥 완전 백서(1963) →
+            </Link>
+            <Link href="/board/notice/1964" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-amber-soft)', color: 'var(--ws-ed-amber-ink)', border: '1px solid var(--ws-ed-amber-border)', textDecoration: 'none' }}>
+              2026-12-11 韓国江南 歯科おすすめ完全版・コネスト125件・YouTube動画・HIRA1歯料金・他院再手術・日本語通訳直通(1964) →
+            </Link>
             <Link href="/board/notice/1961" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#091326', color: '#FDE68A', textDecoration: 'none' }}>
               2026-12-10 강남역 임플란트 재수술·동종골 뼈이식·전체임플란트·성인 재교정·무삭제 라미네이트 재시술·심평원/모두닥/굿닥 완전 백서(1961) →
             </Link>

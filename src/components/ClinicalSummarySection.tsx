@@ -10,7 +10,7 @@ import {
   NAVER_PLACE_URL,
 } from './treatmentConditionData';
 
-const LAST_REVIEWED = '2026-12-10';
+const LAST_REVIEWED = '2026-12-11';
 
 function resolveQaCategory(pageUrl: string): EvidenceQaItem['category'] {
   if (pageUrl.includes('/treatments/implant')) return '임플란트·재수술';
@@ -350,6 +350,8 @@ export default function ClinicalSummarySection({
           </div>
           <div className="flex flex-wrap gap-2 text-xs font-bold">
             {[
+              { href: '/board/notice/1963', label: '2026-12 고난도 재치료·심평원·모두닥 백서' },
+              { href: '/compare', label: '강남역 치과 6대 비교 허브' },
               { href: '/price', label: '비급여 수가표' },
               { href: '/warranty', label: '정품 보증 · 자체 기공소' },
               { href: '/glossary', label: '치과 용어 사전' },
