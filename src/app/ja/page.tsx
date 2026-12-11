@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import KonestArchiveSection from '@/components/KonestArchiveSection';
+import JaVideoGallery from '@/components/JaVideoGallery';
 
 export default function JapaneseLandingPage() {
   const jaMedicalWebPageJsonLd = {
@@ -110,7 +111,7 @@ export default function JapaneseLandingPage() {
         name: 'キム・ジュンホン病院長が直接紹介｜10秒で試せる3D矯正シミュレーター無料公開（1,983件）',
         description:
           'ソウル江南ホワイトスタイル歯科の金俊憲病院長が、1,983件のセファロ骨格データをもとに10秒で確認できる3D矯正シミュレーターを日本語でご案内します。',
-        thumbnailUrl: 'https://i.ytimg.com/vi/JdesdGApqsI/hqdefault.jpg',
+        thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-3d-simulator.jpg',
         uploadDate: '2026-12-10T00:29:54+09:00',
         contentUrl: 'https://www.youtube.com/shorts/JdesdGApqsI',
         embedUrl: 'https://www.youtube-nocookie.com/embed/JdesdGApqsI',
@@ -122,7 +123,7 @@ export default function JapaneseLandingPage() {
         name: 'ソウル江南 矯正セファロ1,983件統計｜成人91.8%・口ゴボ・ハイアングル精密診断',
         description:
           '成人矯正91.8%・ハイアングル骨格分析を含む1,983件のセファロ統計データに基づく精密矯正診断基準を日本語で分かりやすく解説します。',
-        thumbnailUrl: 'https://i.ytimg.com/vi/8C1LL-3GNhI/hqdefault.jpg',
+        thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-ceph-1983.jpg',
         uploadDate: '2026-12-09T19:55:20+09:00',
         contentUrl: 'https://youtu.be/8C1LL-3GNhI',
         embedUrl: 'https://www.youtube-nocookie.com/embed/8C1LL-3GNhI',
@@ -134,7 +135,7 @@ export default function JapaneseLandingPage() {
         name: 'キム・ジュンホン病院長が直接解説｜ソウル江南 矯正セファロ1,983件骨格基準（成人91.8%）',
         description:
           'ソウル大卒・矯正学博士の金俊憲病院長が直接、口ゴボ・非抜歯／抜歯判断の骨格基準を1,983件の実データとともに解説します。',
-        thumbnailUrl: 'https://i.ytimg.com/vi/LRKR6Cr8mIA/hqdefault.jpg',
+        thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-director-kim.jpg',
         uploadDate: '2026-12-09T20:42:34+09:00',
         contentUrl: 'https://youtu.be/LRKR6Cr8mIA',
         embedUrl: 'https://www.youtube-nocookie.com/embed/LRKR6Cr8mIA',
@@ -146,7 +147,7 @@ export default function JapaneseLandingPage() {
         name: '歯医者さんがこんなに楽しくていいの？！3名院長ダンスパーティー（創業33年・江南駅）',
         description:
           '創業33年・3名専門医院長団の温かいチームワークをお届けする公式ショート動画。安心して通える江南駅ホワイトスタイル歯科の雰囲気をご覧ください。',
-        thumbnailUrl: 'https://i.ytimg.com/vi/vAdUbOAEnNQ/hqdefault.jpg',
+        thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-3directors-team.jpg',
         uploadDate: '2026-12-11T20:05:27+09:00',
         contentUrl: 'https://www.youtube.com/shorts/vAdUbOAEnNQ',
         embedUrl: 'https://www.youtube-nocookie.com/embed/vAdUbOAEnNQ',
@@ -951,8 +952,9 @@ export default function JapaneseLandingPage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {[
+        <JaVideoGallery
+          columns={4}
+          videos={[
             {
               id: 'JdesdGApqsI',
               badge: '3D矯正シミュレーター',
@@ -960,6 +962,7 @@ export default function JapaneseLandingPage() {
               title: '10秒で試せる3D矯正シミュレーター無料公開（1,983件データ）',
               desc: '金俊憲病院長が直接ご紹介。ご自身の骨格バランスを10秒でチェックできる無料シミュレーションをご案内します。',
               href: 'https://www.youtube.com/shorts/JdesdGApqsI',
+              poster: '/images/ja-videos/jp-3d-simulator.jpg',
             },
             {
               id: '8C1LL-3GNhI',
@@ -968,6 +971,7 @@ export default function JapaneseLandingPage() {
               title: 'ソウル江南 矯正セファロ1,983件統計｜成人91.8%・口ゴボ精密診断',
               desc: '成人矯正91.8%・ハイアングル骨格分析など、客観的データに基づく抜歯・非抜歯の精密診断基準を解説します。',
               href: 'https://youtu.be/8C1LL-3GNhI',
+              poster: '/images/ja-videos/jp-ceph-1983.jpg',
             },
             {
               id: 'LRKR6Cr8mIA',
@@ -976,6 +980,7 @@ export default function JapaneseLandingPage() {
               title: 'キム・ジュンホン病院長が直接解説｜矯正セファロ骨格基準',
               desc: 'ソウル大卒・矯正学博士の病院長が、口元突出・骨格バランスを崩さないための安全診断ポイントを直接語ります。',
               href: 'https://youtu.be/LRKR6Cr8mIA',
+              poster: '/images/ja-videos/jp-director-kim.jpg',
             },
             {
               id: 'vAdUbOAEnNQ',
@@ -984,49 +989,10 @@ export default function JapaneseLandingPage() {
               title: '歯医者さんがこんなに楽しくていいの？！3名院長ダンスパーティー',
               desc: '創業33年・3名専門医院長団の仲の良さと温かい雰囲気をお届けするショート動画。歯科が苦手な方も安心の環境です。',
               href: 'https://www.youtube.com/shorts/vAdUbOAEnNQ',
+              poster: '/images/ja-videos/jp-3directors-team.jpg',
             },
-          ].map((vid) => (
-            <article
-              key={vid.id}
-              className="bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow overflow-hidden flex flex-col"
-            >
-              <div className="relative w-full aspect-[9/16] bg-[#091326]">
-                <iframe
-                  src={`https://www.youtube-nocookie.com/embed/${vid.id}?rel=0&modestbranding=1`}
-                  title={vid.title}
-                  loading="lazy"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowFullScreen
-                  className="absolute inset-0 w-full h-full border-0"
-                />
-              </div>
-              <div className="p-5 flex-1 flex flex-col justify-between">
-                <div>
-                  <div className="flex items-center justify-between gap-2 mb-2.5">
-                    <span className="px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200 text-[#091326] text-[11px] font-extrabold">
-                      {vid.badge}
-                    </span>
-                    <span className="text-[11px] font-bold text-slate-500 tabular-nums">{vid.date}</span>
-                  </div>
-                  <h3 className="text-sm sm:text-base font-black text-slate-900 leading-snug mb-2 wb-ka wbka">
-                    {vid.title}
-                  </h3>
-                  <p className="text-xs text-slate-600 leading-[1.75] mb-4 wb-ka wbka">
-                    {vid.desc}
-                  </p>
-                </div>
-                <a
-                  href={vid.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center w-full py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-[#102347] text-[#fde68a] text-xs font-extrabold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c5a880]"
-                >
-                  YouTubeで大きく見る ↗
-                </a>
-              </div>
-            </article>
-          ))}
-        </div>
+          ]}
+        />
 
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
           <Link

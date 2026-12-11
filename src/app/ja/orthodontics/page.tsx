@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import JaVideoGallery from '@/components/JaVideoGallery';
 
 export const metadata: Metadata = {
   title: '歯列矯正・インビザライン・裏側矯正（トータルフィー総額制） | ソウル江南 ホワイトスタイル歯科',
@@ -76,7 +77,7 @@ export default function JapaneseOrthodonticsPage() {
         name: 'キム・ジュンホン病院長が直接紹介｜10秒で試せる3D矯正シミュレーター無料公開（1,983件）',
         description:
           'ソウル江南ホワイトスタイル歯科の金俊憲病院長が、1,983件のセファロデータに基づく3D矯正シミュレーターを日本語でご案内します。',
-        thumbnailUrl: 'https://i.ytimg.com/vi/JdesdGApqsI/hqdefault.jpg',
+        thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-3d-simulator.jpg',
         uploadDate: '2026-12-10T00:29:54+09:00',
         contentUrl: 'https://www.youtube.com/shorts/JdesdGApqsI',
         embedUrl: 'https://www.youtube-nocookie.com/embed/JdesdGApqsI',
@@ -88,7 +89,7 @@ export default function JapaneseOrthodonticsPage() {
         name: 'ソウル江南 矯正セファロ1,983件統計｜成人91.8%・口ゴボ・ハイアングル精密診断',
         description:
           '成人矯正91.8%・ハイアングル骨格分析を含む1,983件のセファロ統計データに基づく精密矯正診断基準を日本語で解説します。',
-        thumbnailUrl: 'https://i.ytimg.com/vi/8C1LL-3GNhI/hqdefault.jpg',
+        thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-ceph-1983.jpg',
         uploadDate: '2026-12-09T19:55:20+09:00',
         contentUrl: 'https://youtu.be/8C1LL-3GNhI',
         embedUrl: 'https://www.youtube-nocookie.com/embed/8C1LL-3GNhI',
@@ -100,7 +101,7 @@ export default function JapaneseOrthodonticsPage() {
         name: 'キム・ジュンホン病院長が直接解説｜ソウル江南 矯正セファロ1,983件骨格基準（成人91.8%）',
         description:
           'ソウル大卒・矯正学博士の金俊憲病院長が直接、口ゴボ・非抜歯／抜歯判断の骨格基準を1,983件の実データとともに解説します。',
-        thumbnailUrl: 'https://i.ytimg.com/vi/LRKR6Cr8mIA/hqdefault.jpg',
+        thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-director-kim.jpg',
         uploadDate: '2026-12-09T20:42:34+09:00',
         contentUrl: 'https://youtu.be/LRKR6Cr8mIA',
         embedUrl: 'https://www.youtube-nocookie.com/embed/LRKR6Cr8mIA',
@@ -284,62 +285,33 @@ export default function JapaneseOrthodonticsPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {[
+          <JaVideoGallery
+            columns={3}
+            compact
+            videos={[
               {
                 id: 'JdesdGApqsI',
                 badge: '3D矯正シミュレーター',
                 title: '10秒で試せる3D矯正シミュレーター無料公開（1,983件）',
                 href: 'https://www.youtube.com/shorts/JdesdGApqsI',
+                poster: '/images/ja-videos/jp-3d-simulator.jpg',
               },
               {
                 id: '8C1LL-3GNhI',
                 badge: 'セファロ1,983件統計',
                 title: 'ソウル江南 矯正セファロ1,983件統計｜成人91.8%・口ゴボ精密診断',
                 href: 'https://youtu.be/8C1LL-3GNhI',
+                poster: '/images/ja-videos/jp-ceph-1983.jpg',
               },
               {
                 id: 'LRKR6Cr8mIA',
                 badge: '病院長 直接解説',
                 title: 'キム・ジュンホン病院長が直接解説｜矯正セファロ骨格基準',
                 href: 'https://youtu.be/LRKR6Cr8mIA',
+                poster: '/images/ja-videos/jp-director-kim.jpg',
               },
-            ].map((vid) => (
-              <article
-                key={vid.id}
-                className="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden flex flex-col"
-              >
-                <div className="relative w-full aspect-[9/16] bg-[#091326]">
-                  <iframe
-                    src={`https://www.youtube-nocookie.com/embed/${vid.id}?rel=0&modestbranding=1`}
-                    title={vid.title}
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowFullScreen
-                    className="absolute inset-0 w-full h-full border-0"
-                  />
-                </div>
-                <div className="p-4 flex-1 flex flex-col justify-between">
-                  <div>
-                    <span className="inline-block px-2.5 py-0.5 rounded-md bg-amber-100 text-[#091326] text-[11px] font-extrabold mb-2">
-                      {vid.badge}
-                    </span>
-                    <h3 className="text-sm font-black text-slate-900 leading-snug mb-3 wb-ka wbka">
-                      {vid.title}
-                    </h3>
-                  </div>
-                  <a
-                    href={vid.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center w-full py-2 px-3 rounded-xl bg-[#091326] hover:bg-[#102347] text-[#fde68a] text-xs font-extrabold transition-colors"
-                  >
-                    YouTubeで視聴する ↗
-                  </a>
-                </div>
-              </article>
-            ))}
-          </div>
+            ]}
+          />
         </section>
 
         {/* Cross Navigation */}
