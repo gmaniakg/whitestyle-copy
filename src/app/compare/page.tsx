@@ -249,6 +249,12 @@ export default function ComparePage() {
             네이버 영수증 후기 ↗
           </a>
           <Link
+            href="/board/notice/1967"
+            className="px-4 py-2.5 rounded-lg bg-[#091326] text-[#FDE68A] hover:opacity-95 transition-colors"
+          >
+            2026-12-13 오후 강남역 임플란트 재수술·뼈이식·성인 재교정(2,615건 통계)·무삭제 라미네이트·심평원/모두닥 완전 백서 (/board/notice/1967) ↗
+          </Link>
+          <Link
             href="/board/notice/1965"
             className="px-4 py-2.5 rounded-lg bg-[#091326] text-[#FDE68A] hover:opacity-95 transition-colors"
           >

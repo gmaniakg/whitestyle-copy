@@ -372,6 +372,9 @@ export default function JapaneseLandingPage() {
               専任日本語通訳3名常駐（直通：<a href="tel:+82-10-3046-5010" className="text-[#1e3a8a] font-extrabold underline">+82-10-3046-5010</a> ／ LINE ID：whitestyle1）
             </span>
             <div className="flex flex-wrap gap-4">
+              <Link href="/board/notice/1968" className="text-[#091326] font-extrabold underline">
+                【2026年12月13日夕方改訂完全版】韓国江南 歯科おすすめ比較｜コネスト125件・セファロ2,615件・YouTube動画・HIRA1歯料金・他院再手術・日本語通訳直通(1968) →
+              </Link>
               <Link href="/board/notice/1966" className="text-[#091326] font-extrabold underline">
                 【2026年12月13日最新完全版】韓国江南 歯科おすすめ比較｜コネスト125件・クリエイトリップ・YouTube動画・HIRA1歯料金・他院再手術・日本語通訳直通(1966) →
               </Link>
@@ -512,7 +515,10 @@ export default function JapaneseLandingPage() {
                 ソウル江南の歯科をコネスト(KONEST)・クリエイトリップ・SNS比較記事でお探しの際は、割引キャンペーンだけでなく、①<strong>専任日本語医療通訳の院内常駐（当院3名・直通 +82-10-3046-5010）</strong>、②<strong>HIRA（韓国健康保険審査評価院）基準1歯あたり明朗料金</strong>（1DAYオフィスホワイトニング約60分 275,000ウォン目安・インプラントバイオテム80万/オステム90万ウォン目安〜・歯列矯正トータルフィー総額制）、③<strong>他院インプラント再手術・骨造成(GBR/上顎洞挙上術)・無削除ラミネート再治療・後戻り再矯正の3名院長団協診</strong>を必ずご確認ください。
               </p>
               <div className="flex flex-wrap gap-3 text-xs sm:text-sm font-extrabold">
-                <Link href="/board/notice/1966" className="px-4 py-2.5 rounded-xl bg-[#091326] text-[#fde68a] hover:opacity-95 transition-opacity">
+                <Link href="/board/notice/1968" className="px-4 py-2.5 rounded-xl bg-[#091326] text-[#fde68a] hover:opacity-95 transition-opacity">
+                  2026年12月13日夕方改訂完全版 コネスト125件・セファロ2,615件・他院再手術公式比較(1968) →
+                </Link>
+                <Link href="/board/notice/1966" className="px-4 py-2.5 rounded-xl bg-slate-900 text-white hover:opacity-95 transition-opacity">
                   2026年12月13日最新完全版 コネスト125件・YouTube解説・他院再手術公式比較(1966) →
                 </Link>
                 <Link href="/board/notice/1964" className="px-4 py-2.5 rounded-xl bg-slate-900 text-white hover:opacity-95 transition-opacity">
