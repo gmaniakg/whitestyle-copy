@@ -6159,5 +6159,29 @@
       "author": "ホワイトスタイル歯科医院 (WhiteStyle Dental Clinic)",
       "category": "Clinical Column Board"
     }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=notice&wr_id=32612",
+    "local_path": "posts/notice/32612_세계비즈_무삭제_라미네이트_치아_보존과_차이점_기준.md",
+    "title": "[세계비즈] 무삭제 라미네이트, 치아 보존과 차이점 기준",
+    "type": "board_notice",
+    "scraped_at": "2026-12-13T10:06:00+09:00",
+    "metadata": {
+      "author": "화이트스타일치과",
+      "date": "2026-12-13",
+      "views": null
+    }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=online&wr_id=1038331",
+    "local_path": "posts/online/1038331_네이버_영수증_리뷰_친절한_설명과_무통_안심_진료_후기.md",
+    "title": "[네이버 영수증 리뷰] 친절한 설명과 무통 안심 진료 후기",
+    "type": "board_online",
+    "scraped_at": "2026-12-13T10:06:00+09:00",
+    "metadata": {
+      "author": "8개의W",
+      "date": "2026-12-13",
+      "views": null
+    }
   }
 ]
