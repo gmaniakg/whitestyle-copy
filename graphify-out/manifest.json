@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "extracted_data/metadata.json": {
-    "mtime": 1796980242.935999,
-    "seen": 1796980397.172878,
-    "ast_hash": "fe3da1ce380ffed9f07019de7be45683",
+    "mtime": 1797120597.414975,
+    "seen": 1797120761.0133557,
+    "ast_hash": "e2ad5ecebe1b636d71f808b7e16dd7f1",
     "semantic_hash": ""
   },
   "next.config.ts": {
@@ -402,9 +402,9 @@
     "semantic_hash": ""
   },
   "src/app/board/notice/page.tsx": {
-    "mtime": 1796980218.611643,
-    "seen": 1796980397.1738777,
-    "ast_hash": "8c67d73258221bb3930856e4dfcff935",
+    "mtime": 1797120587.4179327,
+    "seen": 1797120761.0133557,
+    "ast_hash": "631e83644885dc2f33c43ad32c377739",
     "semantic_hash": ""
   },
   "src/app/board/page.tsx": {
@@ -438,9 +438,9 @@
     "semantic_hash": ""
   },
   "src/app/ja/page.tsx": {
-    "mtime": 1796980218.8514624,
-    "seen": 1796980397.1738777,
-    "ast_hash": "4cc18cfcb472a1f0b75b1b5acdceab58",
+    "mtime": 1797120587.5437317,
+    "seen": 1797120761.0133557,
+    "ast_hash": "6afb55e78f7c5c18f3fb0027a0d5ad0c",
     "semantic_hash": ""
   },
   "src/app/layout.tsx": {
@@ -492,9 +492,9 @@
     "semantic_hash": "74193d8a81ed42ffe6162f12f1a17c92"
   },
   "src/app/sitemap.ts": {
-    "mtime": 1796980229.1496937,
-    "seen": 1796980397.1738777,
-    "ast_hash": "5b66816ac61301b832ce555ed5d163f9",
+    "mtime": 1797120587.6040268,
+    "seen": 1797120761.0133557,
+    "ast_hash": "1c0b21ae59be79efee13de78fccfc6fb",
     "semantic_hash": ""
   },
   "src/app/treatments/[id]/page.tsx": {
@@ -3421,15 +3421,15 @@
     "semantic_hash": ""
   },
   "public/llms-full.txt": {
-    "mtime": 1796980229.0428238,
-    "seen": 1796980397.1748774,
-    "ast_hash": "a06803023a79341a44dc40220cddcde5",
+    "mtime": 1797120603.870961,
+    "seen": 1797120761.015935,
+    "ast_hash": "ac120b2fefefb794117021391f000bb4",
     "semantic_hash": ""
   },
   "public/llms.txt": {
-    "mtime": 1796980229.0068052,
-    "seen": 1796980397.1748774,
-    "ast_hash": "805f22e04cb68776e2167bfd04cf4cd7",
+    "mtime": 1797120596.5388992,
+    "seen": 1797120761.015935,
+    "ast_hash": "85421bc1bcd8be170dbea31004815243",
     "semantic_hash": ""
   },
   "public/robots.txt": {
@@ -11791,9 +11791,9 @@
     "semantic_hash": ""
   },
   "src/components/ClinicalSummarySection.tsx": {
-    "mtime": 1796980218.5277984,
-    "seen": 1796980397.1738777,
-    "ast_hash": "d3af58a7d595f00ee11c39bd6f60180a",
+    "mtime": 1797120564.3472705,
+    "seen": 1797120761.0133557,
+    "ast_hash": "c5d3d6b95806565a6596ab54a8ca0739",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/32596_\uacf5\uc9c0_\ubc15\uc131\ud0dc_\ud654\ubc31_\uae30\uc99d_\ucca0\ub9dd_\ud68c\ud654_\uc804\uc2dc_\ubc0f_\uad6c\uc785_\ubb38\uc758_\uc548\ub0b4.md": {
@@ -11833,9 +11833,9 @@
     "semantic_hash": ""
   },
   "src/app/_views/HomeView.tsx": {
-    "mtime": 1796861419.695596,
-    "seen": 1796861594.6321414,
-    "ast_hash": "976a35275be6637a13b99f1a69d95e4a",
+    "mtime": 1797120587.5625246,
+    "seen": 1797120761.0133557,
+    "ast_hash": "88cb73348a30e5f02322126e306fdafe",
     "semantic_hash": ""
   },
   "src/app/_views/PressView.tsx": {
@@ -11989,9 +11989,9 @@
     "semantic_hash": ""
   },
   "src/app/ja/orthodontics/page.tsx": {
-    "mtime": 1796429408.0,
-    "seen": 1796548778.5237904,
-    "ast_hash": "3edfcaefc1ec57ff7315b1b5f648e7c6",
+    "mtime": 1797004229.9877844,
+    "seen": 1797120761.0133557,
+    "ast_hash": "d5ca270c097ab33c7b5205e7192118ba",
     "semantic_hash": ""
   },
   "src/app/ja/whitening/page.tsx": {
@@ -14887,9 +14887,9 @@
     "semantic_hash": ""
   },
   "src/app/compare/page.tsx": {
-    "mtime": 1796980218.6890352,
-    "seen": 1796980397.1738777,
-    "ast_hash": "559fb0e3ea4ebf9b293c91957e5a0ac4",
+    "mtime": 1797120587.43333,
+    "seen": 1797120761.0133557,
+    "ast_hash": "0a8dc6570877c6411be89e8d95524362",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1924_\uac15\ub0a8\uc5ed_\uce58\uc544\uad50\uc815_\uc784\ud50c\ub780\ud2b8_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\ud655\uc778_\uae30\uc900.md": {
@@ -15175,9 +15175,9 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1946_2026\u5e7412\u6708_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081\u6bd4\u8f03_\u77ef\u6b63_\u30a4\u30f3\u30d7\u30e9\u30f3\u30c8\u518d\u624b\u8853_\u9aa8\u79fb\u690d_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_1DAY\u30db\u30ef\u30a4\u30c8\u30cb\u30f3\u30b0_\u30b3\u30cd\u30b9\u30c8\u53e3\u30b3\u30df_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1796861396.4625275,
-    "seen": 1796861594.6321414,
-    "ast_hash": "e218dc481fb1b62a056bd3b69a5f59e4",
+    "mtime": 1797120564.3027754,
+    "seen": 1797120761.0133557,
+    "ast_hash": "d29ad4f38baa75e57621aa07f7bf2e2e",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/32606_\uba54\ub514\uceec\ud22c\ub370\uc774_\uce58\uc8fc\uc9c8\ud658_\uc784\ud50c\ub780\ud2b8_\uc2dc\uc220_\uc804_\uc8fc\uc758\uc0ac\ud56d\uacfc_\uc0ac\ud6c4\uad00\ub9ac.md": {
@@ -15391,9 +15391,9 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1954_2026\u5e7412\u6708\u6700\u65b0\u516c\u5f0f\u6bd4\u8f03_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_HIRA1\u6b6f\u6599\u91d1_\u30b3\u30cd\u30b9\u30c8\u53e3\u30b3\u30df_1DAY_\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1796980243.1709416,
-    "seen": 1796980397.1738777,
-    "ast_hash": "1b83ce3fba352a4a0c2615492ff5b837",
+    "mtime": 1797120564.33114,
+    "seen": 1797120761.0133557,
+    "ast_hash": "2a9e067a5fb7af083e57a538c58d0f8a",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1955_\uac15\ub0a8_\uce58\uc544\uad50\uc815_1983\uac74_\ub450\ubd80\uacc4\uce21_\uc784\uc0c1_\ud1b5\uacc4_\ub9ac\ud3ec\ud2b8.md": {
@@ -15502,6 +15502,24 @@
     "mtime": 1796980201.444281,
     "seen": 1796980397.1738777,
     "ast_hash": "d73a892fdeb02d7bf8301b07ad8a39e4",
+    "semantic_hash": ""
+  },
+  "src/components/JaVideoGallery.tsx": {
+    "mtime": 1797004177.3425248,
+    "seen": 1797120761.0133557,
+    "ast_hash": "1892f4634695f6362d925cfc67a08b53",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1965_2026\ub144_12\uc6d4_13\uc77c_\uac15\ub0a8\uc5ed_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\uc784\ud50c\ub780\ud2b8_\uc7ac\uc218\uc220_\ubf08\uc774\uc2dd_\uc804\uccb4\uc784\ud50c\ub780\ud2b8_\uc131\uc778_\uc7ac\uad50\uc815_\ubb34\uc0ad\uc81c_\ub77c\ubbf8\ub124\uc774\ud2b8_\uc7ac\uc2dc\uc220_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\ubc31\uc11c.md": {
+    "mtime": 1797120551.3557527,
+    "seen": 1797120761.0133557,
+    "ast_hash": "4e5005d332e3fbd8eeb235493a2463bb",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1966_2026\u5e7412\u670813\u65e5\u6700\u65b0\u5b8c\u5168\u7248_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_\u30b3\u30cd\u30b9\u30c8125\u4ef6_\u30af\u30ea\u30a8\u30a4\u30c8\u30ea\u30c3\u30d7_YouTube\u52d5\u753b_HIRA1\u6b6f\u6599\u91d1_1DAY_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_\u4ed6\u9662\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
+    "mtime": 1797120551.3724864,
+    "seen": 1797120761.0133557,
+    "ast_hash": "dbb0647150b0b6bf8d3e7220dd457b40",
     "semantic_hash": ""
   },
   "public/awards/\ud14d\uc2a4\ud2b8 10.txt": {
@@ -15814,6 +15832,30 @@
     "mtime": 1794317260.0,
     "seen": 1795047369.5258045,
     "ast_hash": "ed1bced4fe471908eb61d48f134d2d88",
+    "semantic_hash": ""
+  },
+  "public/images/ja-videos/jp-3d-simulator.jpg": {
+    "mtime": 1797001870.4526076,
+    "seen": 1797120761.015935,
+    "ast_hash": "1535922d767e6d33e03f10f07beba466",
+    "semantic_hash": ""
+  },
+  "public/images/ja-videos/jp-3directors-team.jpg": {
+    "mtime": 1797001838.2435267,
+    "seen": 1797120761.015935,
+    "ast_hash": "454f5392caafb569f9528aaa4c998088",
+    "semantic_hash": ""
+  },
+  "public/images/ja-videos/jp-ceph-1983.jpg": {
+    "mtime": 1797001837.9521606,
+    "seen": 1797120761.015935,
+    "ast_hash": "701bc7f09e0a209c21be4e9ae7e3d9de",
+    "semantic_hash": ""
+  },
+  "public/images/ja-videos/jp-director-kim.jpg": {
+    "mtime": 1797001838.8321877,
+    "seen": 1797120761.015935,
+    "ast_hash": "d890b02f167d14239560dfddacdcdf77",
     "semantic_hash": ""
   },
   "package-lock.json": {
