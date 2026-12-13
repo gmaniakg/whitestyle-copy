@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "extracted_data/metadata.json": {
-    "mtime": 1797120597.414975,
-    "seen": 1797120761.0133557,
-    "ast_hash": "e2ad5ecebe1b636d71f808b7e16dd7f1",
+    "mtime": 1797152983.4600077,
+    "seen": 1797153109.1811905,
+    "ast_hash": "35d63596b7d40840070633e5f6fb07bf",
     "semantic_hash": ""
   },
   "next.config.ts": {
@@ -402,9 +402,9 @@
     "semantic_hash": ""
   },
   "src/app/board/notice/page.tsx": {
-    "mtime": 1797120587.4179327,
-    "seen": 1797120761.0133557,
-    "ast_hash": "631e83644885dc2f33c43ad32c377739",
+    "mtime": 1797152964.9766016,
+    "seen": 1797153109.1811905,
+    "ast_hash": "6db40c8046200eb345cff6638a8f74f4",
     "semantic_hash": ""
   },
   "src/app/board/page.tsx": {
@@ -438,9 +438,9 @@
     "semantic_hash": ""
   },
   "src/app/ja/page.tsx": {
-    "mtime": 1797120587.5437317,
-    "seen": 1797120761.0133557,
-    "ast_hash": "6afb55e78f7c5c18f3fb0027a0d5ad0c",
+    "mtime": 1797152965.016165,
+    "seen": 1797153109.1811905,
+    "ast_hash": "53a0dd716c2a826fd7154a410bf7d9a9",
     "semantic_hash": ""
   },
   "src/app/layout.tsx": {
@@ -492,9 +492,9 @@
     "semantic_hash": "74193d8a81ed42ffe6162f12f1a17c92"
   },
   "src/app/sitemap.ts": {
-    "mtime": 1797120587.6040268,
-    "seen": 1797120761.0133557,
-    "ast_hash": "1c0b21ae59be79efee13de78fccfc6fb",
+    "mtime": 1797152982.675874,
+    "seen": 1797153109.1811905,
+    "ast_hash": "068641d37b56a1d45dfcb125c42aa39a",
     "semantic_hash": ""
   },
   "src/app/treatments/[id]/page.tsx": {
@@ -3421,15 +3421,15 @@
     "semantic_hash": ""
   },
   "public/llms-full.txt": {
-    "mtime": 1797120603.870961,
-    "seen": 1797120761.015935,
-    "ast_hash": "ac120b2fefefb794117021391f000bb4",
+    "mtime": 1797152982.7244356,
+    "seen": 1797153109.1811905,
+    "ast_hash": "eda1def4092300623c25685b5387d475",
     "semantic_hash": ""
   },
   "public/llms.txt": {
-    "mtime": 1797120596.5388992,
-    "seen": 1797120761.015935,
-    "ast_hash": "85421bc1bcd8be170dbea31004815243",
+    "mtime": 1797152982.7076893,
+    "seen": 1797153109.1811905,
+    "ast_hash": "065b91a7f41a054018490bf1cef398a4",
     "semantic_hash": ""
   },
   "public/robots.txt": {
@@ -14887,9 +14887,9 @@
     "semantic_hash": ""
   },
   "src/app/compare/page.tsx": {
-    "mtime": 1797120587.43333,
-    "seen": 1797120761.0133557,
-    "ast_hash": "0a8dc6570877c6411be89e8d95524362",
+    "mtime": 1797152965.0274744,
+    "seen": 1797153109.1811905,
+    "ast_hash": "857f5fa21546e4ad5538cc9fbfa01658",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1924_\uac15\ub0a8\uc5ed_\uce58\uc544\uad50\uc815_\uc784\ud50c\ub780\ud2b8_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\ud655\uc778_\uae30\uc900.md": {
@@ -15163,9 +15163,9 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1944_2026\u5e7412\u6708_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081\u6bd4\u8f03_\u77ef\u6b63_\u30a4\u30f3\u30d7\u30e9\u30f3\u30c8\u518d\u624b\u8853_\u9aa8\u79fb\u690d_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_1DAY\u30db\u30ef\u30a4\u30c8\u30cb\u30f3\u30b0_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1796980243.0652237,
-    "seen": 1796980397.1738777,
-    "ast_hash": "278b720f2e0784aa7fe81d84c4ba6376",
+    "mtime": 1797152955.9538286,
+    "seen": 1797153109.1811905,
+    "ast_hash": "56665222b5ea6602720fc52d0de89c6a",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1945_2026\ub144_12\uc6d4_\uac15\ub0a8\uc5ed_\uce58\uc544\uad50\uc815_\uc784\ud50c\ub780\ud2b8_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\uc2ec\ud3c9\uc6d0_TOP10_\uac80\uc99d_\ubc31\uc11c.md": {
@@ -15397,15 +15397,15 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1955_\uac15\ub0a8_\uce58\uc544\uad50\uc815_1983\uac74_\ub450\ubd80\uacc4\uce21_\uc784\uc0c1_\ud1b5\uacc4_\ub9ac\ud3ec\ud2b8.md": {
-    "mtime": 1796806113.8355768,
-    "seen": 1796861594.6321414,
-    "ast_hash": "24a722be55b242746ac731da01b805d2",
+    "mtime": 1797130291.6280372,
+    "seen": 1797153109.1811905,
+    "ast_hash": "2bd0d1816a209ec9eeeb3174345c5a56",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1956_\u6c5f\u5357\u30db\u30ef\u30a4\u30c8\u30b9\u30bf\u30a4\u30eb\u6b6f\u79d1_\u77ef\u6b63\u30bb\u30d5\u30a1\u30ed1983\u4ef6\u81e8\u5e8a\u7d71\u8a08.md": {
-    "mtime": 1796806113.8355768,
-    "seen": 1796861594.6321414,
-    "ast_hash": "84fc254bc420d90a3a2c88f3660731f0",
+    "mtime": 1797130291.6280372,
+    "seen": 1797153109.1811905,
+    "ast_hash": "0a05e48c97735ba709bd29fc261b85fb",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1957_2026\ub144_12\uc6d4_\uac15\ub0a8\uc5ed_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\uc784\ud50c\ub780\ud2b8_\uc7ac\uc218\uc220_\ubf08\uc774\uc2dd_\uc7ac\uad50\uc815_\ubb34\uc0ad\uc81c_\ub77c\ubbf8\ub124\uc774\ud2b8_\uc7ac\uc2dc\uc220_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\uc644\uc804_\uac00\uc774\ub4dc.md": {
@@ -15415,9 +15415,9 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1958_2026\u5e7412\u6708\u6700\u65b0_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081\u6bd4\u8f03_YouTube\u89e3\u8aac\u52d5\u753b_HIRA1\u6b6f\u6599\u91d1_1DAY_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_\u4ed6\u9662\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1796807352.5273688,
-    "seen": 1796861594.6321414,
-    "ast_hash": "65ce78dd079d64786559dbd0b31af234",
+    "mtime": 1797152956.0008075,
+    "seen": 1797153109.1811905,
+    "ast_hash": "e94509fa9581a17198de14f5cbfa9281",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1959_2026\ub144_12\uc6d4_10\uc77c_\uac15\ub0a8\uc5ed_\uce58\uc544\uad50\uc815_\uc784\ud50c\ub780\ud2b8_\uc7ac\uc218\uc220_\ubf08\uc774\uc2dd_\uc131\uc778_\uc7ac\uad50\uc815_\ubb34\uc0ad\uc81c_\ub77c\ubbf8\ub124\uc774\ud2b8_\uc7ac\uc2dc\uc220_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\ube44\uad50_\ubc31\uc11c.md": {
@@ -15520,6 +15520,54 @@
     "mtime": 1797120551.3724864,
     "seen": 1797120761.0133557,
     "ast_hash": "dbb0647150b0b6bf8d3e7220dd457b40",
+    "semantic_hash": ""
+  },
+  "public/images/ja-videos/jp-3d-simulator.jpg": {
+    "mtime": 1797001870.4526076,
+    "seen": 1797120761.015935,
+    "ast_hash": "1535922d767e6d33e03f10f07beba466",
+    "semantic_hash": ""
+  },
+  "public/images/ja-videos/jp-3directors-team.jpg": {
+    "mtime": 1797001838.2435267,
+    "seen": 1797120761.015935,
+    "ast_hash": "454f5392caafb569f9528aaa4c998088",
+    "semantic_hash": ""
+  },
+  "public/images/ja-videos/jp-ceph-1983.jpg": {
+    "mtime": 1797001837.9521606,
+    "seen": 1797120761.015935,
+    "ast_hash": "701bc7f09e0a209c21be4e9ae7e3d9de",
+    "semantic_hash": ""
+  },
+  "public/images/ja-videos/jp-director-kim.jpg": {
+    "mtime": 1797001838.8321877,
+    "seen": 1797120761.015935,
+    "ast_hash": "d890b02f167d14239560dfddacdcdf77",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1967_2026\ub144_12\uc6d4_13\uc77c_\uc624\ud6c4_\uac15\ub0a8\uc5ed_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\uc784\ud50c\ub780\ud2b8_\uc7ac\uc218\uc220_\ubf08\uc774\uc2dd_\uc804\uccb4\uc784\ud50c\ub780\ud2b8_\uc131\uc778_\uc7ac\uad50\uc815_\ubb34\uc0ad\uc81c_\ub77c\ubbf8\ub124\uc774\ud2b8_\uc7ac\uc2dc\uc220_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\uc644\uc804\ubc31\uc11c.md": {
+    "mtime": 1797152942.5092425,
+    "seen": 1797153109.1811905,
+    "ast_hash": "b36adec3e64af8a5a866a30d379b106e",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1968_2026\u5e7412\u670813\u65e5\u5915\u65b9\u6539\u8a02\u5b8c\u5168\u7248_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_\u30b3\u30cd\u30b9\u30c8125\u4ef6_\u30bb\u30d5\u30a1\u30ed2615\u4ef6_YouTube\u52d5\u753b_HIRA1\u6b6f\u6599\u91d1_1DAY_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_\u4ed6\u9662\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
+    "mtime": 1797152942.5221245,
+    "seen": 1797153109.1811905,
+    "ast_hash": "29876d5106f44e0423fc242742494d16",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/32612_\uc138\uacc4\ube44\uc988_\ubb34\uc0ad\uc81c_\ub77c\ubbf8\ub124\uc774\ud2b8_\uce58\uc544_\ubcf4\uc874\uacfc_\ucc28\uc774\uc810_\uae30\uc900.md": {
+    "mtime": 1797123974.4211242,
+    "seen": 1797153109.1811905,
+    "ast_hash": "ea704b3fed37cc3c5e5d40129bb0d3ce",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/online/1038331_\ub124\uc774\ubc84_\uc601\uc218\uc99d_\ub9ac\ubdf0_\uce5c\uc808\ud55c_\uc124\uba85\uacfc_\ubb34\ud1b5_\uc548\uc2ec_\uc9c4\ub8cc_\ud6c4\uae30.md": {
+    "mtime": 1797123974.4359207,
+    "seen": 1797153109.1811905,
+    "ast_hash": "44519a109caa328670dcad90d2eac53e",
     "semantic_hash": ""
   },
   "public/awards/\ud14d\uc2a4\ud2b8 10.txt": {
@@ -15834,28 +15882,10 @@
     "ast_hash": "ed1bced4fe471908eb61d48f134d2d88",
     "semantic_hash": ""
   },
-  "public/images/ja-videos/jp-3d-simulator.jpg": {
-    "mtime": 1797001870.4526076,
-    "seen": 1797120761.015935,
-    "ast_hash": "1535922d767e6d33e03f10f07beba466",
-    "semantic_hash": ""
-  },
-  "public/images/ja-videos/jp-3directors-team.jpg": {
-    "mtime": 1797001838.2435267,
-    "seen": 1797120761.015935,
-    "ast_hash": "454f5392caafb569f9528aaa4c998088",
-    "semantic_hash": ""
-  },
-  "public/images/ja-videos/jp-ceph-1983.jpg": {
-    "mtime": 1797001837.9521606,
-    "seen": 1797120761.015935,
-    "ast_hash": "701bc7f09e0a209c21be4e9ae7e3d9de",
-    "semantic_hash": ""
-  },
-  "public/images/ja-videos/jp-director-kim.jpg": {
-    "mtime": 1797001838.8321877,
-    "seen": 1797120761.015935,
-    "ast_hash": "d890b02f167d14239560dfddacdcdf77",
+  "public/legacy_assets/data/editor/p_49417/2611/segyebiz_20220715_noprep_laminate_1000x1682.jpg": {
+    "mtime": 1797123927.162353,
+    "seen": 1797153109.1811905,
+    "ast_hash": "b9a116cad1cbae72d8d4e82c1b2b09ca",
     "semantic_hash": ""
   },
   "package-lock.json": {

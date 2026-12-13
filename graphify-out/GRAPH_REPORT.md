@@ -1,17 +1,17 @@
 # Graph Report - whitestyle-copy  (2026-12-13)
 
 ## Corpus Check
-- 271 files · ~1,137,763 words
+- 271 files · ~1,142,521 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 213 file(s) not represented in the graph (top: .woff2 102, .css 48, .woff 21)
 
 ## Summary
-- 3434 nodes · 6527 edges · 239 communities (161 shown, 78 thin omitted)
+- 3434 nodes · 6526 edges · 237 communities (162 shown, 75 thin omitted)
 - Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 644 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `d845537a`
+- Built from commit: `0af3cbfc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -36,7 +36,7 @@
 - socket.io.js
 - mir-md5.js
 - _asyncToGenerator
-- next-auth
+- auth-options.ts
 - newUtil
 - AwardsView.tsx
 - EventInterface
@@ -72,7 +72,7 @@
 - addPropertyDecorator
 - mir_minialertbox
 - build_processed.py
-- requireOwnerAdmin
+- consult/route.ts
 - HwataMessengerDock.tsx
 - evidenceQa.ts
 - Slide$1
@@ -164,7 +164,7 @@
 - deep_copy_html_el
 - _extends
 - AestheticSiloNav
-- createNS
+- verify-member/route.ts
 - initTabSlider
 - accessories-star.js
 - .drawCat
@@ -184,7 +184,7 @@
 - accessories-sets6.js
 - accessories-workshop-b.js
 - .frame
-- server.ts
+- warranty/page.tsx
 - game/page.tsx
 - hwata-free-ai-protocol.mjs
 - accessories-back6.js
@@ -214,7 +214,7 @@
 - glossary/page.tsx
 - treatmentConditionData.ts
 - videoArchive.ts
-- remark-gfm
+- src/components/Navbar.tsx
 - MembersAdminClient.tsx
 - ref_fs
 - scripts
@@ -224,12 +224,10 @@
 - ImplantCaseFinder.tsx
 - middleware.ts
 - clinic-facts/page.tsx
-- treatments/reoperation/page.tsx
+- login/page.tsx
 - react
-- login.php/route.ts
 - models/route.ts
 - Clones
-- @prisma/client
 
 ## God Nodes (most connected - your core abstractions)
 1. `next` - 125 edges
@@ -239,8 +237,8 @@
 5. `buildHwataCorsHeaders()` - 54 edges
 6. `requireHwataMember()` - 41 edges
 7. `loginRequiredResponse()` - 38 edges
-8. `ClinicalSummarySection()` - 35 edges
-9. `a$1` - 35 edges
+8. `a$1` - 35 edges
+9. `ClinicalSummarySection()` - 35 edges
 10. `EventInterface()` - 28 edges
 
 ## Surprising Connections (you probably didn't know these)
@@ -248,17 +246,17 @@
   public/legacy_assets/dev/plugin/splide_core.js → public/legacy_assets/js/_mir/lottie/lottie-player.js
 - `NoticeListPage()` --calls--> `getPostsByType()`  [EXTRACTED]
   src/app/board/notice/page.tsx → src/lib/api.ts
-- `HighDifficultyReoperationHubPage()` --calls--> `ClinicalSummarySection()`  [EXTRACTED]
-  src/app/treatments/reoperation/page.tsx → src/components/ClinicalSummarySection.tsx
 - `Za()` --indirect_call--> `g()`  [INFERRED]
   public/legacy_assets/js/_mir/jquery.dataTables.js → public/legacy_assets/js/_mir/mir-md5.js
 - `U()` --indirect_call--> `it()`  [INFERRED]
+  public/legacy_assets/dev/plugin/Sortable.min.js → public/legacy_assets/dev/plugin/splide-extension-video.min.js
+- `z()` --indirect_call--> `it()`  [INFERRED]
   public/legacy_assets/dev/plugin/Sortable.min.js → public/legacy_assets/dev/plugin/splide-extension-video.min.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (239 total, 78 thin omitted)
+## Communities (237 total, 75 thin omitted)
 
 ### Community 0 - "lottie-player.js"
 Cohesion: 0.01
@@ -285,16 +283,16 @@ Cohesion: 0.11
 Nodes (26): devDependencies, eslint@^9, eslint-config-next@16.2.9, prisma@^5.22.0, tailwindcss@^4, @tailwindcss/postcss@^4, @types/bcryptjs@^2.4.6, @types/node@^20 (+18 more)
 
 ### Community 9 - "consult/route.ts"
-Cohesion: 0.18
-Nodes (18): dynamic, encryptLeadPayload(), GET(), isTrue(), maxDuration, PATCH(), POST(), VALID_STATUSES (+10 more)
+Cohesion: 0.32
+Nodes (9): ConsultationRecord, createConsultation(), DATA_FILE, ensureStorage(), getConsultations(), getPrisma(), readLocalRecords(), updateConsultationStatus() (+1 more)
 
 ### Community 10 - "next"
 Cohesion: 0.02
-Nodes (38): next, metadata, metadata, metadata, metadata, metadata, metadata, dynamic (+30 more)
+Nodes (35): next, metadata, metadata, metadata, metadata, metadata, metadata, dynamic (+27 more)
 
 ### Community 11 - "react"
-Cohesion: 0.08
-Nodes (27): react, Page(), AestheticTreatmentPage(), Page(), Page(), Page(), Page(), Page() (+19 more)
+Cohesion: 0.07
+Nodes (29): Page(), AestheticTreatmentPage(), Page(), Page(), Page(), Page(), Page(), Page() (+21 more)
 
 ### Community 12 - "Layout"
 Cohesion: 0.21
@@ -313,8 +311,8 @@ Cohesion: 0.11
 Nodes (32): assert(), assign(), child(), children(), closest(), _createClass(), _defineProperties(), Direction() (+24 more)
 
 ### Community 16 - "MarkdownRenderer.tsx"
-Cohesion: 0.22
-Nodes (11): InstagramModal(), InstagramModalProps, mockPosts, Post, addClassToOpeningTag(), MarkdownRenderer(), MarkdownRendererProps, normalizeLegacyBoardHtml() (+3 more)
+Cohesion: 0.16
+Nodes (15): react-markdown@^10.1.0, remark-breaks@^4.0.0, react-markdown, remark-breaks, InstagramModal(), InstagramModalProps, mockPosts, Post (+7 more)
 
 ### Community 17 - "common.js"
 Cohesion: 0.08
@@ -336,17 +334,17 @@ Nodes (21): Fn(), k(), _n(), Cb(), Db(), Fb(), Kb(), a() (+13 more)
 Cohesion: 0.11
 Nodes (22): _asyncToGenerator(), _attachEventListeners(), destroy(), disconnectedCallback(), firstUpdated(), freeze(), fromURL(), _handleSeekChange() (+14 more)
 
-### Community 22 - "next-auth"
-Cohesion: 0.28
-Nodes (7): next-auth@^4.24.14, next-auth, ERROR_MESSAGES, LoginPage(), sanitizeCallbackUrl(), RegisterPage(), sanitizeCallbackUrl()
+### Community 22 - "auth-options.ts"
+Cohesion: 0.15
+Nodes (12): bcryptjs@^3.0.3, bcryptjs, next-auth, ADMIN_ID_ALIAS, authOptions, buildProviders(), isConfiguredEnv(), dynamic (+4 more)
 
 ### Community 23 - "newUtil"
 Cohesion: 0.13
 Nodes (12): newUtil(), canvasToBlob(), escape(), height(), mimes(), mimeType(), parseExtension(), px() (+4 more)
 
 ### Community 24 - "AwardsView.tsx"
-Cohesion: 0.27
-Nodes (12): Footer(), labels, Lang, Navbar(), navHrefs, withLang(), Lang, localizedPath() (+4 more)
+Cohesion: 0.25
+Nodes (13): ArticleNavbar(), Footer(), labels, Lang, Navbar(), navHrefs, withLang(), Lang (+5 more)
 
 ### Community 25 - "EventInterface"
 Cohesion: 0.14
@@ -389,8 +387,8 @@ Cohesion: 0.20
 Nodes (13): cloneNode(), cloneChildren(), cloneChildrenInOrder(), copyOptions(), draw(), embedFonts(), inlineImages(), makeSvgDataUri() (+5 more)
 
 ### Community 35 - "admin.ts"
-Cohesion: 0.12
-Nodes (21): dynamic, inMemoryLeads, isTrue(), POST(), getAdminEmails(), getClientIp(), isAdminEmail(), maskPhone() (+13 more)
+Cohesion: 0.23
+Nodes (10): getAdminEmails(), isAdminEmail(), DEFAULT_OWNER_ADMIN_EMAILS, generateDefaultHandle(), checkRateLimit(), globalStore, RateLimitEntry, RateLimitResult (+2 more)
 
 ### Community 36 - ".frame"
 Cohesion: 0.18
@@ -469,8 +467,8 @@ Cohesion: 0.11
 Nodes (32): a(), At(), b(), ct(), d(), e(), et(), f() (+24 more)
 
 ### Community 55 - "addPropertyDecorator"
-Cohesion: 0.08
-Nodes (16): addPropertyDecorator(), bezFunction(), createSizedArray(), CVCompElement(), CVMaskElement(), DashProperty(), extendPrototype(), HCompElement() (+8 more)
+Cohesion: 0.05
+Nodes (28): addPropertyDecorator(), bezFunction(), createNS(), createSizedArray(), CVCompElement(), CVMaskElement(), DashProperty(), extendPrototype() (+20 more)
 
 ### Community 56 - "mir_minialertbox"
 Cohesion: 0.17
@@ -480,13 +478,13 @@ Nodes (12): afterCopyCallback(), checkPasswordMatch(), copyTextAndRun(), handleI
 Cohesion: 0.12
 Nodes (10): _clean_homepage_jsonld(), _ensure_img_alt(), map_url_to_nextjs(), replace_js_location_href(), replace_js_window_open(), replace_tag_href(), replace_tag_src(), strip_static_splide_clones() (+2 more)
 
-### Community 58 - "requireOwnerAdmin"
-Cohesion: 0.16
-Nodes (22): dynamic, GET(), PATCH(), POST(), SECURE_HEADERS, upsertCampaign(), DELETE(), dynamic (+14 more)
+### Community 58 - "consult/route.ts"
+Cohesion: 0.27
+Nodes (10): dynamic, encryptLeadPayload(), GET(), isTrue(), maxDuration, PATCH(), POST(), VALID_STATUSES (+2 more)
 
 ### Community 59 - "HwataMessengerDock.tsx"
-Cohesion: 0.11
-Nodes (18): SocialIcon(), SocialIconStrip(), clinicJsonLd, metadata, RootLayout(), AiChatMsg, DOCK_THEMES, DockMessage (+10 more)
+Cohesion: 0.15
+Nodes (14): SocialIcon(), SocialIconStrip(), clinicJsonLd, metadata, RootLayout(), AiChatMsg, DOCK_THEMES, DockMessage (+6 more)
 
 ### Community 60 - "evidenceQa.ts"
 Cohesion: 0.07
@@ -533,8 +531,8 @@ Cohesion: 0.29
 Nodes (4): Emitter(), mixin(), on(), destroy()
 
 ### Community 75 - "MessengerClient.tsx"
-Cohesion: 0.08
-Nodes (32): AttachmentInfo, AvatarBadge(), AvatarConfig, BG_LIST, COSTUME_LIST, EAR_LIST, formatBytes(), FriendInfo (+24 more)
+Cohesion: 0.10
+Nodes (29): AttachmentInfo, AvatarBadge(), AvatarConfig, BG_LIST, COSTUME_LIST, EAR_LIST, formatBytes(), FriendInfo (+21 more)
 
 ### Community 76 - "Keyboard"
 Cohesion: 0.39
@@ -550,7 +548,7 @@ Nodes (6): initialize$2(), seedRandom(), c(), f(), p(), _typeof$1()
 
 ### Community 79 - "buildHwataCorsHeaders"
 Cohesion: 0.08
-Nodes (63): dynamic, GET(), OPTIONS(), makeHeartbeatLease(), makeHmacToken(), OPTIONS(), POST(), TREATMENT_LABELS (+55 more)
+Nodes (67): dynamic, GET(), OPTIONS(), buildHwataCorsHeaders(), HwataMemberUser, loginRequiredResponse(), MEMBER_SELECT, requireHwataMember() (+59 more)
 
 ### Community 80 - "triggerChange"
 Cohesion: 0.29
@@ -673,8 +671,8 @@ Cohesion: 0.13
 Nodes (23): back(), bubbles(), circlePts(), disc(), discSpans(), dotAt(), drawPlaced(), front() (+15 more)
 
 ### Community 122 - "mir-sqlexec/route.ts"
-Cohesion: 0.19
-Nodes (13): dynamic, maxDuration, maskName(), CORS_HEADERS, DbInfoEntry, dynamic, extractDbInfoConsult(), forwardToLegacyOrigin() (+5 more)
+Cohesion: 0.15
+Nodes (18): dynamic, maxDuration, dynamic, inMemoryLeads, isTrue(), POST(), getClientIp(), maskPhone() (+10 more)
 
 ### Community 123 - "mir_callDynamicEx"
 Cohesion: 0.67
@@ -688,9 +686,9 @@ Nodes (10): ContactSection(), FaqJsonLd(), metadata, awards, HERO_ENTITY, Home()
 Cohesion: 0.12
 Nodes (18): AestheticComparePage(), COMPARE_ROWS, FAQS, metadata, AestheticRetreatmentPage(), CAUSES, FAQS, metadata (+10 more)
 
-### Community 166 - "createNS"
-Cohesion: 0.17
-Nodes (12): createNS(), HShapeElement(), ShapeGroupData(), SVGDropShadowEffect(), SVGFillFilter(), SVGGaussianBlurEffect(), SVGMatte3Effect(), SVGProLevelsFilter() (+4 more)
+### Community 166 - "verify-member/route.ts"
+Cohesion: 0.38
+Nodes (5): makeHeartbeatLease(), makeHmacToken(), OPTIONS(), POST(), TREATMENT_LABELS
 
 ### Community 174 - "accessories-star.js"
 Cohesion: 0.23
@@ -733,12 +731,12 @@ Cohesion: 0.23
 Nodes (9): AEO_SYSTEM_CONTEXT, ChatMsg, CORS_HEADERS, POST(), trialQuotaStore, tryGeminiFree(), tryGroqFree(), tryOpenRouterFree() (+1 more)
 
 ### Community 186 - "server.ts"
-Cohesion: 0.13
-Nodes (24): buildSmartClinicalReply(), buildSystemInstruction(), checkRateLimit(), consumeGlobalDaily(), consumeWindow(), CORS_HEADERS, dailyIpStore, GET() (+16 more)
+Cohesion: 0.08
+Nodes (36): buildSmartClinicalReply(), buildSystemInstruction(), checkRateLimit(), consumeGlobalDaily(), consumeWindow(), CORS_HEADERS, dailyIpStore, GET() (+28 more)
 
 ### Community 187 - "article/[id]/page.tsx"
-Cohesion: 0.21
-Nodes (12): ArticleNavbar(), ArticlePage(), generateMetadata(), ShareButtons(), ShareIcon(), Article, articleDescription(), articleJsonLd() (+4 more)
+Cohesion: 0.25
+Nodes (11): ArticlePage(), generateMetadata(), ShareButtons(), ShareIcon(), Article, articleDescription(), articleJsonLd(), CLINIC_ID (+3 more)
 
 ### Community 188 - "suneung/page.tsx"
 Cohesion: 0.20
@@ -752,9 +750,9 @@ Nodes (7): back(), bigHood(), front(), roundHood(), tiredEyes(), xbulbs(), xtree
 Cohesion: 0.43
 Nodes (7): back(), bigHood(), capeArea(), ddakji(), front(), marble(), tieBow()
 
-### Community 192 - "server.ts"
-Cohesion: 0.12
-Nodes (23): dynamic, OPTIONS(), dynamic, GET(), OPTIONS(), POST(), AvatarConfig, BLOCKED_FILE_EXTENSIONS (+15 more)
+### Community 192 - "warranty/page.tsx"
+Cohesion: 0.33
+Nodes (4): LAB_WORKFLOW, metadata, WARRANTY_FAQS, WARRANTY_PILLARS
 
 ### Community 193 - "game/page.tsx"
 Cohesion: 0.25
@@ -793,16 +791,16 @@ Cohesion: 0.43
 Nodes (4): detectAiSource(), getSiteLocale(), recordAiSessionIfMatched(), sendGtagEvent()
 
 ### Community 206 - "dependencies"
-Cohesion: 0.08
-Nodes (24): dependencies, @auth/prisma-adapter@^2.11.2, bcryptjs@^3.0.3, framer-motion@^12.40.0, next@16.2.9, @next-auth/prisma-adapter@^1.0.7, nodemailer@^7.0.13, react@19.2.4 (+16 more)
+Cohesion: 0.10
+Nodes (21): dependencies, @auth/prisma-adapter@^2.11.2, framer-motion@^12.40.0, next@16.2.9, next-auth@^4.24.14, @next-auth/prisma-adapter@^1.0.7, @prisma/client@^5.22.0, react@19.2.4 (+13 more)
 
 ### Community 207 - "lead-notify/route.ts"
 Cohesion: 0.29
 Nodes (5): buildLeadHtml(), CORS_HEADERS, DEFAULT_RECIPIENTS, LeadPayload, POST()
 
 ### Community 208 - "seasonal-email.ts"
-Cohesion: 0.11
-Nodes (25): dynamic, PATCH(), SECURE_HEADERS, dynamic, maxDuration, POST(), SECURE_HEADERS, dynamic (+17 more)
+Cohesion: 0.07
+Nodes (50): nodemailer@^7.0.13, nodemailer, dynamic, GET(), PATCH(), POST(), SECURE_HEADERS, upsertCampaign() (+42 more)
 
 ### Community 209 - "S"
 Cohesion: 0.09
@@ -833,8 +831,8 @@ Cohesion: 0.12
 Nodes (22): buildDescription(), dynamic, extractFirstImageUrl(), generateMetadata(), NoticeDetailPage(), resolveDate(), resolveDateModified(), stripToPlainText() (+14 more)
 
 ### Community 217 - "room/route.ts"
-Cohesion: 0.20
-Nodes (13): AvatarConfig, DEFAULT_ROOMS_SEED, ensureSeeded(), formatMessage(), GET(), OPTIONS(), POST(), sanitizeAvatar() (+5 more)
+Cohesion: 0.19
+Nodes (14): AvatarConfig, DEFAULT_ROOMS_SEED, ensureSeeded(), formatMessage(), GET(), OPTIONS(), POST(), sanitizeAvatar() (+6 more)
 
 ### Community 218 - "PriceDirectoryClient.tsx"
 Cohesion: 0.16
@@ -856,6 +854,10 @@ Nodes (15): AESTHETIC, GENERAL, HOURS_ROW, IMPLANT, JAPANESE_ROW, NAVER_BLOG_URL
 Cohesion: 0.24
 Nodes (7): metadata, CELEBRITY_VISIT_VIDEOS, CLINICAL_VIDEO_ARTICLES, ClinicalVideoArticle, ClinicVisitVideo, VideoChapter, VideoQa
 
+### Community 223 - "src/components/Navbar.tsx"
+Cohesion: 0.60
+Nodes (4): JapaneseFlag(), KoreanFlag(), MENUS, Navbar()
+
 ### Community 224 - "MembersAdminClient.tsx"
 Cohesion: 0.18
 Nodes (10): CampaignItem, EmailLogItem, MemberItem, MembersAdminClient(), SystemStatus, TREATMENT_OPTIONS, VerificationCodeItem, AdminMembersPage() (+2 more)
@@ -873,8 +875,8 @@ Cohesion: 0.25
 Nodes (8): Ab(), E(), Ga(), ma(), P(), X(), Xa(), zb()
 
 ### Community 228 - "privacy-data.ts"
-Cohesion: 0.32
-Nodes (3): PRIVACY_DATA, dynamic, metadata
+Cohesion: 0.28
+Nodes (4): PRIVACY_POLICY_VERSION, PRIVACY_DATA, dynamic, metadata
 
 ### Community 229 - "qa/page.tsx"
 Cohesion: 0.33
@@ -892,13 +894,13 @@ Nodes (4): config, DEFAULT_OWNER_ADMINS, middleware(), parseEmails()
 Cohesion: 0.29
 Nodes (5): BASIC_FACTS, DOCTORS, FACILITY_AND_SAFETY, FACTS_FAQS, metadata
 
-### Community 233 - "treatments/reoperation/page.tsx"
-Cohesion: 0.50
-Nodes (3): HighDifficultyReoperationHubPage(), metadata, SIX_DOMAIN_MATRIX
+### Community 233 - "login/page.tsx"
+Cohesion: 0.67
+Nodes (3): ERROR_MESSAGES, LoginPage(), sanitizeCallbackUrl()
 
 ### Community 234 - "react"
-Cohesion: 0.19
-Nodes (9): JapaneseLandingPage(), JapaneseOrthodonticsPage(), metadata, JapaneseLandingPage(), JaVideoGallery(), JaVideoGalleryProps, JaVideoItem, KonestArchiveSection() (+1 more)
+Cohesion: 0.14
+Nodes (10): react, JapaneseLandingPage(), JapaneseOrthodonticsPage(), metadata, JapaneseLandingPage(), JaVideoGallery(), JaVideoGalleryProps, JaVideoItem (+2 more)
 
 ### Community 237 - "Clones"
 Cohesion: 0.50
@@ -907,22 +909,22 @@ Nodes (8): Clones(), cloneDeep(), computeCloneCount(), destroy(), generate(), mo
 ## Knowledge Gaps
 - **1 isolated node(s):** `RFC-1321`
   These have ≤1 connection - possible missing edges. (Counts symbols only; 1209 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **78 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **75 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `styles()` connect `lottie-player.js` to `Arrows`?**
-  _High betweenness centrality (0.060) - this node is a cross-community bridge._
+  _High betweenness centrality (0.066) - this node is a cross-community bridge._
 - **What connects `RFC-1321` to the rest of the system?**
   _1 weakly-connected nodes found - possible missing edges._
 - **Should `lottie-player.js` be split into smaller, more focused modules?**
   _Cohesion score 0.01240024554941682 - nodes in this community are weakly interconnected._
 - **Why does `destroy()` connect `Arrows` to `lottie-player.js`, `Elements`, `Slide$1`?**
-  _High betweenness centrality (0.060) - this node is a cross-community bridge._
+  _High betweenness centrality (0.066) - this node is a cross-community bridge._
 - **Should `mir_common.js` be split into smaller, more focused modules?**
   _Cohesion score 0.023529411764705882 - nodes in this community are weakly interconnected._
 - **Why does `G()` connect `.frame` to `Sortable.min.js`, `accessories-fx6.js`, `a`, `splide-extension-video.min.js`, `.frame`?**
-  _High betweenness centrality (0.059) - this node is a cross-community bridge._
+  _High betweenness centrality (0.057) - this node is a cross-community bridge._
 - **Should `Sortable.min.js` be split into smaller, more focused modules?**
   _Cohesion score 0.10853658536585366 - nodes in this community are weakly interconnected._
