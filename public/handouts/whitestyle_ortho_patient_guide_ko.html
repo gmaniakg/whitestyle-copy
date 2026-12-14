@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>화이트스타일치과 쉬운 치아교정 가이드</title>
+  <meta name="description" content="강남역 33년 전통 화이트스타일치과의원의 중학생도 쉽게 이해하는 치아교정 원리, 입술선, 치료 순서 안내서입니다." />
+  <style>
+    :root {
+      --bg-page: #F5F2EB;
+      --bg-sheet: #FFFFFF;
+      --bg-tint: #FAF8F3;
+      --bg-jade-soft: #ECF4F2;
+      --bg-gold-soft: #F9F4E9;
+      --ink-primary: #16212A;
+      --ink-secondary: #3D4A56;
+      --ink-muted: #5F6C77;
+      --jade: #0E4F46;
+      --jade-dark: #093831;
+      --gold: #A98249;
+      --border: #DDD6C8;
+      --border-strong: #C5BBA7;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --shadow-sheet: 0 2px 6px rgba(22, 33, 42, 0.05), 0 18px 40px rgba(22, 33, 42, 0.08);
+      --font-sans: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      --font-serif: "Batang", "Noto Serif KR", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 28px 16px 48px;
+      background: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 0 auto 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar-note {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      font-weight: 600;
+    }
+
+    .btn-print {
+      appearance: none;
+      border: 1px solid var(--jade);
+      background: var(--jade);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .btn-print:hover { opacity: 0.92; transform: translateY(-1px); }
+    .btn-print:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+    .sheet {
+      max-width: 210mm;
+      margin: 0 auto 24px;
+      background: var(--bg-sheet);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sheet);
+      padding: 16mm 15mm 14mm;
+    }
+
+    /* Header */
+    .doc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid var(--jade);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      margin: 0 0 4px;
+      text-transform: uppercase;
+    }
+
+    .doc-title {
+      margin: 0;
+      font-size: 26px;
+      line-height: 1.25;
+      color: var(--ink-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .doc-subtitle {
+      margin: 6px 0 0;
+      font-size: 15px;
+      color: var(--ink-secondary);
+    }
+
+    .crest-box {
+      text-align: right;
+      flex-shrink: 0;
+      border-left: 2px solid var(--border);
+      padding-left: 14px;
+    }
+
+    .crest-years {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--jade);
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .crest-caption {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 4px;
+      font-weight: 600;
+    }
+
+    /* Callout Intro */
+    .lead-box {
+      background: var(--bg-jade-soft);
+      border-left: 4px solid var(--jade);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 15px;
+      color: var(--ink-primary);
+    }
+
+    .lead-box strong { color: var(--jade-dark); }
+
+    /* Section Headings */
+    .sec {
+      margin-bottom: 20px;
+      break-inside: avoid;
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: var(--radius-sm);
+      background: var(--jade);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 800;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sec-title {
+      margin: 0;
+      font-size: 19px;
+      color: var(--ink-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .sec-desc {
+      margin: 0 0 12px;
+      font-size: 15px;
+      color: var(--ink-secondary);
+    }
+
+    /* 3-col Jaw Cards */
+    .jaw-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .jaw-card {
+      background: var(--bg-tint);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .jaw-badge {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 2px 8px;
+      border-radius: var(--radius-sm);
+      background: var(--jade);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .jaw-badge.gold { background: var(--gold); }
+    .jaw-badge.slate { background: #2C4962; }
+
+    .jaw-card h3 {
+      margin: 0;
+      font-size: 16px;
+      color: var(--ink-primary);
+    }
+
+    .jaw-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    .jaw-stat {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border-strong);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--jade-dark);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* E-line & Profile Visual */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.05fr 1.25fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .diagram-box {
+      background: var(--bg-tint);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .diagram-caption {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      text-align: center;
+      font-weight: 600;
+    }
+
+    .tip-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .tip-item {
+      background: var(--bg-sheet);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .tip-item > strong {
+      display: block;
+      font-size: 15px;
+      color: var(--ink-primary);
+      margin-bottom: 3px;
+    }
+
+    .tip-item span {
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    /* Cohort Data Table */
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .kpi-box {
+      background: var(--bg-gold-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      text-align: center;
+    }
+
+    .kpi-val {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--jade);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.2;
+    }
+
+    .kpi-lbl {
+      font-size: 12px;
+      color: var(--ink-secondary);
+      margin-top: 3px;
+      font-weight: 600;
+    }
+
+    table.simple-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    table.simple-table th,
+    table.simple-table td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    table.simple-table th {
+      background: var(--bg-jade-soft);
+      color: var(--jade-dark);
+      font-weight: 700;
+    }
+
+    table.simple-table td.num,
+    table.simple-table th.num {
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* 4-Step Timeline */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .step-card {
+      background: var(--bg-tint);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--jade);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+    }
+
+    .step-tag {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .step-card h4 {
+      margin: 0 0 5px;
+      font-size: 15px;
+      color: var(--ink-primary);
+    }
+
+    .step-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.45;
+    }
+
+    /* Promises & FAQ */
+    .promise-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .promise-card {
+      background: var(--bg-jade-soft);
+      border: 1px solid #C8DFDA;
+      border-radius: var(--radius-md);
+      padding: 12px;
+    }
+
+    .promise-card h4 {
+      margin: 0 0 5px;
+      font-size: 15px;
+      color: var(--jade-dark);
+    }
+
+    .promise-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      background: var(--bg-sheet);
+    }
+
+    .faq-q {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--jade-dark);
+      margin: 0 0 4px;
+    }
+
+    .faq-a {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+
+    /* Footer */
+    .doc-footer {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 2px solid var(--jade);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
+    .footer-clinic strong {
+      font-size: 15px;
+      color: var(--ink-primary);
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .footer-contact {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .disclaimer {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      background: var(--bg-tint);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+    }
+
+    @media (max-width: 760px) {
+      .sheet { padding: 20px 16px; }
+      .doc-header, .doc-footer { flex-direction: column; align-items: flex-start; }
+      .crest-box { border-left: 0; padding-left: 0; text-align: left; }
+      .footer-contact { text-align: left; }
+      .jaw-grid, .two-col, .kpi-strip, .steps-grid, .promise-grid, .faq-grid { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      @page { size: A4 portrait; margin: 10mm; }
+      body { background: #FFFFFF; padding: 0; font-size: 13.5px; line-height: 1.45; }
+      .toolbar { display: none !important; }
+      .sheet {
+        max-width: none;
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 0;
+      }
+      .page-break { page-break-before: always; break-before: page; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .btn-print { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span class="toolbar-note">화이트스타일치과의원 환자 상담 배포용 쉬운 치아교정 가이드 (A4 인쇄 최적화)</span>
+    <button type="button" class="btn-print" onclick="window.print()">이 안내서 A4 인쇄 / PDF 저장</button>
+  </div>
+
+  <!-- PAGE 1 -->
+  <article class="sheet">
+    <header class="doc-header">
+      <div>
+        <p class="eyebrow">화이트스타일치과의원 · 1994년 개원 33년 전통</p>
+        <h1 class="doc-title">한눈에 이해하는 나의 치아교정 가이드</h1>
+        <p class="doc-subtitle">어려운 치과 용어 없이, 내 턱 모양과 입술선 변화까지 쉽고 정확하게 알아보세요.</p>
+      </div>
+      <div class="crest-box">
+        <div class="crest-years">33년</div>
+        <div class="crest-caption">1994년 개원<br />강남역 도보 1분</div>
+      </div>
+    </header>
+
+    <div class="lead-box">
+      <strong>치아교정은 단순히 치아만 줄 세우는 치료가 아닙니다.</strong>
+      위·아래 턱뼈의 균형, 앞니 각도, 코끝에서 턱끝으로 이어지는 옆모습(입술선), 그리고 평생 쓸 잇몸 건강까지 함께 맞추는 정밀 치료입니다.
+      화이트스타일치과는 <strong>서울대졸·단국대 외래교수·교정학 박사 김준헌 병원장</strong>을 비롯한 <strong>3명의 전담의가 1:3으로 직접 책임 진료</strong>하며,
+      본원에 축적된 <strong>2,615건의 실제 정밀 계측 데이터</strong>를 바탕으로 나에게 가장 어울리는 계획을 세웁니다.
+    </div>
+
+    <!-- Section 1 -->
+    <section class="sec">
+      <div class="sec-head">
+        <span class="sec-num">1</span>
+        <h2 class="sec-title">내 턱뼈는 어떤 타입일까요? (3가지 기본 턱 모양)</h2>
+      </div>
+      <p class="sec-desc">
+        옆모습 X-ray를 찍으면 위턱과 아래턱의 위치 관계(ANB 각도)를 정확히 알 수 있어요. 윗니가 아랫니를 살짝(약 2mm) 덮어주는 상태가 가장 편안하고 건강한 맞물림입니다.
+      </p>
+
+      <div class="jaw-grid">
+        <div class="jaw-card">
+          <span class="jaw-badge">1급 · 균형형</span>
+          <svg viewBox="0 0 160 88" width="100%" height="80" role="img" aria-label="1급 균형형 턱 모식도">
+            <rect x="4" y="4" width="152" height="80" rx="6" fill="#FFFFFF" stroke="#DDD6C8"/>
+            <path d="M52,18 C72,18 96,24 102,42 L62,42 Z" fill="#ECF4F2" stroke="#0E4F46" stroke-width="2"/>
+            <path d="M52,46 L96,46 C94,64 74,72 52,70 Z" fill="#F9F4E9" stroke="#A98249" stroke-width="2"/>
+            <line x1="102" y1="22" x2="102" y2="66" stroke="#0E4F46" stroke-dasharray="3 3" stroke-width="1.2"/>
+            <text x="128" y="48" font-size="11" font-weight="700" fill="#0E4F46" text-anchor="middle">균형</text>
+          </svg>
+          <h3>위·아래 턱 균형이 좋아요</h3>
+          <p>턱뼈 위치는 정상인데, 치아가 자랄 자리가 부족해 <strong>덧니</strong>가 있거나 사이가 벌어진 경우가 많아요.</p>
+          <div class="jaw-stat">본원 내원 비중 44.2% (1,155건)</div>
+        </div>
+
+        <div class="jaw-card">
+          <span class="jaw-badge gold">2급 · 돌출·무턱 경향</span>
+          <svg viewBox="0 0 160 88" width="100%" height="80" role="img" aria-label="2급 돌출입 및 무턱 경향 모식도">
+            <rect x="4" y="4" width="152" height="80" rx="6" fill="#FFFFFF" stroke="#DDD6C8"/>
+            <path d="M52,18 C78,18 106,24 114,42 L62,42 Z" fill="#F9F4E9" stroke="#A98249" stroke-width="2"/>
+            <path d="M52,46 L86,46 C84,64 68,72 52,70 Z" fill="#ECF4F2" stroke="#0E4F46" stroke-width="2"/>
+            <line x1="90" y1="30" x2="112" y2="30" stroke="#A98249" stroke-width="2"/>
+            <text x="132" y="48" font-size="11" font-weight="700" fill="#A98249" text-anchor="middle">앞쪽</text>
+          </svg>
+          <h3>윗턱이 나왔거나 아랫턱이 작아요</h3>
+          <p>입을 다물 때 턱끝에 힘이 들어가거나(호두턱), <strong>돌출입</strong>처럼 보이기 쉬워 입술선 조절이 중요해요.</p>
+          <div class="jaw-stat">본원 내원 비중 38.0% (994건)</div>
+        </div>
+
+        <div class="jaw-card">
+          <span class="jaw-badge slate">3급 · 주걱턱 경향</span>
+          <svg viewBox="0 0 160 88" width="100%" height="80" role="img" aria-label="3급 주걱턱 경향 모식도">
+            <rect x="4" y="4" width="152" height="80" rx="6" fill="#FFFFFF" stroke="#DDD6C8"/>
+            <path d="M52,18 C70,18 88,24 92,42 L62,42 Z" fill="#ECF4F2" stroke="#0E4F46" stroke-width="2"/>
+            <path d="M52,46 L112,46 C108,66 82,72 52,70 Z" fill="#EEF2F6" stroke="#2C4962" stroke-width="2"/>
+            <text x="132" y="48" font-size="11" font-weight="700" fill="#2C4962" text-anchor="middle">반대</text>
+          </svg>
+          <h3>아랫턱이 위턱보다 앞쪽이에요</h3>
+          <p>아랫니가 윗니보다 앞으로 나오는 <strong>반대교합</strong>이 잘 생기며, 치아 각도와 턱 균형을 세심하게 살펴야 해요.</p>
+          <div class="jaw-stat">본원 내원 비중 17.8% (466건)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="sec">
+      <div class="sec-head">
+        <span class="sec-num">2</span>
+        <h2 class="sec-title">코끝~턱끝 '입술선(E-line)'과 앞니 각도가 왜 중요할까요?</h2>
+      </div>
+      <div class="two-col">
+        <div class="diagram-box">
+          <svg viewBox="0 0 240 190" width="100%" height="170" role="img" aria-label="코끝에서 턱끝으로 이어지는 입술선 E-line 설명 그림">
+            <rect x="2" y="2" width="236" height="186" rx="6" fill="#FFFFFF" stroke="#DDD6C8"/>
+            <!-- Soft profile curve -->
+            <path d="M98,18 C114,22 122,44 122,60 L152,96 C154,100 148,105 134,107 C144,114 144,121 132,126 C142,132 140,141 128,146 C135,156 132,170 116,174 L76,174" fill="#FAF8F3" stroke="#16212A" stroke-width="2.2" stroke-linecap="round"/>
+            <!-- E-line -->
+            <line x1="152" y1="96" x2="128" y2="172" stroke="#0E4F46" stroke-width="2.2" stroke-dasharray="5 3"/>
+            <!-- Lip markers -->
+            <circle cx="141" cy="117" r="4" fill="#A98249"/>
+            <circle cx="137" cy="136" r="4" fill="#A98249"/>
+            <!-- Annotations -->
+            <text x="160" y="96" font-size="11" font-weight="700" fill="#0E4F46">코끝</text>
+            <text x="148" y="121" font-size="11" font-weight="700" fill="#A98249">윗입술 (살짝 안쪽)</text>
+            <text x="145" y="140" font-size="11" font-weight="700" fill="#A98249">아랫입술 (선에 근접)</text>
+            <text x="136" y="172" font-size="11" font-weight="700" fill="#0E4F46">턱끝</text>
+            <text x="20" y="34" font-size="12" font-weight="800" fill="#0E4F46">심미 기준선</text>
+            <text x="20" y="50" font-size="11" fill="#5F6C77">(E-line)</text>
+          </svg>
+          <div class="diagram-caption">코끝과 턱끝을 자로 이은 선이 바로 '입술선(E-line)'입니다.</div>
+        </div>
+
+        <div class="tip-list">
+          <div class="tip-item">
+            <strong>입술이 기준선 밖으로 많이 나오면 (돌출입)</strong>
+            <span>앞니가 앞으로 뻐드러져 있으면 입술도 함께 밀려나와 화난 인상이나 입이 안 다물어지는 느낌이 생깁니다. 앞니 각도를 부드럽게 세워주면 옆모습이 한결 편안해져요.</span>
+          </div>
+          <div class="tip-item">
+            <strong>반대로 너무 많이 집어넣으면 (옥니 주의)</strong>
+            <span>입술이 기준선보다 안쪽인데 무리하게 치아를 뒤로 당기면 입이 합죽해 보이고 나이가 들어 보일 수 있습니다. 그래서 <strong>빼지 않고 맞추는 정밀 각도 조절</strong>이 꼭 필요해요.</span>
+          </div>
+          <div class="tip-item">
+            <strong>얼굴 길이(고각·저각)도 함께 봅니다</strong>
+            <span>얼굴이 길고 잇몸이 잘 보이는 타입(고각)과 턱 힘이 세고 깊게 물리는 타입(저각)은 치아가 움직이는 속도가 다르기 때문에, 처음부터 맞춤 힘 조절로 안전하게 진행합니다.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="sec" style="margin-bottom:0;">
+      <div class="sec-head">
+        <span class="sec-num">3</span>
+        <h2 class="sec-title">화이트스타일치과 33년 실제 데이터로 보는 치료 변화</h2>
+      </div>
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <div class="kpi-val">2,615건</div>
+          <div class="kpi-lbl">정밀 두부계측 아카이브</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val">651쌍</div>
+          <div class="kpi-lbl">실제 치료 전·후 비교 데이터</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val">83.5%</div>
+          <div class="kpi-lbl">성인 교정(만 18세+) 비중</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val">1:3</div>
+          <div class="kpi-lbl">전담의 3인 책임 진료</div>
+        </div>
+      </div>
+      <table class="simple-table">
+        <thead>
+          <tr>
+            <th>초진 입술·골격 유형</th>
+            <th class="num">실제 비교 사례</th>
+            <th class="num">윗앞니 각도 변화</th>
+            <th class="num">윗입술 변화</th>
+            <th class="num">아랫입술 변화</th>
+            <th>쉽게 풀어보면?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>입술 돌출형 (돌출입)</strong></td>
+            <td class="num">211쌍</td>
+            <td class="num">-6.8°</td>
+            <td class="num">-1.3 mm</td>
+            <td class="num">-1.7 mm</td>
+            <td>뻐드러진 앞니가 세워지며 입술이 부드럽게 들어가요.</td>
+          </tr>
+          <tr>
+            <td><strong>입술 후퇴형 (옥니 주의)</strong></td>
+            <td class="num">73쌍</td>
+            <td class="num">+0.0°</td>
+            <td class="num">+0.4 mm</td>
+            <td class="num">+1.2 mm</td>
+            <td>입이 꺼지지 않도록 자연스러운 볼륨을 지켜줘요.</td>
+          </tr>
+          <tr>
+            <td><strong>골격성 2급 (무턱·돌출)</strong></td>
+            <td class="num">257쌍</td>
+            <td class="num">-6.2°</td>
+            <td class="num">-0.8 mm</td>
+            <td class="num">-0.5 mm</td>
+            <td>위·아래 턱 격차(ANB)를 줄이고 옆선을 정돈해요.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </article>
+
+  <!-- PAGE 2 -->
+  <article class="sheet page-break">
+    <!-- Section 4 -->
+    <section class="sec">
+      <div class="sec-head">
+        <span class="sec-num">4</span>
+        <h2 class="sec-title">교정 치료는 어떤 순서로 진행되나요?</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-tag">STEP 01 · 첫 방문</div>
+          <h4>정밀 검사 &amp; 맞춤 진단</h4>
+          <p>3D CT, 옆모습 X-ray, 구강 스캔으로 턱뼈와 잇몸뼈 두께를 측정하고, 나와 비슷한 실제 사례를 보며 치료 계획을 설명받습니다.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-tag">STEP 02 · 시작</div>
+          <h4>충치·잇몸 점검 &amp; 장치 부착</h4>
+          <p>필요시 치주과 전문의와 잇몸 건강을 먼저 챙긴 뒤, 본인에게 알맞은 장치(세라믹·클리피씨·투명교정 등)를 부착합니다.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-tag">STEP 03 · 4~6주 간격</div>
+          <h4>정기 내원 &amp; 미세 조절</h4>
+          <p>한 달에 한 번 내원해 치아가 계획대로 움직이는지 확인하고, 원장단이 직접 철사 장력과 맞물림을 세밀하게 맞춥니다.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-tag">STEP 04 · 완성</div>
+          <h4>장치 제거 &amp; 유지관리</h4>
+          <p>예쁘게 자리 잡은 치아가 다시 돌아가지 않도록 안쪽 고정식·착탈식 유지장치를 장착하고, 3·6·12개월 정기 검진으로 지켜드립니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5 -->
+    <section class="sec">
+      <div class="sec-head">
+        <span class="sec-num">5</span>
+        <h2 class="sec-title">아프지 않고 안전하게 끝내는 화이트스타일 3가지 약속</h2>
+      </div>
+      <div class="promise-grid">
+        <div class="promise-card">
+          <h4>1. 3단계 통증 완화 마취 시스템</h4>
+          <p>도포 마취 → 가글·무통 마취기 → 저자극 정밀 시술의 3단계 프로토콜로 미니스크류나 발치가 필요한 순간에도 통증 부담을 최소화합니다.</p>
+        </div>
+        <div class="promise-card">
+          <h4>2. 치주과 전문의 3인 원장단 협진</h4>
+          <p>교정학 박사 김준헌 병원장 · 이봉진 대표원장 · 보건복지부 인증 치주과 전문의 박선혜 원장이 협진해 성인 잇몸 퇴축과 치근 건강을 끝까지 살핍니다.</p>
+        </div>
+        <div class="promise-card">
+          <h4>3. 1:3 책임 진료 &amp; 중간 교체 없음</h4>
+          <p>상담부터 장치 부착, 마무리, 유지관리까지 3명의 전담 의료진이 1:3으로 끝까지 책임지며 33년 동안 한자리를 지켜온 진료 안정성을 약속합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6 -->
+    <section class="sec">
+      <div class="sec-head">
+        <span class="sec-num">6</span>
+        <h2 class="sec-title">상담실에서 가장 많이 묻는 질문 Q&amp;A</h2>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <p class="faq-q">Q1. 교정 장치를 붙이면 많이 아픈가요?</p>
+          <p class="faq-a">처음 붙인 날과 와이어를 교체한 뒤 2~3일 정도 뻐근한 느낌이 생길 수 있어요. 부드러운 음식을 드시면 대부분 1주일 안에 금세 적응됩니다.</p>
+        </div>
+        <div class="faq-item">
+          <p class="faq-q">Q2. 무조건 건강한 치아를 뽑아야(발치) 하나요?</p>
+          <p class="faq-a">아닙니다. 입술 돌출이 심하지 않다면 작은 고정장치(미니스크류)로 전체 치아를 살짝 뒤로 보내는 비발치 교정이 가능합니다. 정밀 검사 후 꼭 필요한 경우에만 발치를 권해드립니다.</p>
+        </div>
+        <div class="faq-item">
+          <p class="faq-q">Q3. 전체 기간은 보통 얼마나 걸리나요?</p>
+          <p class="faq-a">앞니 부분교정은 약 3~6개월, 전체 비발치 교정은 약 12~18개월, 발치가 포함된 돌출입 교정은 약 18~24개월 정도 소요되며 개인의 뼈 단단함과 협조도에 따라 달라집니다.</p>
+        </div>
+        <div class="faq-item">
+          <p class="faq-q">Q4. 교정이 끝난 뒤 치아가 다시 틀어지지 않나요?</p>
+          <p class="faq-a">치아 주변 잇몸 섬유가 새로운 자리에 적응하는 기간이 필요해요. 유지장치를 안내드린 시간대로 꾸준히 착용하고 정기 검진을 받으시면 예쁜 배열을 오래 유지할 수 있습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checklist -->
+    <section class="sec" style="margin-bottom:0;">
+      <div class="sec-head">
+        <span class="sec-num">✓</span>
+        <h2 class="sec-title">오늘 상담에서 원장님께 꼭 여쭤볼 3가지 체크</h2>
+      </div>
+      <table class="simple-table">
+        <tbody>
+          <tr>
+            <td style="width:32%;"><strong>1. 나의 턱뼈·입술선 타입</strong></td>
+            <td>□ 1급 균형형 &nbsp;&nbsp; □ 2급 돌출·무턱 경향 &nbsp;&nbsp; □ 3급 주걱턱 경향 &nbsp;&nbsp; / &nbsp;&nbsp; 입술선: □ 균형 □ 돌출 □ 후퇴</td>
+          </tr>
+          <tr>
+            <td><strong>2. 추천 치료 방식 &amp; 기간</strong></td>
+            <td>□ 비발치 교정 &nbsp;&nbsp; □ 발치 교정 &nbsp;&nbsp; □ 부분 교정 &nbsp;&nbsp; / &nbsp;&nbsp; 예상 기간: 약 ________ 개월 (내원 ____ 주 간격)</td>
+          </tr>
+          <tr>
+            <td><strong>3. 원장님 맞춤 메모</strong></td>
+            <td style="height:44px;"></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div class="disclaimer">
+      ※ 본 안내서의 통계 수치는 1994년 개원 이래 화이트스타일치과의원에 축적된 비식별화 두부계측 아카이브(2,615건, 치료 전·후 비교 651쌍)의 집단 평균값입니다.
+      실제 치아 이동량과 얼굴 변화는 개인의 골격·연조직 두께·연령·잇몸 상태에 따라 다르므로, 반드시 3D CT 정밀 진단 후 의료진과 개별 상담하시기 바랍니다.
+    </div>
+
+    <footer class="doc-footer">
+      <div class="footer-clinic">
+        <strong>화이트스타일치과의원 (1994년 개원 · 33년 전통)</strong>
+        <div>서울특별시 강남구 강남대로92길 17 (역삼동 819-10) 대승빌딩 B1·1·2층</div>
+        <div>지하철 강남역 11번·12번 출구 도보 1분 · 김준헌 병원장 · 이봉진 대표원장 · 박선혜 원장(치주과 전문의)</div>
+      </div>
+      <div class="footer-contact">
+        <div><strong>대표상담</strong> 1577-7287 · 02-569-7528</div>
+        <div><strong>공식 홈페이지</strong> www.whitestyle.com</div>
+        <div><strong>카카오톡 상담</strong> 화이트스타일치과의원</div>
+      </div>
+    </footer>
+  </article>
+</body>
+</html>
