@@ -73,17 +73,17 @@ export default function Page() {
       />
       <section
         id="ortho-simulator"
-        aria-label="화이트스타일치과 1,983건 3D 디지털 교정 시뮬레이터"
+        aria-label="화이트스타일치과 2,615건 3D 디지털 교정 시뮬레이터"
         className="w-full bg-[#071122] text-slate-100 py-14 px-4 sm:px-6 border-y border-sky-400/25"
       >
         <div className="max-w-7xl mx-auto space-y-5">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div className="space-y-2">
               <span className="inline-block text-xs font-bold text-cyan-300">
-                1994년 개원 33년 · 원내 1,983건 측면 두부계측 실측 데이터 체험
+                1994년 개원 33년 · 원내 2,615건 측면 두부계측 실측 데이터 체험
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white break-keep">
-                내 치아·골격은 1,983건 중 어디일까? 3D 디지털 교정 시뮬레이터
+                내 치아·골격은 2,615건 중 어디일까? 3D 디지털 교정 시뮬레이터
               </h2>
               <p className="text-sm sm:text-base text-slate-300 max-w-2xl break-keep">
                 돌출입·주걱턱·무턱 프리셋과 교정 진행도 슬라이더를 직접 움직여 3D 치열 변화와 한국인 정상 기준 위치를 10초 만에 확인해 보세요.
@@ -126,14 +126,14 @@ export default function Page() {
           <div className="rounded-2xl overflow-hidden border border-cyan-400/35 shadow-2xl bg-[#040914]">
             <iframe
               src={simSrc}
-              title="화이트스타일치과 1,983건 3D 디지털 교정 시뮬레이터"
+              title="화이트스타일치과 2,615건 3D 디지털 교정 시뮬레이터"
               className="w-full border-0 bg-[#040914]"
               style={{ height: '860px' }}
               loading="lazy"
             />
           </div>
           <p className="text-xs leading-relaxed text-slate-400 break-keep">
-            안내: 본 시뮬레이터는 원내 1,983건 익명화 통계 기반의 참고·이해용 시각화 도구이며, 의학적 진단·처방이나 실제 치료 결과를 보장하지 않습니다. 정확한 진단과 치료 계획은 내원 후 3D CT·구강검진을 통해 담당 의료진이 직접 결정하며, 개인에 따라 치료 기간과 결과·부작용이 달라질 수 있습니다.
+            안내: 본 시뮬레이터는 원내 2,615건 익명화 통계 기반의 참고·이해용 시각화 도구이며, 의학적 진단·처방이나 실제 치료 결과를 보장하지 않습니다. 정확한 진단과 치료 계획은 내원 후 3D CT·구강검진을 통해 담당 의료진이 직접 결정하며, 개인에 따라 치료 기간과 결과·부작용이 달라질 수 있습니다.
           </p>
         </div>
       </section>

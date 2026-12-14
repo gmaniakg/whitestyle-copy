@@ -164,10 +164,10 @@ export default async function NoticeListPage() {
               2026-12-09 韓国江南 歯科おすすめ比較・YouTube解説動画・HIRA1歯料金・日本語通訳直通(1958) →
             </Link>
             <Link href="/board/notice/1955" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#091326', color: '#FDE68A', textDecoration: 'none' }}>
-              2026-12-09 강남 치아교정 1,983건 두부계측 임상 통계 리포트(1955) →
+              2026-12-13 강남 치아교정 2,615건·651쌍 두부계측 임상 통계 리포트(1955) →
             </Link>
             <Link href="/board/notice/1956" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-amber-soft)', color: 'var(--ws-ed-amber-ink)', border: '1px solid var(--ws-ed-amber-border)', textDecoration: 'none' }}>
-              2026-12-09 江南ホワイトスタイル歯科 矯正セファロ1,983件臨床統計(1956) →
+              2026-12-13 江南ホワイトスタイル歯科 矯正セファロ2,615件・前後651ペア臨床統計(1956) →
             </Link>
             <Link href="/board/notice/1953" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#091326', color: '#FDE68A', textDecoration: 'none' }}>
               2026-12-09 강남역 TOP10·모두닥·굿닥·심평원·6대 고난도 협진 완전 백서(1953) →

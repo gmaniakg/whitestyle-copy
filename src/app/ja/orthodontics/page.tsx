@@ -74,9 +74,9 @@ export default function JapaneseOrthodonticsPage() {
       {
         '@type': 'VideoObject',
         '@id': 'https://whitestyle.com/ja/orthodontics#video-3d-simulator',
-        name: 'キム・ジュンホン病院長が直接紹介｜10秒で試せる3D矯正シミュレーター無料公開（1,983件）',
+        name: 'キム・ジュンホン病院長が直接紹介｜10秒で試せる3D矯正シミュレーター無料公開（2,615件）',
         description:
-          'ソウル江南ホワイトスタイル歯科の金俊憲病院長が、1,983件のセファロデータに基づく3D矯正シミュレーターを日本語でご案内します。',
+          'ソウル江南ホワイトスタイル歯科の金俊憲病院長が、2,615件のセファロデータに基づく3D矯正シミュレーターを日本語でご案内します。',
         thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-3d-simulator.jpg',
         uploadDate: '2026-12-10T00:29:54+09:00',
         contentUrl: 'https://www.youtube.com/shorts/JdesdGApqsI',
@@ -86,9 +86,9 @@ export default function JapaneseOrthodonticsPage() {
       {
         '@type': 'VideoObject',
         '@id': 'https://whitestyle.com/ja/orthodontics#video-ceph-1983',
-        name: 'ソウル江南 矯正セファロ1,983件統計｜成人91.8%・口ゴボ・ハイアングル精密診断',
+        name: 'ソウル江南 矯正セファロ2,615件統計｜成人83.5%・口ゴボ・ハイアングル精密診断',
         description:
-          '成人矯正91.8%・ハイアングル骨格分析を含む1,983件のセファロ統計データに基づく精密矯正診断基準を日本語で解説します。',
+          '成人矯正83.5%・ハイアングル骨格分析を含む2,615件のセファロ統計データに基づく精密矯正診断基準を日本語で解説します。',
         thumbnailUrl: 'https://whitestyle.com/images/ja-videos/jp-ceph-1983.jpg',
         uploadDate: '2026-12-09T19:55:20+09:00',
         contentUrl: 'https://youtu.be/8C1LL-3GNhI',
@@ -263,13 +263,13 @@ export default function JapaneseOrthodonticsPage() {
         <section id="ortho-jp-videos" className="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 wb-ka wbka">
           <div className="mb-8">
             <span className="inline-block px-3 py-1 rounded-full bg-[#091326] text-[#fde68a] text-xs font-extrabold mb-3">
-              セファロ1,983件データ・日本語動画解説
+              セファロ2,615件データ・日本語動画解説
             </span>
             <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-2 wb-ka wbka">
               金俊憲病院長による矯正精密診断・3Dシミュレーター解説動画
             </h2>
             <p className="text-sm text-slate-600 leading-[1.85]">
-              成人矯正91.8%・口ゴボ・ハイアングル骨格分析の基準と、10秒で試せる3D矯正シミュレーターを日本語ショート動画でご確認いただけます。
+              成人矯正83.5%・口ゴボ・ハイアングル骨格分析の基準と、10秒で試せる3D矯正シミュレーターを日本語ショート動画でご確認いただけます。
             </p>
           </div>
 
@@ -280,14 +280,14 @@ export default function JapaneseOrthodonticsPage() {
               {
                 id: 'JdesdGApqsI',
                 badge: '3D矯正シミュレーター',
-                title: '10秒で試せる3D矯正シミュレーター無料公開（1,983件）',
+                title: '10秒で試せる3D矯正シミュレーター無料公開（2,615件）',
                 href: 'https://www.youtube.com/shorts/JdesdGApqsI',
                 poster: '/images/ja-videos/jp-3d-simulator.jpg',
               },
               {
                 id: '8C1LL-3GNhI',
-                badge: 'セファロ1,983件統計',
-                title: 'ソウル江南 矯正セファロ1,983件統計｜成人91.8%・口ゴボ精密診断',
+                badge: 'セファロ2,615件統計',
+                title: 'ソウル江南 矯正セファロ2,615件統計｜成人83.5%・口ゴボ精密診断',
                 href: 'https://youtu.be/8C1LL-3GNhI',
                 poster: '/images/ja-videos/jp-ceph-1983.jpg',
               },
