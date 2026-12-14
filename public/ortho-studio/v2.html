@@ -162,6 +162,7 @@
       font-weight: 600;
       font-size: 14px;
       padding: 0 16px;
+      white-space: nowrap;
       cursor: pointer;
       border: 1px solid var(--border-strong);
       background-color: var(--bg-elev-2);
@@ -242,6 +243,7 @@
       color: var(--teal);
     }
 
+    a:focus-visible,
     button:focus-visible,
     input:focus-visible,
     select:focus-visible {
@@ -438,7 +440,7 @@
       <div class="xl:col-span-8 space-y-6 min-w-0">
         <!-- Executive Portfolio Summary Header -->
         <div class="ws-card flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div class="space-y-1.5 min-w-0">
+          <div class="space-y-1.5 min-w-0 flex-1">
             <div class="text-sm font-semibold" style="color: var(--gold);" data-i18n="ovKicker">33년 누적 정밀 교정 임상 포트폴리오</div>
             <h2 class="font-display font-bold" data-i18n="ovHeading">2,615건 측면 두부계측 실측 데이터 기반 맞춤형 교정 지표</h2>
             <p class="text-base leading-relaxed max-w-[65ch]" style="color: var(--ink-secondary);" data-i18n="ovLead">
@@ -659,18 +661,18 @@
   
     <!-- PATIENT CONSULTATION CTA BAR -->
     <section class="ws-card no-print" aria-label="화이트스타일치과 교정 정밀 진단 예약">
-      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-        <div class="space-y-1">
-          <div class="text-xs font-semibold" style="color: var(--gold);">1994년 개원 33년 전통 · 김준헌 병원장(교정학 박사) · 이봉진 대표원장 · 박선혜 원장(치주과 전문의) 3인 협진</div>
-          <h3 class="font-display text-lg sm:text-xl font-bold" style="color: var(--ink-primary);">실제 3D CT · 측면 두부계측 정밀 진단으로 나만의 교정 계획을 확인하세요</h3>
-          <p class="text-xs sm:text-sm" style="color: var(--ink-secondary);">서울특별시 강남구 강남대로92길 17 대승빌딩 B1·1·2층 (강남역 11·12번 출구 도보 1분) · 일본어 전담 통역 스태프 3명 상주</p>
+      <div class="flex flex-col gap-5">
+        <div class="min-w-0 max-w-4xl space-y-2 wb-ka">
+          <div class="text-sm font-semibold wb-ka" style="color: var(--gold);" data-i18n="ctaEyebrow">1994년 개원 33년 전통, 김준헌 병원장(교정학 박사), 이봉진 대표원장, 박선혜 원장(치주과 전문의) 3인 협진</div>
+          <h3 class="font-display text-xl sm:text-2xl font-bold leading-snug wb-ka" style="color: var(--ink-primary);" data-i18n="ctaTitle">실제 3D CT · 측면 두부계측 정밀 진단으로 나만의 교정 계획을 확인하세요</h3>
+          <p class="text-sm sm:text-base leading-relaxed wb-ka" style="color: var(--ink-secondary);" data-i18n="ctaAddr">서울특별시 강남구 강남대로92길 17 대승빌딩 B1·1·2층 (강남역 11·12번 출구 도보 1분) · 일본어 전담 통역 스태프 3명 상주</p>
         </div>
-        <div class="flex flex-wrap gap-2.5 shrink-0">
-          <a href="https://booking.naver.com/booking/13/bizes/265482" target="_blank" rel="noopener noreferrer" class="ws-btn ws-btn-gold text-xs sm:text-sm">네이버 빠른 예약 (1분 완료)</a>
-          <a href="https://pf.kakao.com/_Vtxdwl" target="_blank" rel="noopener noreferrer" class="ws-btn text-xs sm:text-sm">카카오톡 1:1 교정 상담</a>
-          <a href="https://line.me/ti/p/~whitestyle1" target="_blank" rel="noopener noreferrer" class="ws-btn text-xs sm:text-sm">LINE 日本語直通 (whitestyle1)</a>
-          <a href="tel:+82-10-3046-5010" class="ws-btn text-xs sm:text-sm">日本語通訳直通 +82-10-3046-5010</a>
-          <a href="tel:1577-7287" class="ws-btn text-xs sm:text-sm">대표전화 1577-7287 / 02-569-7528</a>
+        <div class="flex flex-wrap items-center gap-2.5 pt-4 border-t" style="border-color: var(--border-hairline);">
+          <a href="https://booking.naver.com/booking/13/bizes/265482" target="_blank" rel="noopener noreferrer" class="ws-btn ws-btn-gold whitespace-nowrap" data-i18n="ctaNaver">네이버 빠른 예약 (1분 완료)</a>
+          <a href="https://pf.kakao.com/_Vtxdwl" target="_blank" rel="noopener noreferrer" class="ws-btn whitespace-nowrap" data-i18n="ctaKakao">카카오톡 1:1 교정 상담</a>
+          <a href="https://line.me/ti/p/~whitestyle1" target="_blank" rel="noopener noreferrer" class="ws-btn whitespace-nowrap" data-i18n="ctaLine">LINE 日本語直通 (whitestyle1)</a>
+          <a href="tel:+82-10-3046-5010" class="ws-btn whitespace-nowrap num-tab" data-i18n="ctaJpTel">日本語通訳直通 +82-10-3046-5010</a>
+          <a href="tel:1577-7287" class="ws-btn whitespace-nowrap num-tab" data-i18n="ctaTel">대표전화 1577-7287 / 02-569-7528</a>
         </div>
       </div>
     </section>
@@ -786,6 +788,14 @@
         thInitClass: '초진 분류',
         thPairs: '쌍',
         thYears: '기간',
+        ctaEyebrow: '1994년 개원 33년 전통, 김준헌 병원장(교정학 박사), 이봉진 대표원장, 박선혜 원장(치주과 전문의) 3인 협진',
+        ctaTitle: '실제 3D CT · 측면 두부계측 정밀 진단으로 나만의 교정 계획을 확인하세요',
+        ctaAddr: '서울특별시 강남구 강남대로92길 17 대승빌딩 B1·1·2층 (강남역 11·12번 출구 도보 1분) · 일본어 전담 통역 스태프 3명 상주',
+        ctaNaver: '네이버 빠른 예약 (1분 완료)',
+        ctaKakao: '카카오톡 1:1 교정 상담',
+        ctaLine: 'LINE 日本語直通 (whitestyle1)',
+        ctaJpTel: '日本語通訳直通 +82-10-3046-5010',
+        ctaTel: '대표전화 1577-7287 / 02-569-7528',
         footerClinic: '화이트스타일치과의원',
         footerAddr: '서울특별시 강남구 강남대로92길 17 (역삼동 819-10) 대승빌딩 B1·1·2층 (강남역 11번·12번 출구 도보 1분, 우편번호 06134)',
         footerContact: '대표상담 1577-7287, 02-569-7528 | 日本語通訳スタッフ3名常駐, 直通 +82-10-3046-5010 (LINE whitestyle1)',
@@ -800,7 +810,7 @@
       ja: {
         eyebrow: '1994年開院 創業33年、江南駅11番・12番出口 徒歩1分',
         appTitle: 'ホワイトスタイル歯科医院 デジタル矯正ポートフォリオスタジオ',
-        offlineBadge: '院内セキュリティエンジン',
+        offlineBadge: '2,615件実測データ リアルタイム試算',
         printBtn: 'カウンセリング要約を印刷',
         ovKicker: '33年累計 精密矯正臨床ポートフォリオ',
         ovHeading: '2,615件の側面セファロ実測データで設計するオーダーメイド矯正指標',
@@ -847,6 +857,14 @@
         thInitClass: '初診分類',
         thPairs: 'ペア',
         thYears: '期間',
+        ctaEyebrow: '1994年開院 創業33年 · 矯正学博士キム・ジュンホン病院長 · イ・ボンジン代表院長 · パク・ソンヘ院長（歯周科専門医）3名協診',
+        ctaTitle: '3D CT・側面セファロ精密診断でオーダーメイドの矯正計画をご確認ください',
+        ctaAddr: 'ソウル特別市江南区江南大路92ギル17 デスンビル B1・1・2階（江南駅11・12番出口 徒歩1分） · 日本語専任通訳スタッフ3名常駐',
+        ctaNaver: 'NAVERスピード予約（1分完了）',
+        ctaKakao: 'カカオトーク 1:1 矯正相談',
+        ctaLine: 'LINE 日本語直通 (whitestyle1)',
+        ctaJpTel: '日本語通訳直通 +82-10-3046-5010',
+        ctaTel: '代表電話 1577-7287 / 02-569-7528',
         footerClinic: 'ホワイトスタイル歯科医院',
         footerAddr: 'ソウル特別市江南区江南大路92ギル17 デスンビル B1・1・2階（江南駅11番・12番出口 徒歩1分）',
         footerContact: '日本語通訳スタッフ3名常駐, 直通 +82-10-3046-5010 (LINE whitestyle1) | 代表電話 1577-7287',
