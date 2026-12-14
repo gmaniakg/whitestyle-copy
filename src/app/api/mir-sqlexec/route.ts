@@ -185,6 +185,26 @@ function forwardToLegacyOrigin(
   });
 }
 
+function sanitizeLegacyProxyBody(proxied: {
+  status: number;
+  body: string;
+  contentType: string;
+}): string {
+  if (proxied.status >= 400) {
+    return '';
+  }
+  const body = proxied.body || '';
+  if (
+    /<title>\s*(403|404|500|502|503|forbidden|error)/i.test(body) ||
+    /(You don't have permission to access|ErrorDocument to handle the request|Cloudflare WAF|Jboss\s+[\d.]+|Internal Server Error)/i.test(
+      body
+    )
+  ) {
+    return '';
+  }
+  return body;
+}
+
 export async function OPTIONS() {
   return new NextResponse(null, { status: 204, headers: CORS_HEADERS });
 }
@@ -197,7 +217,7 @@ export async function GET(req: NextRequest) {
     '',
     ''
   );
-  return new NextResponse(proxied.body, {
+  return new NextResponse(sanitizeLegacyProxyBody(proxied), {
     status: 200,
     headers: {
       ...CORS_HEADERS,
@@ -289,14 +309,14 @@ export async function POST(req: NextRequest) {
     });
   }
 
-  // 일반 동적 모듈/팝업 요청은 구 서버로 안전 프록시 (실패 시에도 200 OK 반환해 [cdyex] 방지)
+  // 일반 동적 모듈/팝업 요청은 구 서버로 안전 프록시 (실패·403·WAF 차단 시 빈 200 OK 반환해 에러 HTML 노출 및 [cdyex] 방지)
   const proxied = await forwardToLegacyOrigin(
     'POST',
     legacyPath,
     rawBody,
     contentType
   );
-  return new NextResponse(proxied.body, {
+  return new NextResponse(sanitizeLegacyProxyBody(proxied), {
     status: 200,
     headers: {
       ...CORS_HEADERS,
