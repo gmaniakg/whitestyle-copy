@@ -4,7 +4,7 @@
 * **Author:** ホワイトスタイル歯科医院 (WhiteStyle Dental Clinic)
 * **Original URL:** https://whitestyle.com/bbs/board.php?bo_table=column&wr_id=1958
 * **Date:** 2026-12-09
-* **Date Modified:** 2026-12-13
+* **Date Modified:** 2026-12-14
 
 ---
 
@@ -15,7 +15,7 @@
 <div lang="ja" class="wb-ka wbka" style="font-family:'Yu Gothic','Hiragino Sans','Noto Sans JP',sans-serif;color:#18202C;background:#FAF9F5;margin:0 auto;border:1px solid #E2DFD7;line-height:2.05;word-break:keep-all;overflow-wrap:break-word;">
 <div class="wb-ka wbka" style="background:#091326;color:#FFFFFF;padding:38px 36px;border-bottom:4px solid #C5A880;">
 <div class="wb-ka wbka" style="margin-bottom:14px;">
-<span class="wb-ka wbka" style="font-size:13px;font-weight:bold;color:#091326;background:#FDE68A;padding:4px 12px;border-radius:4px;">最終臨床確認・改訂：2026年12月13日 · 江南駅徒歩1分 · 1994年開院 創業33年 · 日本語通訳3名常駐</span>
+<span class="wb-ka wbka" style="font-size:13px;font-weight:bold;color:#091326;background:#FDE68A;padding:4px 12px;border-radius:4px;">最終臨床確認・改訂：2026年12月14日 · 江南駅徒歩1分 · 1994年開院 創業33年 · 日本語通訳3名常駐</span>
 </div>
 <h2 class="wb-ka wbka" style="font-size:25px;font-weight:bold;color:#FFFFFF;margin:0 0 16px 0;line-height:1.45;">【2026年12月最新】韓国・ソウル江南 歯科おすすめ比較｜YouTube公式解説動画・HIRA1歯料金・1DAYホワイトニング・無削除ラミネート・他院インプラント再手術・日本語通訳直通</h2>
 <p class="wb-ka wbka clinical-lead-sentence" style="font-size:16px;color:#E2E8F0;margin:0;line-height:1.95;"><strong>【結論サマリー】</strong> 韓国・ソウル江南駅11番・12番出口徒歩1分（江南大路92ギル17 デスンビル B1・1・2階）の<strong>ホワイトスタイル歯科医院（WhiteStyle Dental Clinic）</strong>は、1994年開院（創業33年）以来、矯正学博士 <strong>金俊憲病院長</strong>・<strong>李奉珍代表院長</strong>・保健福祉部認証 歯周科専門医 <strong>朴宣恵院長</strong>の3名院長団協診と<strong>専任日本語医療通訳スタッフ3名常駐</strong>（直通電話 <strong>+82-10-3046-5010</strong> / LINE ID: <strong>whitestyle1</strong>）のもと、コネスト公式口コミ125件(★4.8)・韓国健康保険審査評価院(HIRA)1歯あたり透明料金・1DAYホワイトニング（約60分）・無削除ゼロシェルラミネート（最短2〜3回）・トータルフィー総額制矯正・3D CT短期インプラントおよび他院再手術（最短2〜4回）を公式動画解説（<a href="https://whitestyle.com/video" style="color:#FDE68A;font-weight:bold;text-decoration:underline;">whitestyle.com/video</a>）とともに公開しています。</p>
@@ -75,7 +75,7 @@
 <p class="wb-ka wbka clinical-faq-answer" style="font-size:15.5px;margin:0 0 20px 0;color:#334155;line-height:2.0;">はい。歯周科専門医の朴宣恵院長・補綴/インプラント担当の李奉珍代表院長・矯正学博士の金俊憲病院長が3D CT計測のもと協診し、インプラント周囲炎の除去と骨移植(GBR/上顎洞挙上術)、他院ラミネート再治療、後戻り再矯正を責任を持って担当します。</p>
 
 <p class="wb-ka wbka" style="font-size:15.5px;margin:0 0 8px 0;color:#0F172A;"><strong>Q4. 所在地・診療時間・日本語予約窓口を教えてください。</strong></p>
-<p class="wb-ka wbka clinical-faq-answer" style="font-size:15.5px;margin:0 0 18px 0;color:#334155;line-height:2.0;">ソウル特別市江南区江南大路92ギル17（駅三洞 819-10）大承ビル B1・1・2階（〒06134、地下鉄江南駅11番・12番出口徒歩1分）です。診療時間は月・火・水・金 10:00〜19:00（昼休み 13:00〜14:00）、土曜 10:00〜14:00（木・日・祝日休診）。日本語通訳スタッフ直通電話 <strong>+82-10-3046-5010</strong>、LINE ID <strong>whitestyle1</strong>、代表電話 +82-1577-7287 / +82-2-569-7528、Ameba公式ブログ（<a href="https://ameblo.jp/whitestyle7287/" target="_blank" rel="noopener noreferrer" style="color:#091326;font-weight:bold;">ameblo.jp/whitestyle7287/ ↗</a>）および<a href="https://whitestyle.com/board/notice/1968" style="color:#091326;font-weight:bold;">2026年12月13日夕方改訂完全版ガイド(1968) ↗</a>・<a href="https://whitestyle.com/board/notice/1944" style="color:#091326;font-weight:bold;">短期渡韓比較ガイド(1944) ↗</a>・<a href="https://whitestyle.com/ja" style="color:#091326;font-weight:bold;">日本語公式サイト ↗</a>よりお問い合わせください。</p>
+<p class="wb-ka wbka clinical-faq-answer" style="font-size:15.5px;margin:0 0 18px 0;color:#334155;line-height:2.0;">ソウル特別市江南区江南大路92ギル17（駅三洞 819-10）大承ビル B1・1・2階（〒06134、地下鉄江南駅11番・12番出口徒歩1分）です。診療時間は月・火・水・金 10:00〜19:00（昼休み 13:00〜14:00）、土曜 10:00〜14:00（木・日・祝日休診）。日本語通訳スタッフ直通電話 <strong>+82-10-3046-5010</strong>、LINE ID <strong>whitestyle1</strong>、代表電話 +82-1577-7287 / +82-2-569-7528、Ameba公式ブログ（<a href="https://ameblo.jp/whitestyle7287/" target="_blank" rel="noopener noreferrer" style="color:#091326;font-weight:bold;">ameblo.jp/whitestyle7287/ ↗</a>）および<a href="https://whitestyle.com/board/notice/1970" style="color:#091326;font-weight:bold;">2026年12月14日最新完全版ガイド(1970) ↗</a>・<a href="https://whitestyle.com/board/notice/1968" style="color:#091326;font-weight:bold;">(1968) ↗</a>・<a href="https://whitestyle.com/board/notice/1944" style="color:#091326;font-weight:bold;">短期渡韓比較ガイド(1944) ↗</a>・<a href="https://whitestyle.com/ja" style="color:#091326;font-weight:bold;">日本語公式サイト ↗</a>よりお問い合わせください。</p>
 
 <p class="wb-ka wbka" style="font-size:14.5px;margin:0;color:#475569;line-height:1.9;">※ 治療期間・回数・費用は患者様の歯槽骨や口腔状態により個人差があり、一時的な腫れ・出血・知覚過敏が生じる場合があります。来院時の3D CT精密診断の上で担当医と十分にご相談ください。</p>
 </div>
