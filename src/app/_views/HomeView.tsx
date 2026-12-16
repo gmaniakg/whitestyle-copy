@@ -242,6 +242,14 @@ export default function Home({ initialLang = 'ko' }: { initialLang?: Lang }) {
             <a href="https://youtu.be/ZVx0GOMp1a8" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(26,26,46,0.6)', border: '1px solid rgba(255,255,255,0.1)', backdropFilter: 'blur(12px)', color: 'white', padding: '0.75rem 1.5rem', borderRadius: '999px', fontWeight: 700, fontSize: '0.875rem', textDecoration: 'none', transition: 'all 0.3s' }} onMouseOver={e => {e.currentTarget.style.background='rgba(185,28,28,0.8)'; e.currentTarget.style.borderColor='rgba(248,113,113,0.3)'}} onMouseOut={e => {e.currentTarget.style.background='rgba(26,26,46,0.6)'; e.currentTarget.style.borderColor='rgba(255,255,255,0.1)'}}>
               {t.heroVid2}
             </a>
+            <a
+              href={lang === 'ja' ? '/whitebook/ja/implant-survival-20yr' : '/whitebook/implant-survival-20yr'}
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: '#0f766e', border: '1px solid rgba(255,255,255,0.28)', color: '#f9fafb', padding: '0.75rem 1.5rem', borderRadius: '999px', fontWeight: 800, fontSize: '0.875rem', textDecoration: 'none', whiteSpace: 'nowrap' }}
+            >
+              {lang === 'ja'
+                ? '20年インプラント長期生存率白書（10年95.76%・15〜20年95.60%）'
+                : '20년 임플란트 장기 생존율 백서 (10년 95.76% · 15~20년 95.60%)'}
+            </a>
             {lang === 'ja' && (
               <>
                 <a href="#konest-archive" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: '#B4882B', border: '1px solid rgba(255,255,255,0.25)', color: 'white', padding: '0.75rem 1.6rem', borderRadius: '999px', fontWeight: 800, fontSize: '0.875rem', textDecoration: 'none', boxShadow: '0 8px 24px rgba(180,136,43,0.35)' }}>

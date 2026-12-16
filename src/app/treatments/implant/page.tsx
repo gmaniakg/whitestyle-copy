@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Link from 'next/link';
 import ClinicalSummarySection from '@/components/ClinicalSummarySection';
 
 export default function Page() {
@@ -68,6 +69,27 @@ export default function Page() {
         ]}
         pageUrl="https://whitestyle.com/treatments/implant"
       />
+      <div className="max-w-5xl mx-auto px-4 sm:px-8 pb-6">
+        <div className="bg-[#fbfaf7] border border-slate-200 rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div className="wb-ka" style={{ wordBreak: 'keep-all' }}>
+            <div className="text-sm font-bold text-[#0f766e] mb-1">
+              2006~2026년 20년 임상·방사선 종단 실측 백서 공개
+            </div>
+            <div className="text-lg font-extrabold text-slate-900">
+              건강보험 완전등록 10년 생존율 95.76% · 15~20년 방사선 실측 유지율 95.60%
+            </div>
+            <p className="text-sm text-slate-600 mt-1">
+              2,193명 종단 검증 표와 연령대별 임플란트 장기 안정성 시뮬레이터를 직접 확인해 보세요.
+            </p>
+          </div>
+          <Link
+            href="/whitebook/implant-survival-20yr"
+            className="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded-xl bg-[#0b3b60] text-[#f9fafb] font-bold text-sm whitespace-nowrap hover:opacity-90 transition-opacity"
+          >
+            20년 생존율 백서 · 시뮬레이터 보기
+          </Link>
+        </div>
+      </div>
       <div className="bg-white border-t border-slate-200">
         <iframe
           src="/legacy/12121.html"

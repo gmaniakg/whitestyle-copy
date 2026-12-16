@@ -184,6 +184,27 @@ export default function JapaneseImplantPage() {
           </div>
         </section>
 
+        {/* 20-Year Clinical Cohort Whitepaper Callout */}
+        <section className="bg-[#fbfaf7] rounded-3xl border border-slate-200 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 wb-ka wbka">
+          <div>
+            <div className="text-sm font-bold text-[#0f766e] mb-1">
+              2006〜2026年 20年間 臨床・パノラマX線縦断コホート白書公開
+            </div>
+            <h2 className="text-lg sm:text-xl font-black text-slate-900">
+              保険完全登録 10年累積生存率 95.76%・15〜20.37年 X線実測維持率 95.60%
+            </h2>
+            <p className="text-sm text-slate-600 mt-1 leading-relaxed">
+              2,193名の縦断検証データと年齢・追跡期間別インプラント長期安定性シミュレーターを公開しています。
+            </p>
+          </div>
+          <Link
+            href="/whitebook/ja/implant-survival-20yr"
+            className="inline-flex items-center justify-center min-h-[44px] px-5 py-3 rounded-xl bg-[#0b3b60] text-[#f9fafb] font-bold text-sm whitespace-nowrap hover:opacity-90 transition-opacity"
+          >
+            20年生存率白書・シミュレーターを見る
+          </Link>
+        </section>
+
         {/* Cross Navigation */}
         <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <Link href="/ja/whitening" className="p-5 bg-white rounded-2xl border border-slate-200 hover:border-[#1e3a8a] shadow-sm transition-all">
