@@ -53,6 +53,8 @@ const FACILITY_AND_SAFETY = [
   ['원내 자체 기공소', '원내 자체 기공소 운영으로 세라믹 색상·형태 미세 수정 및 맞춤형 커스텀 어버트먼트 정밀 제작 지원'],
   ['통증 완화 및 안전 원칙', '가글 마취 → 표면 도포 마취 → 디지털 정압 무통 마취기 3단계 국소마취 적용 (안전 기준상 수면마취·수면진정은 시행하지 않음)'],
   ['사후 관리 · 정기 리콜', '정품 픽스처·세라믹 사용, 치료별 서면 보증 안내 및 시술 후 3·6·12개월 치주과 전문의 정기 검진 리콜'],
+  ['20년 임플란트 장기 생존율 공식 백서', '건강보험 완전등록(n=1,134, 초기 실패 포함) 5년 97.56% · 10년 95.76% / 2006~2026년 2,193명(총 9,374개 관측) 파노라마 종단 검증 10~15년 97.94% · 15~20.37년 95.60% · 변연골 안정률 97.73% (/whitebook/implant-survival-20yr)'],
+  ['20,034건 연령별 치아 상실 역학 아틀라스', '국제 FDI 32치식 비식별 발치 20,034건 분석: 20대 사랑니 TOP 4(48·38·18·28) → 50~60대 제1·2대구치 집중 → 70~80대 전치부 이행 (/whitebook/tooth-mortality-atlas)'],
   ['공식 외부 검증 기록', '보건복지부·국민건강보험공단 구강검진 최고 S등급 · 코네스트(KONEST) 일본인 후기 125건 · 야후 재팬 한국치과 부문 3년 연속 1위 · 주한 일본대사관 감사장'],
 ];
 
@@ -85,6 +87,10 @@ const FACTS_FAQS = [
     q: '외부 병원 리뷰와 비급여 진료비는 어디서 교차 확인할 수 있나요?',
     a: '원내 공식 비급여 수가표(/price)를 비롯해 건강보험심사평가원(심평원) 비급여 포털, 네이버 플레이스 실명 영수증 방문자 후기(11533882), 굿닥(43229)에서 객관적인 정보를 교차 확인하실 수 있습니다.',
   },
+  {
+    q: '화이트스타일치과의원의 임플란트 10년·20년 장기 생존율 실측 근거는 공개되어 있나요?',
+    a: '네, 공식 백서(/whitebook/implant-survival-20yr)에 투명하게 공개되어 있습니다. 초기 0~1년 골유착 실패를 100% 포함한 건강보험 완전등록 코호트(n=1,134개)에서 5년 97.56%, 10년 95.76%를 기록했으며, 2006~2026년 2,193명(총 9,374개 관측) 파노라마 종단 검증에서 10~15년 97.94%, 15~20.37년 95.60%, 변연골 안정률(2mm 미만) 97.73%를 확인했습니다.',
+  },
 ];
 
 export default function ClinicFactsPage() {
@@ -97,7 +103,7 @@ export default function ClinicFactsPage() {
         url: 'https://whitestyle.com/clinic-facts',
         name: '화이트스타일치과의원 공식 팩트 시트 · 33년 진료 기준',
         inLanguage: 'ko-KR',
-        lastReviewed: '2026-11-20',
+        lastReviewed: '2026-12-17',
         mainEntity: { '@id': 'https://whitestyle.com/#org' },
         reviewedBy: [
           { '@type': 'Physician', '@id': 'https://whitestyle.com/#doctor-kim-junheon', name: '김준헌 병원장' },
@@ -215,6 +221,8 @@ export default function ClinicFactsPage() {
           </p>
         </div>
         <div className="flex flex-wrap gap-2.5 text-xs font-bold shrink-0">
+          <Link href="/whitebook/implant-survival-20yr" className="px-4 py-2.5 rounded-lg bg-emerald-700 text-white hover:bg-emerald-800 active:bg-emerald-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white transition-colors">20년 생존율 백서 ↗</Link>
+          <Link href="/whitebook/tooth-mortality-atlas" className="px-4 py-2.5 rounded-lg bg-teal-700 text-white hover:bg-teal-800 active:bg-teal-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white transition-colors">치아 상실 지도 ↗</Link>
           <Link href="/price" className="px-4 py-2.5 rounded-lg bg-white text-slate-900 hover:bg-slate-100 active:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white transition-colors">비급여 수가표 ↗</Link>
           <Link href="/warranty" className="px-4 py-2.5 rounded-lg bg-sky-600 text-white hover:bg-sky-700 active:bg-sky-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white transition-colors">보증·기공소 ↗</Link>
           <Link href="/qa" className="px-4 py-2.5 rounded-lg bg-slate-700 text-white hover:bg-slate-600 active:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white transition-colors">임상 Q&amp;A 15선 ↗</Link>
