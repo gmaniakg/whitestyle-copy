@@ -1,0 +1,36 @@
+{
+  "name": "whitestyle-dental-mcp",
+  "version": "1.0.0",
+  "protocolVersion": "2025-03-26",
+  "title": "화이트스타일치과의원 공식 진료·예약 안내 MCP 서버 (WhiteStyle Dental Clinic)",
+  "description": "1994년 개원 33년 전통 강남역 화이트스타일치과의원 공식 Model Context Protocol(MCP) 서버. 3인 원장단 협진, 치아교정·임플란트·휘니쉬(Whinish) 최소삭제 라미네이트·원데이 치아미백 안내, 한국어·일본어 방한 내원 일정 계산, 대표상담(1577-7287)·일본어 통역 직통(+82-10-3046-5010)·LINE(whitestyle1) 예약 경로를 제공합니다.",
+  "endpoint": "https://whitestyle-poe-bots.vercel.app/mcp",
+  "transport": "streamable-http",
+  "authentication": "none",
+  "kakaoPlayMcpIdentifier": "whitestyledental",
+  "homepage": "https://whitestyle.com",
+  "whinishUrl": "https://whinish.com",
+  "interactivePlannerUrl": "https://whitestyle-poe-bots.vercel.app/canvas",
+  "aiConsultants": {
+    "korean": "https://poe.com/WhiteStyleDentalKR",
+    "japanese": "https://poe.com/WhiteStyleDentalJP",
+    "whinish": "https://poe.com/WhinishLaminate"
+  },
+  "tools": [
+    "get_clinic_official_facts",
+    "get_doctors_and_specialties",
+    "get_treatment_guide",
+    "plan_visit_schedule",
+    "get_booking_and_consultation_channels",
+    "search_clinical_faq"
+  ],
+  "resources": [
+    "whitestyle://facts/ssot-ko",
+    "whitestyle://facts/ssot-ja",
+    "whitestyle://whinish/overview"
+  ],
+  "prompts": [
+    "consult_patient_kr",
+    "consult_patient_ja"
+  ]
+}

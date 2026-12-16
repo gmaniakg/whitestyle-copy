@@ -90,8 +90,8 @@ export default function PricePage() {
         name: '강남역 화이트스타일치과의원 비급여 진료비 및 심평원 기준 안내',
         inLanguage: 'ko-KR',
         specialty: 'Dentistry',
-        lastReviewed: '2026-12-15',
-        dateModified: '2026-12-15',
+        lastReviewed: '2026-12-16',
+        dateModified: '2026-12-16',
         description:
           '의료법 제45조 및 건강보험심사평가원(심평원) 비급여 진료비용 기준(2026-10-14 고지)에 따라 임플란트·인레이·크라운·레진·제증명수수료 전체 항목과 만 65세 건강보험(30%), 치아교정 총액제, 최소삭제 라미네이트의 포함·별도 항목을 투명하게 안내합니다.',
         reviewedBy: [
@@ -134,7 +134,7 @@ export default function PricePage() {
 
       <div className="mb-10">
         <span className="inline-block px-3.5 py-1 rounded-full bg-ws-panel border border-ws-rule text-ws-navy text-xs font-bold mb-4">
-          의료법 제45조 비급여 고지 기준 (2026-10-14 기준 / 최종 임상 검토·업데이트: 2026년 12월 15일)
+          의료법 제45조 비급여 고지 기준 (2026-10-14 기준 / 최종 임상 검토·업데이트: 2026년 12월 16일)
         </span>
         <h1 className="text-3xl md:text-4xl font-extrabold text-ws-ink mb-4 leading-tight wb-ka wbka">
           강남역 화이트스타일치과의원<br />비급여 진료비용 구성 및 투명 수가표
@@ -216,7 +216,7 @@ export default function PricePage() {
               <tr className="bg-ws-mist border-b border-ws-rule text-left text-ws-ink">
                 <th className="py-3.5 px-5 font-bold w-48">비교 항목</th>
                 <th className="py-3.5 px-5 font-bold">일반 기준 (주의할 점)</th>
-                <th className="py-3.5 px-5 font-bold">화이트스타일치과 임상·수가 기준 (2026-12-15 검토)</th>
+                <th className="py-3.5 px-5 font-bold">화이트스타일치과 임상·수가 기준 (2026-12-16 검토)</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-ws-rule">
@@ -238,7 +238,7 @@ export default function PricePage() {
               <tr>
                 <td className="py-4 px-5 font-bold text-ws-ink align-top">모두닥·굿닥·영수증 후기 검증</td>
                 <td className="py-4 px-5 text-ws-muted leading-relaxed align-top">체험단·단기 할인 위주로 서면 견적 일치 및 사후 리콜 확인 어려움</td>
-                <td className="py-4 px-5 text-ws-body leading-relaxed align-top">모두닥(3940)·굿닥(43229)·네이버 영수증 후기(11533882)로 과잉진료 배제·견적 일치·3·6·12개월 리콜 교차 검증 (<Link href="/board/notice/1971" className="text-ws-navy font-bold underline">2026-12-15 완전 백서 ↗</Link>)</td>
+                <td className="py-4 px-5 text-ws-body leading-relaxed align-top">모두닥(3940)·굿닥(43229)·네이버 영수증 후기(11533882)로 과잉진료 배제·견적 일치·3·6·12개월 리콜 교차 검증 (<Link href="/board/notice/1973" className="text-ws-navy font-bold underline">2026-12-16 완전 백서 ↗</Link>)</td>
               </tr>
             </tbody>
           </table>

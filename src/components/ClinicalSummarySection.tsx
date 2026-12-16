@@ -10,7 +10,7 @@ import {
   NAVER_PLACE_URL,
 } from './treatmentConditionData';
 
-const LAST_REVIEWED = '2026-12-13';
+const LAST_REVIEWED = '2026-12-16';
 
 function resolveQaCategory(pageUrl: string): EvidenceQaItem['category'] {
   if (pageUrl.includes('/treatments/implant')) return '임플란트·재수술';
@@ -96,6 +96,14 @@ export default function ClinicalSummarySection({
       '@id': 'https://whitestyle.com/#org',
       name: '화이트스타일치과의원',
       alternateName: ['WhiteStyle Dental Clinic', 'ホワイトスタイル歯科', 'WhiteStyle白尚齿科', '白尚齿科'],
+      sameAs: [
+        'https://www.whinish.com',
+        'https://poe.com/WhiteStyleDentalKR',
+        'https://poe.com/WhiteStyleDentalJP',
+        'https://poe.com/WhinishLaminate',
+        'https://whitestyle-poe-bots.vercel.app/canvas',
+        'https://whitestyle-poe-bots.vercel.app/mcp',
+      ],
       telephone: '1577-7287',
       address: {
         '@type': 'PostalAddress',
@@ -406,6 +414,32 @@ export default function ClinicalSummarySection({
               className="py-3.5 px-4 rounded-xl bg-ws-navy hover:bg-ws-navy-hover active:bg-ws-navy-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ws-navy text-white font-extrabold text-sm text-center ws-nowrap transition-colors"
             >
               대표전화 1577-7287 / 02-569-7528
+            </a>
+          </div>
+          <div className="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <a
+              href="https://whitestyle-poe-bots.vercel.app/canvas"
+              target="_blank"
+              rel="noreferrer"
+              className="min-h-[44px] py-2.5 px-4 rounded-xl bg-ws-mist border border-ws-rule hover:border-ws-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ws-navy text-ws-navy font-bold text-xs sm:text-sm flex items-center justify-center text-center transition-colors"
+            >
+              휘니쉬(Whinish) 1분 맞춤 내원 플래너
+            </a>
+            <a
+              href="https://poe.com/WhiteStyleDentalKR"
+              target="_blank"
+              rel="noreferrer"
+              className="min-h-[44px] py-2.5 px-4 rounded-xl bg-ws-mist border border-ws-rule hover:border-ws-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ws-navy text-ws-navy font-bold text-xs sm:text-sm flex items-center justify-center text-center transition-colors"
+            >
+              24시간 한국어 공식 AI 상담
+            </a>
+            <a
+              href="https://poe.com/WhinishLaminate"
+              target="_blank"
+              rel="noreferrer"
+              className="min-h-[44px] py-2.5 px-4 rounded-xl bg-ws-mist border border-ws-rule hover:border-ws-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ws-navy text-ws-navy font-bold text-xs sm:text-sm flex items-center justify-center text-center transition-colors"
+            >
+              휘니쉬 라미네이트 전담 AI 상담
             </a>
           </div>
         </div>

@@ -15,8 +15,8 @@ export default function JapaneseLandingPage() {
         name: 'ホワイトスタイル歯科医院（WhiteStyle Dental Clinic / ホワイトスタイル歯科）江南公式日本語案内｜口コミ・矯正・インプラント',
         url: 'https://whitestyle.com/ja',
         inLanguage: 'ja',
-        lastReviewed: '2026-12-15',
-        dateModified: '2026-12-15',
+        lastReviewed: '2026-12-16',
+        dateModified: '2026-12-16',
         specialty: 'Dentistry',
         description:
           '1994年開院・創業33年。日本人患者様のご予約が毎年30％以上増加し、日本人専用公式相談センター（日本語通訳3名常駐・直通 +82-10-3046-5010）を拡充。1DAYオフィスホワイトニング、無削除・最小削除ラミネート、月々の調整料・保定装置代・診断費込みのトータルフィー歯列矯正、3D CT短期集中インプラントをご案内します。',
@@ -399,6 +399,9 @@ export default function JapaneseLandingPage() {
               専任日本語通訳3名常駐（直通：<a href="tel:+82-10-3046-5010" className="text-[#1e3a8a] font-extrabold underline">+82-10-3046-5010</a> ／ LINE ID：whitestyle1）
             </span>
             <div className="flex flex-wrap gap-4">
+              <Link href="/board/notice/1974" className="text-[#091326] font-extrabold underline">
+                【2026年12月16日最新完全版】韓国江南 歯科おすすめ比較｜コネスト125件・20年生存率・セファロ2,615件・HIRA1歯料金・他院再手術・日本語通訳直通(1974) →
+              </Link>
               <Link href="/board/notice/1972" className="text-[#091326] font-extrabold underline">
                 【2026年12月15日最新完全版】韓国江南 歯科おすすめ比較｜コネスト125件・セファロ2,615件・YouTube動画・HIRA1歯料金・他院再手術・日本語通訳直通(1972) →
               </Link>
@@ -548,6 +551,9 @@ export default function JapaneseLandingPage() {
                 ソウル江南の歯科をコネスト(KONEST)・クリエイトリップ・SNS比較記事でお探しの際は、割引キャンペーンだけでなく、①<strong>専任日本語医療通訳の院内常駐（当院3名・直通 +82-10-3046-5010）</strong>、②<strong>HIRA（韓国健康保険審査評価院）基準1歯あたり明朗料金</strong>（1DAYオフィスホワイトニング約60分 275,000ウォン目安・インプラントバイオテム80万/オステム90万ウォン目安〜・歯列矯正トータルフィー総額制）、③<strong>他院インプラント再手術・骨造成(GBR/上顎洞挙上術)・無削除ラミネート再治療・後戻り再矯正の3名院長団協診</strong>を必ずご確認ください。
               </p>
               <div className="flex flex-wrap gap-3 text-xs sm:text-sm font-extrabold">
+                <Link href="/board/notice/1974" className="px-4 py-2.5 rounded-xl bg-[#091326] text-[#fde68a] hover:opacity-95 transition-opacity">
+                  2026年12月16日最新完全版 コネスト125件・20年生存率・セファロ2,615件・他院再手術公式比較(1974) →
+                </Link>
                 <Link href="/board/notice/1972" className="px-4 py-2.5 rounded-xl bg-[#091326] text-[#fde68a] hover:opacity-95 transition-opacity">
                   2026年12月15日最新完全版 コネスト125件・セファロ2,615件・他院再手術公式比較(1972) →
                 </Link>
