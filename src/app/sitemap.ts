@@ -35,6 +35,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.98,
     },
     {
+      url: `${baseUrl}/whitebook/tooth-mortality-atlas`,
+      lastModified: new Date('2026-12-17T02:15:00+09:00'),
+      changeFrequency: 'weekly',
+      priority: 0.96,
+    },
+    {
+      url: `${baseUrl}/whitebook/ja/tooth-mortality-atlas`,
+      lastModified: new Date('2026-12-17T02:15:00+09:00'),
+      changeFrequency: 'weekly',
+      priority: 0.96,
+    },
+    {
       url: `${baseUrl}/compare`,
       lastModified: SITE_LAST_MODIFIED,
       changeFrequency: 'daily',

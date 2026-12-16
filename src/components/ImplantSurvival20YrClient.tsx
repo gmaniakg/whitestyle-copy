@@ -487,6 +487,9 @@ export default function ImplantSurvival20YrClient({ lang }: { lang: Lang }) {
                 <Link href="/ja/implant" className="ws20-btn ws20-btn-outline">
                   3D CT短期集中インプラント詳細を見る
                 </Link>
+                <Link href="/whitebook/ja/tooth-mortality-atlas" className="ws20-btn ws20-btn-outline">
+                  年代別 歯の喪失TOP10マップ (20,034件)
+                </Link>
               </>
             ) : (
               <>
@@ -503,6 +506,9 @@ export default function ImplantSurvival20YrClient({ lang }: { lang: Lang }) {
                 </a>
                 <Link href="/treatments/implant" className="ws20-btn ws20-btn-outline">
                   3인 원장단 임플란트 협진 시스템 보기
+                </Link>
+                <Link href="/whitebook/tooth-mortality-atlas" className="ws20-btn ws20-btn-outline">
+                  연령별 치아 상실 TOP 10 지도 (20,034건)
                 </Link>
               </>
             )}

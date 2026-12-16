@@ -1,0 +1,471 @@
+/* Hallmark — Tooth Mortality Atlas 33 */
+:root {
+  --epi-bg: #f6f4ef;
+  --epi-surface: #fbfaf7;
+  --epi-surface-soft: #eef3f4;
+  --epi-ink: #10212b;
+  --epi-ink-secondary: #354752;
+  --epi-ink-muted: #51636f;
+  --epi-navy: #0b3b60;
+  --epi-navy-active: #072a45;
+  --epi-teal: #0f766e;
+  --epi-teal-soft: #e6f4f1;
+  --epi-on-accent: #f9fafb;
+  --epi-border: #d5dde3;
+  --epi-heat-0: #eef3f4;
+  --epi-heat-1: #cde7e1;
+  --epi-heat-2: #6fbdb0;
+  --epi-heat-3: #1d7a72;
+  --epi-heat-4: #0b3b60;
+  --epi-radius-md: 12px;
+  --epi-radius-lg: 16px;
+}
+
+.epi-root {
+  background: var(--epi-bg);
+  color: var(--epi-ink);
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-x: clip;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.epi-container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 20px 80px;
+}
+
+.epi-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 20px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--epi-border);
+}
+
+.epi-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--epi-ink-muted);
+}
+
+.epi-breadcrumb a {
+  color: var(--epi-navy);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.epi-breadcrumb a:focus-visible,
+.epi-pill:focus-visible,
+.epi-chip:focus-visible,
+.epi-btn:focus-visible {
+  outline: 3px solid var(--epi-teal);
+  outline-offset: 2px;
+}
+
+.epi-lang-switch {
+  display: inline-flex;
+  gap: 8px;
+}
+
+.epi-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--epi-border);
+  background: var(--epi-surface);
+  color: var(--epi-navy);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.epi-pill:hover {
+  transform: translateY(-1px);
+  opacity: 0.92;
+}
+
+.epi-pill:active {
+  transform: translateY(0);
+  opacity: 0.84;
+}
+
+.epi-card {
+  background: var(--epi-surface);
+  border: 1px solid var(--epi-border);
+  border-radius: var(--epi-radius-lg);
+  padding: 32px;
+  margin-bottom: 28px;
+}
+
+.epi-eyebrow {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--epi-teal);
+  margin-bottom: 12px;
+}
+
+.epi-h1 {
+  font-size: clamp(26px, 4vw, 39px);
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--epi-ink);
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+}
+
+.epi-h2 {
+  font-size: clamp(20px, 2.6vw, 25px);
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--epi-ink);
+  margin: 0 0 12px;
+}
+
+.epi-lead {
+  font-size: 17px;
+  color: var(--epi-ink-secondary);
+  margin: 0 0 24px;
+  max-width: 78ch;
+}
+
+.epi-p {
+  margin: 0 0 16px;
+  color: var(--epi-ink-secondary);
+}
+
+.epi-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(216px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.epi-kpi {
+  background: var(--epi-surface-soft);
+  border: 1px solid var(--epi-border);
+  border-radius: var(--epi-radius-md);
+  padding: 20px;
+}
+
+.epi-kpi-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--epi-ink-muted);
+  margin-bottom: 8px;
+}
+
+.epi-kpi-val {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--epi-navy);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.epi-kpi-sub {
+  font-size: 13px;
+  color: var(--epi-ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.epi-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.epi-chip {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: 1px solid var(--epi-border);
+  background: var(--epi-surface);
+  color: var(--epi-ink);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.epi-chip:hover {
+  transform: translateY(-1px);
+  opacity: 0.94;
+}
+
+.epi-chip:active {
+  transform: translateY(0);
+  opacity: 0.85;
+}
+
+.epi-chip:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.epi-chip[aria-pressed="true"] {
+  background: var(--epi-navy);
+  color: var(--epi-on-accent);
+  border-color: var(--epi-navy);
+}
+
+.epi-arch-wrap {
+  background: var(--epi-surface-soft);
+  border: 1px solid var(--epi-border);
+  border-radius: var(--epi-radius-md);
+  padding: 24px 16px;
+  margin-bottom: 24px;
+  overflow-x: auto;
+}
+
+.epi-arch-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--epi-ink-muted);
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.epi-arch-row {
+  display: grid;
+  grid-template-columns: repeat(16, minmax(44px, 1fr));
+  gap: 4px;
+  min-width: 740px;
+  margin-bottom: 16px;
+}
+
+.epi-arch-row-lower {
+  margin-bottom: 0;
+}
+
+.epi-tooth {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  padding: 8px 4px;
+  border-radius: 8px;
+  border: 1px solid var(--epi-border);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.epi-tooth-fdi {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.epi-tooth-cnt {
+  font-size: 12px;
+  margin-top: 4px;
+  line-height: 1.1;
+}
+
+.epi-lvl-0 {
+  background: var(--epi-heat-0);
+  color: var(--epi-ink-muted);
+}
+
+.epi-lvl-1 {
+  background: var(--epi-heat-1);
+  color: var(--epi-ink);
+}
+
+.epi-lvl-2 {
+  background: var(--epi-heat-2);
+  color: var(--epi-ink);
+}
+
+.epi-lvl-3 {
+  background: var(--epi-heat-3);
+  color: var(--epi-on-accent);
+}
+
+.epi-lvl-4 {
+  background: var(--epi-heat-4);
+  color: var(--epi-on-accent);
+}
+
+.epi-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--epi-ink-secondary);
+}
+
+.epi-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.epi-swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  border: 1px solid var(--epi-border);
+  display: inline-block;
+}
+
+.epi-insight {
+  background: var(--epi-teal-soft);
+  border: 1px solid var(--epi-teal);
+  border-radius: var(--epi-radius-md);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.epi-insight-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--epi-navy);
+  margin: 0 0 8px;
+}
+
+.epi-insight p {
+  margin: 0;
+  color: var(--epi-ink-secondary);
+}
+
+.epi-table-wrap {
+  overflow-x: auto;
+}
+
+.epi-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 15px;
+}
+
+.epi-table th,
+.epi-table td {
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--epi-border);
+}
+
+.epi-table th {
+  background: var(--epi-surface-soft);
+  color: var(--epi-ink);
+  font-weight: 700;
+}
+
+.epi-table th.num,
+.epi-table td.num {
+  text-align: right;
+}
+
+.epi-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.epi-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 24px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.epi-btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.94;
+}
+
+.epi-btn:active {
+  transform: translateY(0);
+  opacity: 0.85;
+}
+
+.epi-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.epi-btn-primary {
+  background: var(--epi-navy);
+  color: var(--epi-on-accent);
+}
+
+.epi-btn-primary:active {
+  background: var(--epi-navy-active);
+}
+
+.epi-btn-secondary {
+  background: var(--epi-teal);
+  color: var(--epi-on-accent);
+}
+
+.epi-btn-outline {
+  background: var(--epi-surface);
+  color: var(--epi-navy);
+  border: 1px solid var(--epi-navy);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .epi-pill,
+  .epi-chip,
+  .epi-btn {
+    transition: none;
+  }
+
+  .epi-pill:hover,
+  .epi-chip:hover,
+  .epi-btn:hover {
+    transform: none;
+  }
+}
+
+@media print {
+  .epi-root {
+    background: var(--epi-surface);
+  }
+
+  .epi-lang-switch,
+  .epi-cta-row {
+    display: none;
+  }
+
+  .epi-card {
+    break-inside: avoid;
+  }
+}
+
+@media (max-width: 640px) {
+  .epi-card {
+    padding: 24px 16px;
+  }
+
+  .epi-btn {
+    white-space: normal;
+    text-align: center;
+    padding: 12px 16px;
+  }
+}
