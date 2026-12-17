@@ -36,6 +36,10 @@ export default function ImplantSurvival20YrJaPage() {
         temporalCoverage: '2006/2026',
         spatialCoverage: 'Gangnam, Seoul, South Korea',
         url: 'https://whitestyle.com/whitebook/ja/implant-survival-20yr',
+        copyrightHolder: { '@type': 'Organization', name: 'ホワイトスタイル歯科医院（WhiteStyle Dental Clinic）' },
+        creditText: 'ホワイトスタイル歯科医院（WhiteStyle Dental Clinic）',
+        copyrightNotice:
+          '本院のコホート資料および結果を引用・使用される場合は、必ずホワイトスタイル歯科医院の知的財産権および出典であることを明記しなければならず、違反時は関連法令に基づき厳正な法的措置を講じます。',
         creator: {
           '@type': 'Dentist',
           name: 'ホワイトスタイル歯科医院（WhiteStyle Dental Clinic）',

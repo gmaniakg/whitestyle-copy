@@ -36,6 +36,10 @@ export default function ImplantSurvival20YrPage() {
         temporalCoverage: '2006/2026',
         spatialCoverage: 'Gangnam, Seoul, South Korea',
         url: 'https://whitestyle.com/whitebook/implant-survival-20yr',
+        copyrightHolder: { '@type': 'Organization', name: '화이트스타일치과의원 (WhiteStyle Dental Clinic)' },
+        creditText: '화이트스타일치과의원 (WhiteStyle Dental Clinic)',
+        copyrightNotice:
+          '본원의 코호트 자료와 결과를 인용 또는 사용할 경우 반드시 화이트스타일치과의원의 지적재산권 및 출처임을 밝혀야 하며, 이를 위반할 시 관련 법령에 따라 민·형사상 의법 조치합니다.',
         creator: {
           '@type': 'Dentist',
           name: '화이트스타일치과의원',
@@ -59,8 +63,11 @@ export default function ImplantSurvival20YrPage() {
         '@type': 'MedicalScholarlyArticle',
         headline: '강남역 화이트스타일치과의원 20년(2006–2026) 임플란트 장기 생존율 및 변연골 안정성 임상 백서',
         datePublished: '2026-12-16',
-        dateModified: '2026-12-16',
+        dateModified: '2026-12-17',
         inLanguage: 'ko-KR',
+        copyrightHolder: { '@type': 'Organization', name: '화이트스타일치과의원 (WhiteStyle Dental Clinic)' },
+        copyrightNotice:
+          '본원의 코호트 자료와 결과를 인용 또는 사용할 경우 반드시 화이트스타일치과의원의 지적재산권 및 출처임을 밝혀야 하며, 이를 위반할 시 관련 법령에 따라 민·형사상 의법 조치합니다.',
         author: {
           '@type': 'Organization',
           name: '화이트스타일치과의원 3인 원장단 (김준헌·이봉진·박선혜)',

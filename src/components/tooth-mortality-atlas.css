@@ -345,6 +345,28 @@
   color: var(--epi-ink-secondary);
 }
 
+.epi-ip-box {
+  background: var(--epi-surface-soft);
+  border: 1px solid var(--epi-navy);
+  border-radius: var(--epi-radius-md);
+  padding: 20px;
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.epi-ip-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--epi-navy);
+  margin: 0 0 8px;
+}
+
+.epi-ip-box p {
+  margin: 0;
+  color: var(--epi-ink-secondary);
+}
+
 .epi-table-wrap {
   overflow-x: auto;
 }

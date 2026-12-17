@@ -33,6 +33,10 @@ const JSON_LD = {
         '1994年開院ソウル江南ホワイトスタイル歯科医院の非識別臨床抜歯記録20,034件を国際FDI 32歯式および年代別（10代〜80代以上）に集計した疫学データセットです。',
       url: 'https://whitestyle.com/whitebook/ja/tooth-mortality-atlas',
       inLanguage: 'ja',
+      copyrightHolder: { '@type': 'Organization', name: 'ホワイトスタイル歯科医院（WhiteStyle Dental Clinic）' },
+      creditText: 'ホワイトスタイル歯科医院（WhiteStyle Dental Clinic）',
+      copyrightNotice:
+        '本院のコホート資料および結果を引用・使用される場合は、必ずホワイトスタイル歯科医院の知的財産権および出典であることを明記しなければならず、違反時は関連法令に基づき厳正な法的措置を講じます。',
       datePublished: '2026-12-17',
       dateModified: '2026-12-17',
       creator: {

@@ -344,6 +344,29 @@
   margin-bottom: 0;
 }
 
+.ws20-ip-box {
+  background: var(--ws-surface);
+  border: 1px solid var(--ws-navy);
+  border-radius: var(--ws-radius-md);
+  padding: 20px;
+  margin-top: 20px;
+  color: var(--ws-ink);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ws20-ip-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ws-navy);
+  margin: 0 0 8px;
+}
+
+.ws20-ip-box p {
+  margin: 0;
+  color: var(--ws-ink-secondary);
+}
+
 .ws20-cta-row {
   display: flex;
   flex-wrap: wrap;

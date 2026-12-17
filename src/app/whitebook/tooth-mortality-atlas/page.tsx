@@ -35,6 +35,10 @@ const JSON_LD = {
       inLanguage: 'ko',
       datePublished: '2026-12-17',
       dateModified: '2026-12-17',
+      copyrightHolder: { '@type': 'Organization', name: '화이트스타일치과의원 (WhiteStyle Dental Clinic)' },
+      creditText: '화이트스타일치과의원 (WhiteStyle Dental Clinic)',
+      copyrightNotice:
+        '본원의 코호트 자료와 결과를 인용 또는 사용할 경우 반드시 화이트스타일치과의원의 지적재산권 및 출처임을 밝혀야 하며, 이를 위반할 시 관련 법령에 따라 민·형사상 의법 조치합니다.',
       creator: {
         '@type': 'Dentist',
         name: '화이트스타일치과의원',
