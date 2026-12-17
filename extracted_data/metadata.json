@@ -6313,5 +6313,29 @@
       "author": "ホワイトスタイル歯科医院 (WhiteStyle Dental Clinic)",
       "category": "Clinical Column Board"
     }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=notice&wr_id=32613",
+    "local_path": "posts/notice/32613_세계비즈_치주질환_상실_치아_임플란트_치료_주의점_기준.md",
+    "title": "[세계비즈] 치주질환 상실 치아, 임플란트 치료 시 주의점",
+    "type": "board_notice",
+    "scraped_at": "2026-12-17T10:05:00+09:00",
+    "metadata": {
+      "author": "화이트스타일치과",
+      "date": "2026-12-17",
+      "views": null
+    }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=online&wr_id=1038332",
+    "local_path": "posts/online/1038332_네이버_방문_후기_친절하고_빠른_진료와_정직한_비용_후기.md",
+    "title": "[네이버 방문 후기] 친절하고 빠른 진료와 정직한 비용 후기",
+    "type": "board_online",
+    "scraped_at": "2026-12-17T10:05:00+09:00",
+    "metadata": {
+      "author": "방종배29",
+      "date": "2026-12-17",
+      "views": null
+    }
   }
 ]
