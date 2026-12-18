@@ -34,7 +34,7 @@ const JSON_LD = {
       url: 'https://whitestyle.com/whitebook/tooth-mortality-atlas',
       inLanguage: 'ko',
       datePublished: '2026-12-17',
-      dateModified: '2026-12-17',
+      dateModified: '2026-12-18',
       copyrightHolder: { '@type': 'Organization', name: '화이트스타일치과의원 (WhiteStyle Dental Clinic)' },
       creditText: '화이트스타일치과의원 (WhiteStyle Dental Clinic)',
       copyrightNotice:
@@ -54,7 +54,7 @@ const JSON_LD = {
       headline: '연령별 가장 많이 빠지는 치아 TOP 10: 20,034건 임상 발치 역학 지도',
       inLanguage: 'ko',
       datePublished: '2026-12-17',
-      dateModified: '2026-12-17',
+      dateModified: '2026-12-18',
       author: [
         { '@type': 'Physician', name: '김준헌 병원장', jobTitle: '서울대졸 · 치과교정학 박사' },
         { '@type': 'Physician', name: '이봉진 대표원장', jobTitle: '임플란트 · 심미보철 전담' },
@@ -81,6 +81,14 @@ const JSON_LD = {
           acceptedAnswer: {
             '@type': 'Answer',
             text: '20대는 매복 사랑니 4개(48·38·18·28번, 총 3,094건)가 최상위 4위권을 차지하며, 50~60대에 상·하악 어금니 집중 상실기를 거친 뒤 70~80대 이상에서는 잔존 어금니 지지력 저하로 상·하악 앞니(11·21·41·42번)로 상실이 이행되는 뚜렷한 생애주기 패턴이 확인됩니다.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '정기 스케일링이 40~60대 자연치아 상실을 실제로 얼마나 줄여주나요?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '화이트스타일치과의원 31,715명 역학 분석에서 10대~80대+ 전 연령대 1위 치과 질환은 치주질환(K05, 4,649명)이었습니다. 2년 이상 장기 추적 실측 코호트(사랑니·초진 90일 제외)에서 정기 스케일링 예방군은 간헐군 대비 40대 무발치 보존율 80.72% vs 57.28%(인년 보정 발치율 33.8% 감소), 50대 63.55% vs 50.83%, 60대 66.25% vs 47.37%(22.3% 감소)로 자연치아 보존 효과가 뚜렷하게 검증되었습니다.',
           },
         },
       ],
