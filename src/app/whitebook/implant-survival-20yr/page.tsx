@@ -118,6 +118,20 @@ export default function ImplantSurvival20YrPage() {
         description:
           '20년(2006~2026) 비식별 종단 파노라마 데이터로 학습된 오프라인 치과 영상 연구용 오픈 가중치 모델 (환자 사진 미포함, 미학습 289쌍 JSON 유효율 100.0%, 임플란트 보유 판별 F1 0.9852).',
       },
+      {
+        '@type': 'SoftwareSourceCode',
+        name: 'WhiteStyle-DentalGemma-12B-Clinical-KR-JP',
+        codeRepository: 'https://huggingface.co/hmaniak/WhiteStyle-DentalGemma-12B-Clinical-KR-JP',
+        description:
+          '20년 임플란트 생존율·31,715명 성별/한일·치주 스케일링·6개월/1년 리콜 비식별 실측 코호트를 증류한 한·일 치과 임상 추론 12B QLoRA 오픈 가중치 모델 (WhiteStyle-DentalBench-KR-JP 120문항 엄격 통과율 +24.17%p / 사실 재현율 60.97% / 안전 준수율 100.0% / 언어 순도 100.0%).',
+      },
+      {
+        '@type': 'Dataset',
+        name: 'WhiteStyle-DentalBench-KR-JP',
+        url: 'https://huggingface.co/datasets/hmaniak/WhiteStyle-DentalBench-KR-JP',
+        description:
+          '한국어 60문항·일본어 60문항 총 120문항으로 구성된 비식별 치과 임상 추론·역학·안전성 공개 평가 벤치마크.',
+      },
     ],
   };
 

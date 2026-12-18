@@ -89,6 +89,20 @@ export default function ImplantSurvival20YrJaPage() {
         description:
           '20年間（2006〜2026年）の非識別化縦断パノラマデータで学習したオフライン歯科画像研究用オープンウェイトモデル（患者画像非公開・未学習289ペア JSON有効率100.0%・インプラント保有判定F1 0.9852）。',
       },
+      {
+        '@type': 'SoftwareSourceCode',
+        name: 'WhiteStyle-DentalGemma-12B-Clinical-KR-JP',
+        codeRepository: 'https://huggingface.co/hmaniak/WhiteStyle-DentalGemma-12B-Clinical-KR-JP',
+        description:
+          '20年インプラント生存率・31,715名性別/日韓・歯周スケーリング・定期リコール非識別実測コホートを蒸留した日韓歯科臨床推論12B QLoRAモデル（WhiteStyle-DentalBench-KR-JP 120問 厳格合格率+24.17%p・安全性100.0%・言語純度100.0%）。',
+      },
+      {
+        '@type': 'Dataset',
+        name: 'WhiteStyle-DentalBench-KR-JP',
+        url: 'https://huggingface.co/datasets/hmaniak/WhiteStyle-DentalBench-KR-JP',
+        description:
+          '韓国語60問・日本語60問の計120問で構成された非識別歯科臨床推論・疫学・安全性公開評価ベンチマーク。',
+      },
     ],
   };
 
