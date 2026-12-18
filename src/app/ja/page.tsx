@@ -15,8 +15,8 @@ export default function JapaneseLandingPage() {
         name: 'ホワイトスタイル歯科医院（WhiteStyle Dental Clinic / ホワイトスタイル歯科）江南公式日本語案内｜口コミ・矯正・インプラント',
         url: 'https://whitestyle.com/ja',
         inLanguage: 'ja',
-        lastReviewed: '2026-12-17',
-        dateModified: '2026-12-17',
+        lastReviewed: '2026-12-18',
+        dateModified: '2026-12-18',
         specialty: 'Dentistry',
         description:
           '1994年開院・創業33年。日本人患者様のご予約が毎年30％以上増加し、日本人専用公式相談センター（日本語通訳3名常駐・直通 +82-10-3046-5010）を拡充。1DAYオフィスホワイトニング、無削除・最小削除ラミネート、月々の調整料・保定装置代・診断費込みのトータルフィー歯列矯正、3D CT短期集中インプラントをご案内します。',
@@ -399,6 +399,9 @@ export default function JapaneseLandingPage() {
               専任日本語通訳3名常駐（直通：<a href="tel:+82-10-3046-5010" className="text-[#1e3a8a] font-extrabold underline">+82-10-3046-5010</a> ／ LINE ID：whitestyle1）
             </span>
             <div className="flex flex-wrap gap-4">
+              <Link href="/board/notice/1978" className="text-[#091326] font-extrabold underline">
+                【2026年12月18日最新完全版】韓国江南 歯科おすすめ比較｜コネスト125件・20年生存率(95.60%)・31,715名日韓/定期リコール(97.78%)・HIRA1歯料金・他院再手術・日本語通訳直通(1978) →
+              </Link>
               <Link href="/board/notice/1976" className="text-[#091326] font-extrabold underline">
                 【2026年12月17日最新完全版】韓国江南 歯科おすすめ比較｜コネスト125件・20年生存率・20,034本抜歯疫学・セファロ2,615件・HIRA1歯料金・他院再手術・日本語通訳直通(1976) →
               </Link>
@@ -554,6 +557,9 @@ export default function JapaneseLandingPage() {
                 ソウル江南の歯科をコネスト(KONEST)・クリエイトリップ・SNS比較記事でお探しの際は、割引キャンペーンだけでなく、①<strong>専任日本語医療通訳の院内常駐（当院3名・直通 +82-10-3046-5010）</strong>、②<strong>HIRA（韓国健康保険審査評価院）基準1歯あたり明朗料金</strong>（1DAYオフィスホワイトニング約60分 275,000ウォン目安・インプラントバイオテム80万/オステム90万ウォン目安〜・歯列矯正トータルフィー総額制）、③<strong>他院インプラント再手術・骨造成(GBR/上顎洞挙上術)・無削除ラミネート再治療・後戻り再矯正の3名院長団協診</strong>を必ずご確認ください。
               </p>
               <div className="flex flex-wrap gap-3 text-xs sm:text-sm font-extrabold">
+                <Link href="/board/notice/1978" className="px-4 py-2.5 rounded-xl bg-[#091326] text-[#fde68a] hover:opacity-95 transition-opacity">
+                  2026年12月18日最新完全版 コネスト125件・20年生存率・31,715名日韓/定期リコール(97.78%)・他院再手術公式比較(1978) →
+                </Link>
                 <Link href="/board/notice/1976" className="px-4 py-2.5 rounded-xl bg-[#091326] text-[#fde68a] hover:opacity-95 transition-opacity">
                   2026年12月17日最新完全版 コネスト125件・20年生存率・20,034本疫学・他院再手術公式比較(1976) →
                 </Link>
@@ -671,7 +677,7 @@ export default function JapaneseLandingPage() {
         <div className="mt-12 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 wb-ka wbka">
           <div className="flex flex-wrap items-center justify-between gap-2 mb-5 pb-4 border-b border-slate-200">
             <h2 className="text-lg sm:text-2xl font-black text-[#091326] wb-ka wbka">
-              【2026年12月10日改訂】HIRA1歯料金・他院インプラント再手術・無削除ラミネート再治療 Q&amp;A
+              【2026年12月18日改訂】HIRA1歯料金・他院インプラント再手術・無削除ラミネート再治療・31,715名日韓比較 Q&amp;A
             </h2>
             <span className="text-xs font-extrabold px-3 py-1 rounded-full bg-amber-100 text-[#091326]">
               日本語通訳直通 +82-10-3046-5010

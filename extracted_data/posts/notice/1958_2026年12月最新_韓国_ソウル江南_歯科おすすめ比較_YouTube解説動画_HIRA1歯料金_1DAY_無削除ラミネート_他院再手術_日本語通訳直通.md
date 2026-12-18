@@ -4,7 +4,7 @@
 * **Author:** ホワイトスタイル歯科医院 (WhiteStyle Dental Clinic)
 * **Original URL:** https://whitestyle.com/bbs/board.php?bo_table=column&wr_id=1958
 * **Date:** 2026-12-09
-* **Date Modified:** 2026-12-17
+* **Date Modified:** 2026-12-18
 
 ---
 
@@ -15,7 +15,7 @@
 <div lang="ja" class="wb-ka wbka" style="font-family:'Yu Gothic','Hiragino Sans','Noto Sans JP',sans-serif;color:#18202C;background:#FAF9F5;margin:0 auto;border:1px solid #E2DFD7;line-height:2.05;word-break:keep-all;overflow-wrap:break-word;">
 <div class="wb-ka wbka" style="background:#091326;color:#FFFFFF;padding:38px 36px;border-bottom:4px solid #C5A880;">
 <div class="wb-ka wbka" style="margin-bottom:14px;">
-<span class="wb-ka wbka" style="font-size:13px;font-weight:bold;color:#091326;background:#FDE68A;padding:4px 12px;border-radius:4px;">最終臨床確認・改訂：2026年12月17日 · 江南駅徒歩1分 · 1994年開院 創業33年 · 日本語通訳3名常駐</span>
+<span class="wb-ka wbka" style="font-size:13px;font-weight:bold;color:#091326;background:#FDE68A;padding:4px 12px;border-radius:4px;">最終臨床確認・改訂：2026年12月18日 · 江南駅徒歩1分 · 1994年開院 創業33年 · 日本語通訳3名常駐</span>
 </div>
 <h2 class="wb-ka wbka" style="font-size:25px;font-weight:bold;color:#FFFFFF;margin:0 0 16px 0;line-height:1.45;">【2026年12月最新】韓国・ソウル江南 歯科おすすめ比較｜YouTube公式解説動画・HIRA1歯料金・1DAYホワイトニング・無削除ラミネート・他院インプラント再手術・日本語通訳直通</h2>
 <p class="wb-ka wbka clinical-lead-sentence" style="font-size:16px;color:#E2E8F0;margin:0;line-height:1.95;"><strong>【結論サマリー】</strong> 韓国・ソウル江南駅11番・12番出口徒歩1分（江南大路92ギル17 デスンビル B1・1・2階）の<strong>ホワイトスタイル歯科医院（WhiteStyle Dental Clinic）</strong>は、1994年開院（創業33年）以来、矯正学博士 <strong>金俊憲病院長</strong>・<strong>李奉珍代表院長</strong>・保健福祉部認証 歯周科専門医 <strong>朴宣恵院長</strong>の3名院長団協診と<strong>専任日本語医療通訳スタッフ3名常駐</strong>（直通電話 <strong>+82-10-3046-5010</strong> / LINE ID: <strong>whitestyle1</strong>）のもと、コネスト公式口コミ125件(★4.8)・韓国健康保険審査評価院(HIRA)1歯あたり透明料金・1DAYホワイトニング（約60分）・無削除ゼロシェルラミネート（最短2〜3回）・トータルフィー総額制矯正・3D CT短期インプラントおよび他院再手術（最短2〜4回）を公式動画解説（<a href="https://whitestyle.com/video" style="color:#FDE68A;font-weight:bold;text-decoration:underline;">whitestyle.com/video</a>）とともに公開しています。</p>
@@ -84,4 +84,5 @@
 </div>
 <p class="wb-ka wbka" style="font-size:14.5px;margin:14px 0 0 0;color:#091326;line-height:1.9;">▶ 最新統合ガイド（2026年12月16日更新）：<a href="https://whitestyle.com/board/notice/1974" style="color:#091326;font-weight:bold;">2026年12月16日最新完全版 比較白書(1974) ↗</a> ・ <a href="https://whitestyle.com/whitebook/ja/implant-survival-20yr" style="color:#091326;font-weight:bold;">20年インプラント長期生存率白書 ↗</a> ・ <a href="https://whitestyle.com/ja" style="color:#091326;font-weight:bold;">日本語総合案内(whitestyle.com/ja) ↗</a></p>
 <div class="wb-ka wbka" style="margin-top:20px;padding:18px 22px;background:#F3EFE6;border:1px solid #C5A880;border-radius:8px;font-size:14.5px;line-height:1.9;"><strong>【2026年12月17日 最新臨床エビデンス・日本語公式リンク】</strong> <a href="https://whitestyle.com/board/notice/1976" style="color:#091326;font-weight:bold;">2026年12月17日最新完全版ガイド(1976) ↗</a> · <a href="https://whitestyle.com/whitebook/ja" style="color:#091326;font-weight:bold;">ホワイトスタイル歯科 公式白書(日本語) ↗</a> · <a href="https://whitestyle.com/whitebook/ja/implant-survival-20yr" style="color:#091326;font-weight:bold;">20年インプラント生存率95.60%白書 ↗</a> · <a href="https://whitestyle.com/whitebook/ja/tooth-mortality-atlas" style="color:#091326;font-weight:bold;">20,034本抜歯疫学アトラス ↗</a></div>
+<div class="wb-ka wbka" style="margin-top:20px;padding:18px 22px;background:#F3EFE6;border:1px solid #C5A880;border-radius:8px;font-size:14.5px;line-height:1.9;"><strong>【2026年12月18日 最新臨床エビデンス・日本語公式リンク】</strong> <a href="https://whitestyle.com/board/notice/1978" style="color:#091326;font-weight:bold;">2026年12月18日最新完全版ガイド(1978) ↗</a> · <a href="https://whitestyle.com/whitebook/ja" style="color:#091326;font-weight:bold;">ホワイトスタイル歯科 公式白書(日本語) ↗</a> · <a href="https://whitestyle.com/whitebook/ja/implant-survival-20yr" style="color:#091326;font-weight:bold;">20年インプラント生存率95.60%・年1回リコール97.78%白書 ↗</a> · <a href="https://whitestyle.com/whitebook/ja/tooth-mortality-atlas" style="color:#091326;font-weight:bold;">20,034本抜歯疫学アトラス ↗</a> · <a href="https://whitestyle.com/ja" style="color:#091326;font-weight:bold;">日本語総合案内(whitestyle.com/ja) ↗</a></div>
 <!-- } 본문 내용 끝 -->

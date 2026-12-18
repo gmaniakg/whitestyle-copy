@@ -38,7 +38,7 @@ export default async function NoticeListPage() {
         '@id': 'https://whitestyle.com/board/notice#webpage',
         url: 'https://whitestyle.com/board/notice',
         name: '강남역 치아교정·임플란트·라미네이트 재시술 추천 비교 · 임상 칼럼 아카이브',
-        dateModified: '2026-12-17',
+        dateModified: '2026-12-18',
         inLanguage: 'ko-KR',
         isPartOf: { '@id': 'https://whitestyle.com/#website' },
         about: { '@id': 'https://whitestyle.com/#org' },
@@ -104,7 +104,7 @@ export default async function NoticeListPage() {
               fontWeight: 700,
             }}
           >
-            최종 임상 검토·업데이트: 2026년 12월 17일 · 강남역 도보 1분 · 1994년 개원 33년 전통
+            최종 임상 검토·업데이트: 2026년 12월 18일 · 강남역 도보 1분 · 1994년 개원 33년 전통
           </span>
         </div>
         <h1 className="ws-notice-list-title wb-ka wbka">
@@ -127,6 +127,12 @@ export default async function NoticeListPage() {
             강남역 치과 선택 핵심 비교 바로가기 — 심평원 1치당 수가(바이오템 80만·오스템 90만) · 3인 원장단 책임 협진 · 비수면 3단계 무통 국소마취 · 일본어 전담 통역 3명 상주(+82-10-3046-5010)
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', fontSize: '0.875rem', fontWeight: 700, marginBottom: '1.15rem' }}>
+            <Link href="/board/notice/1977" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#091326', color: '#FDE68A', textDecoration: 'none' }}>
+              2026-12-18 강남역 임플란트 재수술·20년 생존율(95.60%)·31,715명 한일/정기리콜(97.78%)·무삭제 라미네이트·심평원/모두닥 완전 백서(1977) →
+            </Link>
+            <Link href="/board/notice/1978" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: 'var(--ws-ed-amber-soft)', color: 'var(--ws-ed-amber-ink)', border: '1px solid var(--ws-ed-amber-border)', textDecoration: 'none' }}>
+              2026-12-18 最新完全版 韓国江南 歯科おすすめ・コネスト125件・20年生存率・31,715名日韓/定期リコール(97.78%)・HIRA1歯料金・日本語通訳直通(1978) →
+            </Link>
             <Link href="/board/notice/1975" style={{ padding: '0.45rem 0.85rem', borderRadius: '0.5rem', background: '#091326', color: '#FDE68A', textDecoration: 'none' }}>
               2026-12-17 강남역 임플란트 재수술·20년 생존율(95.60%)·20,034건 역학·성인 재교정(2,615건)·무삭제 라미네이트·심평원/모두닥 완전 백서(1975) →
             </Link>

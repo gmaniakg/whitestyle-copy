@@ -91,7 +91,7 @@ const T = {
       { q: "主な歯科診療科目と日本人患者様向けのサポート体制（日本語通訳直通）はどうなっていますか？", a: "1DAYオフィスホワイトニング（約60分・275,000ウォン目安）、無削除ゼロシェル／最小削除ラミネート（最短2〜3回）、トータルフィー総額制歯列矯正、3D CT短期インプラント（バイオテム80万・オステム90万ウォン目安〜 / 最短2〜4回）に対応しています。室長イ・ヒョンホほか専任日本語医療通訳スタッフ3名が常駐し、日本語通訳スタッフ直通電話（+82-10-3046-5010）およびLINE（ID: whitestyle1）で渡韓前から帰国後まで100%日本語で対応いたします。" },
       { q: "他院インプラント再手術・骨移植・ラミネート再治療・後戻り再矯正や短期渡韓の相談は可能ですか？", a: "はい。3名院長団の協診により、他院インプラント周囲炎再手術・骨移植(GBR/上顎洞挙上術)・無削除ラミネート再治療・後戻り再矯正まで当日3D CT診断と非睡眠3段階無痛局所麻酔で安全に対応します。20年インプラント長期生存率白書（15〜20年95.60%・辺縁骨安定率97.73%）および20,034本抜歯疫学アトラスを公開しており、渡韓前にLINE（whitestyle1）へ口元写真やレントゲンをお送りいただければ事前お見積りと推奨滞在日数をご案内します。" }
     ],
-    heroBadge: 'WhiteStyle Dental Clinic · Yahoo! JAPAN 1位 · 2026年12月17日更新',
+    heroBadge: 'WhiteStyle Dental Clinic · Yahoo! JAPAN 1位 · 2026年12月18日更新',
     heroTitle1: '1994年開院・33年の伝統、',
     heroTitle2: '矯正・補綴・歯周 3名院長団の責任協診',
     heroTitle3: 'ホワイトスタイル歯科医院 公式白書',
@@ -140,7 +140,7 @@ const T = {
       { q: "What social service and volunteer activities has Dr. Kim participated in?", a: "In partnership with the Korean Association of Orthodontists, he has sponsored free orthodontic care for underprivileged teenagers for years. He has also received appreciation plaques from the Samsung Dream Scholarship Foundation and the Deaf Association for his ongoing social contributions." },
       { q: "What are the core specialties and global medical partnerships?", a: "Specialties include advanced orthodontics (Invisalign, clear aligners), implants (One-Day implants), and cosmetic prosthodontics (laminates). He completed training at Gothenburg University (Sweden), was ranked #1 in Yahoo Japan dental searches, and received an appreciation plaque from the Japanese Embassy." }
     ],
-    heroBadge: 'WhiteStyle Dental Clinic · Gangnam Seoul · Est. 1994 (33 Years)',
+    heroBadge: 'WhiteStyle Dental Clinic · Gangnam Seoul · Est. 1994 (33 Years · Reviewed 2026-12-18)',
     heroTitle1: 'WhiteStyle Dental Clinic',
     heroTitle2: 'Gangnam Seoul · 3 Specialists',
     heroTitle3: '33 Years · #1 Yahoo Japan',

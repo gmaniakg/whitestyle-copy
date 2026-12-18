@@ -104,7 +104,7 @@ export default function ClinicFactsPage() {
         url: 'https://whitestyle.com/clinic-facts',
         name: '화이트스타일치과의원 공식 팩트 시트 · 33년 진료 기준',
         inLanguage: 'ko-KR',
-        lastReviewed: '2026-12-17',
+        lastReviewed: '2026-12-18',
         mainEntity: { '@id': 'https://whitestyle.com/#org' },
         reviewedBy: [
           { '@type': 'Physician', '@id': 'https://whitestyle.com/#doctor-kim-junheon', name: '김준헌 병원장' },

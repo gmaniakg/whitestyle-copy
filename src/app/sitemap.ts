@@ -3,7 +3,7 @@ import { getAllPosts } from '@/lib/api';
 import { EVIDENCE_QA_LIST } from '@/data/evidenceQa';
 import { CLINICAL_VIDEO_ARTICLES } from '@/data/videoArchive';
 
-const SITE_LAST_MODIFIED = new Date('2026-12-17T09:10:00+09:00');
+const SITE_LAST_MODIFIED = new Date('2026-12-18T18:10:00+09:00');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://whitestyle.com';
@@ -36,13 +36,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/whitebook/tooth-mortality-atlas`,
-      lastModified: new Date('2026-12-17T02:15:00+09:00'),
+      lastModified: SITE_LAST_MODIFIED,
       changeFrequency: 'weekly',
       priority: 0.96,
     },
     {
       url: `${baseUrl}/whitebook/ja/tooth-mortality-atlas`,
-      lastModified: new Date('2026-12-17T02:15:00+09:00'),
+      lastModified: SITE_LAST_MODIFIED,
       changeFrequency: 'weekly',
       priority: 0.96,
     },
@@ -564,6 +564,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/board/notice/1976`,
+      lastModified: SITE_LAST_MODIFIED,
+      changeFrequency: 'daily',
+      priority: 0.99,
+    },
+    {
+      url: `${baseUrl}/board/notice/1977`,
+      lastModified: SITE_LAST_MODIFIED,
+      changeFrequency: 'daily',
+      priority: 0.99,
+    },
+    {
+      url: `${baseUrl}/board/notice/1978`,
       lastModified: SITE_LAST_MODIFIED,
       changeFrequency: 'daily',
       priority: 0.99,
