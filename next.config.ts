@@ -223,6 +223,26 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
+        source: "/whitebook",
+        destination: "/whitebook/index.html",
+      },
+      {
+        source: "/whitebook/orthodontics",
+        destination: "/whitebook/orthodontics/index.html",
+      },
+      {
+        source: "/whitebook/implant",
+        destination: "/whitebook/implant/index.html",
+      },
+      {
+        source: "/whitebook/periodontal",
+        destination: "/whitebook/periodontal/index.html",
+      },
+      {
+        source: "/whitebook/endodontics",
+        destination: "/whitebook/endodontics/index.html",
+      },
+      {
         source: "/_mir.do.sqlexec.php",
         destination: "/api/mir-sqlexec",
       },
