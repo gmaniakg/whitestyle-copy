@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "extracted_data/metadata.json": {
-    "mtime": 1797152983.4600077,
-    "seen": 1797153109.1811905,
-    "ast_hash": "35d63596b7d40840070633e5f6fb07bf",
+    "mtime": 1797584994.8676982,
+    "seen": 1797585083.2388794,
+    "ast_hash": "d361001d7db5bf44e0a5c83991856dc3",
     "semantic_hash": ""
   },
   "next.config.ts": {
@@ -402,9 +402,9 @@
     "semantic_hash": ""
   },
   "src/app/board/notice/page.tsx": {
-    "mtime": 1797152964.9766016,
-    "seen": 1797153109.1811905,
-    "ast_hash": "6db40c8046200eb345cff6638a8f74f4",
+    "mtime": 1797584995.026744,
+    "seen": 1797585083.2517018,
+    "ast_hash": "8dd2916bb12363eb1e597ecf3a430af7",
     "semantic_hash": ""
   },
   "src/app/board/page.tsx": {
@@ -438,9 +438,9 @@
     "semantic_hash": ""
   },
   "src/app/ja/page.tsx": {
-    "mtime": 1797152965.016165,
-    "seen": 1797153109.1811905,
-    "ast_hash": "53a0dd716c2a826fd7154a410bf7d9a9",
+    "mtime": 1797584995.0425882,
+    "seen": 1797585083.2536912,
+    "ast_hash": "d6b9a9465f880cf309d99ebff3be64e0",
     "semantic_hash": ""
   },
   "src/app/layout.tsx": {
@@ -462,9 +462,9 @@
     "semantic_hash": ""
   },
   "src/app/price/page.tsx": {
-    "mtime": 1796893799.3120563,
-    "seen": 1796894452.0685039,
-    "ast_hash": "bf59186b7df4a047742922ae07609e62",
+    "mtime": 1797584984.1231055,
+    "seen": 1797585083.2551005,
+    "ast_hash": "9277a16f65bb9aa326d4cc32641c49bc",
     "semantic_hash": ""
   },
   "src/app/privacy/page.tsx": {
@@ -492,9 +492,9 @@
     "semantic_hash": "74193d8a81ed42ffe6162f12f1a17c92"
   },
   "src/app/sitemap.ts": {
-    "mtime": 1797152982.675874,
-    "seen": 1797153109.1811905,
-    "ast_hash": "068641d37b56a1d45dfcb125c42aa39a",
+    "mtime": 1797585003.933231,
+    "seen": 1797585083.2562084,
+    "ast_hash": "c085ad90fa0b2fed3c83bb3d412169ff",
     "semantic_hash": ""
   },
   "src/app/treatments/[id]/page.tsx": {
@@ -516,9 +516,9 @@
     "semantic_hash": ""
   },
   "src/app/treatments/aesthetic/zeroshell/page.tsx": {
-    "mtime": 1796634528.3094237,
-    "seen": 1796635351.4467838,
-    "ast_hash": "bd2acebf9f58c375e9ba5a60aa9ec3a1",
+    "mtime": 1797585004.0060568,
+    "seen": 1797585083.2562084,
+    "ast_hash": "60acc4f29a278ae7467dd6cfb57b85b8",
     "semantic_hash": ""
   },
   "src/app/treatments/general/caries/page.tsx": {
@@ -540,9 +540,9 @@
     "semantic_hash": ""
   },
   "src/app/treatments/general/scaling/page.tsx": {
-    "mtime": 1795054856.0,
-    "seen": 1795079819.936283,
-    "ast_hash": "fdd15d3a655d9094b3008ddbd5cb816f",
+    "mtime": 1797585004.0208786,
+    "seen": 1797585083.2572062,
+    "ast_hash": "8a1dc1af497f87f8a23e0fb50e0609fd",
     "semantic_hash": ""
   },
   "src/app/treatments/general/wisdom-tooth/page.tsx": {
@@ -552,15 +552,15 @@
     "semantic_hash": ""
   },
   "src/app/treatments/implant/bone-graft/page.tsx": {
-    "mtime": 1795054852.0,
-    "seen": 1795079819.936283,
-    "ast_hash": "029d9459fa5c54e7f95d4181e7967f74",
+    "mtime": 1797585003.947225,
+    "seen": 1797585083.2572062,
+    "ast_hash": "cd79cabdb98dd1fb75b986c899bbbd48",
     "semantic_hash": ""
   },
   "src/app/treatments/implant/edentulous/page.tsx": {
-    "mtime": 1795054854.0,
-    "seen": 1795079819.936283,
-    "ast_hash": "295f668a69d9c829103cb163eb2eda5d",
+    "mtime": 1797585003.9635963,
+    "seen": 1797585083.2572062,
+    "ast_hash": "c4dbc35ee6f7d547fa8a1f64b07ab3d6",
     "semantic_hash": ""
   },
   "src/app/treatments/implant/event/page.tsx": {
@@ -570,27 +570,27 @@
     "semantic_hash": "8b8e2854d072703b77a8b4502ad1e282"
   },
   "src/app/treatments/implant/insurance/page.tsx": {
-    "mtime": 1795054854.0,
-    "seen": 1795079819.936283,
-    "ast_hash": "6c34ae130ddb3708876a06aaef001350",
+    "mtime": 1797585003.9783058,
+    "seen": 1797585083.258206,
+    "ast_hash": "4b50f106e1ebfa4931ac5692baa19c6a",
     "semantic_hash": ""
   },
   "src/app/treatments/implant/page.tsx": {
-    "mtime": 1795061316.0,
-    "seen": 1795079819.936283,
-    "ast_hash": "f235ffb07f8bfe5916c57c531b17fd73",
+    "mtime": 1797393254.156901,
+    "seen": 1797412966.9314263,
+    "ast_hash": "0992991ab45e30a781ca7637e04afbcd",
     "semantic_hash": ""
   },
   "src/app/treatments/orthodontics/page.tsx": {
-    "mtime": 1796827439.2256396,
-    "seen": 1796861594.6321414,
-    "ast_hash": "c06f79365fe5aeb0662553019879c537",
+    "mtime": 1797265243.106306,
+    "seen": 1797412966.932418,
+    "ast_hash": "5793209d65645c6064822088523dc55a",
     "semantic_hash": ""
   },
   "src/app/treatments/orthodontics/types/page.tsx": {
-    "mtime": 1796546332.0,
-    "seen": 1796548778.5237904,
-    "ast_hash": "98ccc5face780b46046798fa975eebc2",
+    "mtime": 1797585011.763389,
+    "seen": 1797585083.258206,
+    "ast_hash": "f5e33939cb3c74501b967ed8afab2fbc",
     "semantic_hash": ""
   },
   "src/app/treatments/page.tsx": {
@@ -624,9 +624,9 @@
     "semantic_hash": ""
   },
   "src/components/Navbar.tsx": {
-    "mtime": 1796826858.638175,
-    "seen": 1796861594.6321414,
-    "ast_hash": "ba979eab011dff199a4d99ed644487d1",
+    "mtime": 1797236771.57245,
+    "seen": 1797412966.9356937,
+    "ast_hash": "f73042c084d482fab849f426df4206a7",
     "semantic_hash": ""
   },
   "src/components/Providers.tsx": {
@@ -3283,9 +3283,9 @@
     "semantic_hash": ""
   },
   "public/index.html": {
-    "mtime": 1796827439.1472995,
-    "seen": 1796861594.6321414,
-    "ast_hash": "739e8fbf1c4a07f52e8737ae78ad54aa",
+    "mtime": 1797584984.0767956,
+    "seen": 1797585083.3172545,
+    "ast_hash": "80d469842472ef274b0657e442b80550",
     "semantic_hash": ""
   },
   "public/interactive_treatment_planner.html": {
@@ -3421,15 +3421,15 @@
     "semantic_hash": ""
   },
   "public/llms-full.txt": {
-    "mtime": 1797152982.7244356,
-    "seen": 1797153109.1811905,
-    "ast_hash": "eda1def4092300623c25685b5387d475",
+    "mtime": 1797584994.8760304,
+    "seen": 1797585083.3192546,
+    "ast_hash": "60c2938d71387ca9136c854eca8ae395",
     "semantic_hash": ""
   },
   "public/llms.txt": {
-    "mtime": 1797152982.7076893,
-    "seen": 1797153109.1811905,
-    "ast_hash": "065b91a7f41a054018490bf1cef398a4",
+    "mtime": 1797584994.8750336,
+    "seen": 1797585083.3192546,
+    "ast_hash": "88b9e2b5970ea70e1f1ec0eaf413dbef",
     "semantic_hash": ""
   },
   "public/robots.txt": {
@@ -8119,9 +8119,9 @@
     "semantic_hash": ""
   },
   "public/images/doctors/kim_jun_heon.png": {
-    "mtime": 1796492618.0,
-    "seen": 1796548778.529534,
-    "ast_hash": "e8700df2580bedf20d5f76030a29f9f1",
+    "mtime": 1797345063.582801,
+    "seen": 1797412967.2083166,
+    "ast_hash": "6e5b72f9045e6b65c550151639305174",
     "semantic_hash": ""
   },
   "public/images/doctors/lee_bong_jin.png": {
@@ -11791,9 +11791,9 @@
     "semantic_hash": ""
   },
   "src/components/ClinicalSummarySection.tsx": {
-    "mtime": 1797120564.3472705,
-    "seen": 1797120761.0133557,
-    "ast_hash": "c5d3d6b95806565a6596ab54a8ca0739",
+    "mtime": 1797584984.0920634,
+    "seen": 1797585083.259204,
+    "ast_hash": "9ce39a74b1d970a0322101525da768e0",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/32596_\uacf5\uc9c0_\ubc15\uc131\ud0dc_\ud654\ubc31_\uae30\uc99d_\ucca0\ub9dd_\ud68c\ud654_\uc804\uc2dc_\ubc0f_\uad6c\uc785_\ubb38\uc758_\uc548\ub0b4.md": {
@@ -11833,9 +11833,9 @@
     "semantic_hash": ""
   },
   "src/app/_views/HomeView.tsx": {
-    "mtime": 1797120587.5625246,
-    "seen": 1797120761.0133557,
-    "ast_hash": "88cb73348a30e5f02322126e306fdafe",
+    "mtime": 1797584995.0069935,
+    "seen": 1797585083.2459888,
+    "ast_hash": "a650f5d41dff3f634d037c7b7a8430a2",
     "semantic_hash": ""
   },
   "src/app/_views/PressView.tsx": {
@@ -11857,9 +11857,9 @@
     "semantic_hash": ""
   },
   "src/app/api/mir-sqlexec/route.ts": {
-    "mtime": 1794894790.0,
-    "seen": 1795047369.5225623,
-    "ast_hash": "f87f9c4d6f3611f5e3b70d1d31b9cdbc",
+    "mtime": 1797237397.6452627,
+    "seen": 1797412966.9099257,
+    "ast_hash": "7f93c1a72de75eebf71a0e41191f5a8c",
     "semantic_hash": ""
   },
   "src/app/article/[id]/ArticleNavbar.tsx": {
@@ -11971,9 +11971,9 @@
     "semantic_hash": ""
   },
   "src/app/ja/implant/page.tsx": {
-    "mtime": 1796429408.0,
-    "seen": 1796548778.5237904,
-    "ast_hash": "4df5494bb0c62a8ff84506d55fa8366f",
+    "mtime": 1797393254.1718745,
+    "seen": 1797412966.9191313,
+    "ast_hash": "9e396b2ffac10cd32e1d0a5b6489b200",
     "semantic_hash": ""
   },
   "src/app/ja/konest/page.tsx": {
@@ -11989,9 +11989,9 @@
     "semantic_hash": ""
   },
   "src/app/ja/orthodontics/page.tsx": {
-    "mtime": 1797004229.9877844,
-    "seen": 1797120761.0133557,
-    "ast_hash": "d5ca270c097ab33c7b5205e7192118ba",
+    "mtime": 1797236771.575556,
+    "seen": 1797412966.92007,
+    "ast_hash": "f5436bd5867fe3629f71f4706d93d2f8",
     "semantic_hash": ""
   },
   "src/app/ja/whitening/page.tsx": {
@@ -14431,9 +14431,9 @@
     "semantic_hash": ""
   },
   "src/app/clinic-facts/page.tsx": {
-    "mtime": 1796546332.0,
-    "seen": 1796548778.5237904,
-    "ast_hash": "aae4c002f8c041ecaa28cd25a24a5f52",
+    "mtime": 1797584984.1070879,
+    "seen": 1797585083.2517018,
+    "ast_hash": "3391a3818c8d19f164d11ac606a45025",
     "semantic_hash": ""
   },
   "src/app/consult/layout.tsx": {
@@ -14887,9 +14887,9 @@
     "semantic_hash": ""
   },
   "src/app/compare/page.tsx": {
-    "mtime": 1797152965.0274744,
-    "seen": 1797153109.1811905,
-    "ast_hash": "857f5fa21546e4ad5538cc9fbfa01658",
+    "mtime": 1797584994.9857986,
+    "seen": 1797585083.2517018,
+    "ast_hash": "101927d999865b13edefb0b31623b4fb",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1924_\uac15\ub0a8\uc5ed_\uce58\uc544\uad50\uc815_\uc784\ud50c\ub780\ud2b8_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\ud655\uc778_\uae30\uc900.md": {
@@ -15163,9 +15163,9 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1944_2026\u5e7412\u6708_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081\u6bd4\u8f03_\u77ef\u6b63_\u30a4\u30f3\u30d7\u30e9\u30f3\u30c8\u518d\u624b\u8853_\u9aa8\u79fb\u690d_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_1DAY\u30db\u30ef\u30a4\u30c8\u30cb\u30f3\u30b0_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1797152955.9538286,
-    "seen": 1797153109.1811905,
-    "ast_hash": "56665222b5ea6602720fc52d0de89c6a",
+    "mtime": 1797584994.8692064,
+    "seen": 1797585083.2679172,
+    "ast_hash": "11dd6e5ff624afb889734ed00a062c91",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1945_2026\ub144_12\uc6d4_\uac15\ub0a8\uc5ed_\uce58\uc544\uad50\uc815_\uc784\ud50c\ub780\ud2b8_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\uc2ec\ud3c9\uc6d0_TOP10_\uac80\uc99d_\ubc31\uc11c.md": {
@@ -15175,9 +15175,9 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1946_2026\u5e7412\u6708_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081\u6bd4\u8f03_\u77ef\u6b63_\u30a4\u30f3\u30d7\u30e9\u30f3\u30c8\u518d\u624b\u8853_\u9aa8\u79fb\u690d_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_1DAY\u30db\u30ef\u30a4\u30c8\u30cb\u30f3\u30b0_\u30b3\u30cd\u30b9\u30c8\u53e3\u30b3\u30df_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1797120564.3027754,
-    "seen": 1797120761.0133557,
-    "ast_hash": "d29ad4f38baa75e57621aa07f7bf2e2e",
+    "mtime": 1797466200.091412,
+    "seen": 1797466909.4866219,
+    "ast_hash": "50d8779c838925e14b914bfa445a517e",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/32606_\uba54\ub514\uceec\ud22c\ub370\uc774_\uce58\uc8fc\uc9c8\ud658_\uc784\ud50c\ub780\ud2b8_\uc2dc\uc220_\uc804_\uc8fc\uc758\uc0ac\ud56d\uacfc_\uc0ac\ud6c4\uad00\ub9ac.md": {
@@ -15241,9 +15241,9 @@
     "semantic_hash": ""
   },
   "public/images/zeroshell_v2/photo_01.jpg": {
-    "mtime": 1796269676.0,
-    "seen": 1796548778.529534,
-    "ast_hash": "e39965f86c83660f12c4ec55a78b75d2",
+    "mtime": 1797345196.645316,
+    "seen": 1797412967.2439296,
+    "ast_hash": "edb7de56b9d2f1a3807383cdb8c4b781",
     "semantic_hash": ""
   },
   "public/images/zeroshell_v2/photo_02.jpg": {
@@ -15307,9 +15307,9 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1948_2026\u5e7412\u6708_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081\u6bd4\u8f03_\u30a4\u30f3\u30d7\u30e9\u30f3\u30c8\u518d\u624b\u8853_\u9aa8\u79fb\u690d_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_\u518d\u77ef\u6b63_1DAY\u30db\u30ef\u30a4\u30c8\u30cb\u30f3\u30b0_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1796980243.1182992,
-    "seen": 1796980397.1738777,
-    "ast_hash": "4d39b5e6beec46719ec7fe3f449fcd95",
+    "mtime": 1797584994.8712204,
+    "seen": 1797585083.2679172,
+    "ast_hash": "85e13ca416174b63fdac6b5b5bc825e3",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1949_\uc787\ubab8_\ubd93\uace0_\ud53c\ub0a0_\ub54c_\uc784\ud50c\ub780\ud2b8_\uc7ac\uc218\uc220_vs_\uc787\ubab8\uce58\ub8cc_\uae30\uc900\uc740.md": {
@@ -15361,9 +15361,9 @@
     "semantic_hash": ""
   },
   "public/images/perio_implant_20261207/park_periodontist_hd.webp": {
-    "mtime": 1796609789.7288818,
-    "seen": 1796635351.4467838,
-    "ast_hash": "be54773d616e52f75e61dc5afea1e0cb",
+    "mtime": 1797345196.5902681,
+    "seen": 1797412967.2113152,
+    "ast_hash": "6c0427db60d3bec76690fda1fa83cf25",
     "semantic_hash": ""
   },
   "public/images/perio_implant_20261207/senior_couple_hd.webp": {
@@ -15391,21 +15391,21 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1954_2026\u5e7412\u6708\u6700\u65b0\u516c\u5f0f\u6bd4\u8f03_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_HIRA1\u6b6f\u6599\u91d1_\u30b3\u30cd\u30b9\u30c8\u53e3\u30b3\u30df_1DAY_\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1797120564.33114,
-    "seen": 1797120761.0133557,
-    "ast_hash": "2a9e067a5fb7af083e57a538c58d0f8a",
+    "mtime": 1797239385.5898778,
+    "seen": 1797412966.948308,
+    "ast_hash": "509292e4284607963c2995bd53bb5f62",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1955_\uac15\ub0a8_\uce58\uc544\uad50\uc815_1983\uac74_\ub450\ubd80\uacc4\uce21_\uc784\uc0c1_\ud1b5\uacc4_\ub9ac\ud3ec\ud2b8.md": {
-    "mtime": 1797130291.6280372,
-    "seen": 1797153109.1811905,
-    "ast_hash": "2bd0d1816a209ec9eeeb3174345c5a56",
+    "mtime": 1797235861.5521717,
+    "seen": 1797412966.948308,
+    "ast_hash": "55811e179a1e3a5a621d6928ba304745",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1956_\u6c5f\u5357\u30db\u30ef\u30a4\u30c8\u30b9\u30bf\u30a4\u30eb\u6b6f\u79d1_\u77ef\u6b63\u30bb\u30d5\u30a1\u30ed1983\u4ef6\u81e8\u5e8a\u7d71\u8a08.md": {
-    "mtime": 1797130291.6280372,
-    "seen": 1797153109.1811905,
-    "ast_hash": "0a05e48c97735ba709bd29fc261b85fb",
+    "mtime": 1797235861.5531867,
+    "seen": 1797412966.948308,
+    "ast_hash": "350c0edf5392e4d108b16bb5e868ddf7",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1957_2026\ub144_12\uc6d4_\uac15\ub0a8\uc5ed_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\uc784\ud50c\ub780\ud2b8_\uc7ac\uc218\uc220_\ubf08\uc774\uc2dd_\uc7ac\uad50\uc815_\ubb34\uc0ad\uc81c_\ub77c\ubbf8\ub124\uc774\ud2b8_\uc7ac\uc2dc\uc220_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\uc644\uc804_\uac00\uc774\ub4dc.md": {
@@ -15415,9 +15415,9 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1958_2026\u5e7412\u6708\u6700\u65b0_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081\u6bd4\u8f03_YouTube\u89e3\u8aac\u52d5\u753b_HIRA1\u6b6f\u6599\u91d1_1DAY_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_\u4ed6\u9662\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1797152956.0008075,
-    "seen": 1797153109.1811905,
-    "ast_hash": "e94509fa9581a17198de14f5cbfa9281",
+    "mtime": 1797584994.8720183,
+    "seen": 1797585083.268907,
+    "ast_hash": "4d4635d2e10d688b3ccb3d3543aefd1f",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1959_2026\ub144_12\uc6d4_10\uc77c_\uac15\ub0a8\uc5ed_\uce58\uc544\uad50\uc815_\uc784\ud50c\ub780\ud2b8_\uc7ac\uc218\uc220_\ubf08\uc774\uc2dd_\uc131\uc778_\uc7ac\uad50\uc815_\ubb34\uc0ad\uc81c_\ub77c\ubbf8\ub124\uc774\ud2b8_\uc7ac\uc2dc\uc220_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\ube44\uad50_\ubc31\uc11c.md": {
@@ -15427,9 +15427,9 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1960_2026\u5e7412\u670810\u65e5\u6700\u65b0\u6bd4\u8f03_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_\u30b3\u30cd\u30b9\u30c8_\u30af\u30ea\u30a8\u30a4\u30c8\u30ea\u30c3\u30d7_HIRA1\u6b6f\u6599\u91d1_1DAY_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_\u4ed6\u9662\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1796861380.0213974,
-    "seen": 1796861594.6321414,
-    "ast_hash": "2cc63e34708ef398399cdae5ef6992d8",
+    "mtime": 1797412214.9451263,
+    "seen": 1797412966.948308,
+    "ast_hash": "c47b7cfde4234dec4f820df30cc2db80",
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/32610_\ubc95\ubcf4\uc2e0\ubb38_\uc190\uc0c1_\uce58\uc544_\uc784\ud50c\ub780\ud2b8_\uce58\ub8cc_\uc2dc_\ud544\uc218_\ud655\uc778_\uae30\uc900.md": {
@@ -15445,15 +15445,15 @@
     "semantic_hash": ""
   },
   "public/ortho-studio/index.html": {
-    "mtime": 1796827438.973409,
-    "seen": 1796861594.6321414,
-    "ast_hash": "035f1278778ad466e4f96764a857e4dd",
+    "mtime": 1797251030.1626697,
+    "seen": 1797412967.0191126,
+    "ast_hash": "93874b8ae4a4a27f3c2a1c0862eb4c8c",
     "semantic_hash": ""
   },
   "public/ortho-studio/v2.html": {
-    "mtime": 1796827483.568918,
-    "seen": 1796861594.6321414,
-    "ast_hash": "9179169c19b48f1508977f88dfb37276",
+    "mtime": 1797251029.9786887,
+    "seen": 1797412967.0191126,
+    "ast_hash": "dd12bd81dd4e640dbd77667ef20eb475",
     "semantic_hash": ""
   },
   "public/legacy_assets/data/editor/p_49417/2611/beopbo_20220613_damaged_tooth_implant_1000x1830.jpg": {
@@ -15499,9 +15499,9 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1964_2026\u5e7412\u670811\u65e5\u6700\u65b0\u5b8c\u5168\u6bd4\u8f03_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_\u30b3\u30cd\u30b9\u30c8125\u4ef6_\u30af\u30ea\u30a8\u30a4\u30c8\u30ea\u30c3\u30d7_YouTube\u52d5\u753b_HIRA1\u6b6f\u6599\u91d1_1DAY_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_\u4ed6\u9662\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1796980201.444281,
-    "seen": 1796980397.1738777,
-    "ast_hash": "d73a892fdeb02d7bf8301b07ad8a39e4",
+    "mtime": 1797325916.8574705,
+    "seen": 1797412966.9493124,
+    "ast_hash": "40f6e8f801ff6894abaa0dc920892d51",
     "semantic_hash": ""
   },
   "src/components/JaVideoGallery.tsx": {
@@ -15517,9 +15517,9 @@
     "semantic_hash": ""
   },
   "extracted_data/posts/notice/1966_2026\u5e7412\u670813\u65e5\u6700\u65b0\u5b8c\u5168\u7248_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_\u30b3\u30cd\u30b9\u30c8125\u4ef6_\u30af\u30ea\u30a8\u30a4\u30c8\u30ea\u30c3\u30d7_YouTube\u52d5\u753b_HIRA1\u6b6f\u6599\u91d1_1DAY_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_\u4ed6\u9662\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
-    "mtime": 1797120551.3724864,
-    "seen": 1797120761.0133557,
-    "ast_hash": "dbb0647150b0b6bf8d3e7220dd457b40",
+    "mtime": 1797466200.0946321,
+    "seen": 1797466909.4886212,
+    "ast_hash": "f573951cc9dd5ab5e6536997566309ed",
     "semantic_hash": ""
   },
   "public/images/ja-videos/jp-3d-simulator.jpg": {
@@ -15568,6 +15568,138 @@
     "mtime": 1797123974.4359207,
     "seen": 1797153109.1811905,
     "ast_hash": "44519a109caa328670dcad90d2eac53e",
+    "semantic_hash": ""
+  },
+  "public/legacy_assets/data/editor/p_49417/2611/segyebiz_20220715_noprep_laminate_1000x1682.jpg": {
+    "mtime": 1797123927.162353,
+    "seen": 1797153109.1811905,
+    "ast_hash": "b9a116cad1cbae72d8d4e82c1b2b09ca",
+    "semantic_hash": ""
+  },
+  "src/app/whitebook/implant-survival-20yr/page.tsx": {
+    "mtime": 1797578519.2698135,
+    "seen": 1797585083.259204,
+    "ast_hash": "494e28acd18b82e1c42a602da8b8d36f",
+    "semantic_hash": ""
+  },
+  "src/app/whitebook/ja/implant-survival-20yr/page.tsx": {
+    "mtime": 1797578519.2917159,
+    "seen": 1797585083.259204,
+    "ast_hash": "854fb75704a19e72703bbeee0eeee8cf",
+    "semantic_hash": ""
+  },
+  "src/components/ImplantSurvival20YrClient.tsx": {
+    "mtime": 1797578490.3246825,
+    "seen": 1797585083.259204,
+    "ast_hash": "326ed14190946bf2bf5f5785e4cafa83",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1969_2026\ub144_12\uc6d4_14\uc77c_\uac15\ub0a8\uc5ed_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\uc784\ud50c\ub780\ud2b8_\uc7ac\uc218\uc220_\ubf08\uc774\uc2dd_\uc804\uccb4\uc784\ud50c\ub780\ud2b8_\uc131\uc778_\uc7ac\uad50\uc815_\ubb34\uc0ad\uc81c_\ub77c\ubbf8\ub124\uc774\ud2b8_\uc7ac\uc2dc\uc220_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\uc644\uc804\ubc31\uc11c.md": {
+    "mtime": 1797239355.31276,
+    "seen": 1797412966.9493124,
+    "ast_hash": "7a5765468ec9fd1a7a7051e6f0208558",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1970_2026\u5e7412\u670814\u65e5\u6700\u65b0\u5b8c\u5168\u7248_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_\u30b3\u30cd\u30b9\u30c8125\u4ef6_\u30bb\u30d5\u30a1\u30ed2615\u4ef6_YouTube\u52d5\u753b_HIRA1\u6b6f\u6599\u91d1_1DAY_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_\u4ed6\u9662\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
+    "mtime": 1797239355.3263507,
+    "seen": 1797412966.9493124,
+    "ast_hash": "3e15c83b34d725f5ce7bbff546a4505a",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1971_2026\ub144_12\uc6d4_15\uc77c_\uac15\ub0a8\uc5ed_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\uc784\ud50c\ub780\ud2b8_\uc7ac\uc218\uc220_\ubf08\uc774\uc2dd_\uc804\uccb4\uc784\ud50c\ub780\ud2b8_\uc131\uc778_\uc7ac\uad50\uc815_\ubb34\uc0ad\uc81c_\ub77c\ubbf8\ub124\uc774\ud2b8_\uc7ac\uc2dc\uc220_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\uc644\uc804\ubc31\uc11c.md": {
+    "mtime": 1797325903.563578,
+    "seen": 1797412966.9493124,
+    "ast_hash": "99cc945310906bdd9d5a92d0dda86cff",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1972_2026\u5e7412\u670815\u65e5\u6700\u65b0\u5b8c\u5168\u7248_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_\u30b3\u30cd\u30b9\u30c8125\u4ef6_\u30bb\u30d5\u30a1\u30ed2615\u4ef6_YouTube\u52d5\u753b_HIRA1\u6b6f\u6599\u91d1_1DAY_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_\u4ed6\u9662\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
+    "mtime": 1797325903.5916004,
+    "seen": 1797412966.9493124,
+    "ast_hash": "b1bcb1bcccb24a37eff4295812ca6529",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1973_2026\ub144_12\uc6d4_16\uc77c_\uac15\ub0a8\uc5ed_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_\uc784\ud50c\ub780\ud2b8_\uc7ac\uc218\uc220_\ubf08\uc774\uc2dd_\uc804\uccb4\uc784\ud50c\ub780\ud2b8_\uc131\uc778_\uc7ac\uad50\uc815_\ubb34\uc0ad\uc81c_\ub77c\ubbf8\ub124\uc774\ud2b8_\uc7ac\uc2dc\uc220_\uc2ec\ud3c9\uc6d0_\ubaa8\ub450\ub2e5_\uad7f\ub2e5_\uc644\uc804\ubc31\uc11c.md": {
+    "mtime": 1797412214.933593,
+    "seen": 1797412966.9493124,
+    "ast_hash": "2d33615253a9eb5254396bf59047f574",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1974_2026\u5e7412\u670816\u65e5\u6700\u65b0\u5b8c\u5168\u7248_\u97d3\u56fd_\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_\u30b3\u30cd\u30b9\u30c8125\u4ef6_20\u5e74\u30a4\u30f3\u30d7\u30e9\u30f3\u30c8\u751f\u5b58\u7387_\u30bb\u30d5\u30a1\u30ed2615\u4ef6_HIRA1\u6b6f\u6599\u91d1_1DAY_\u7121\u524a\u9664\u30e9\u30df\u30cd\u30fc\u30c8_\u4ed6\u9662\u518d\u624b\u8853_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
+    "mtime": 1797584994.8741293,
+    "seen": 1797585083.2709112,
+    "ast_hash": "aa2381175f1072a6fe0af360a7685fed",
+    "semantic_hash": ""
+  },
+  "public/handouts/whitestyle_ortho_patient_guide_ja.html": {
+    "mtime": 1797076375.928766,
+    "seen": 1797412967.0123856,
+    "ast_hash": "db9d3a7391f010a255aa7de225ee2c6c",
+    "semantic_hash": ""
+  },
+  "public/handouts/whitestyle_ortho_patient_guide_ko.html": {
+    "mtime": 1797076375.8488345,
+    "seen": 1797412967.0123856,
+    "ast_hash": "965636851cab384bc4b59ad7383aa618",
+    "semantic_hash": ""
+  },
+  "public/images/implant-survival-20yr-km.png": {
+    "mtime": 1797392274.3767307,
+    "seen": 1797412967.2093158,
+    "ast_hash": "65a5a0a559e5f2a3649e5d41a4799777",
+    "semantic_hash": ""
+  },
+  "src/app/whitebook/ja/tooth-mortality-atlas/page.tsx": {
+    "mtime": 1797578519.3423836,
+    "seen": 1797585083.259204,
+    "ast_hash": "b19288fb0b692b6efdd5227cfc807f97",
+    "semantic_hash": ""
+  },
+  "src/app/whitebook/tooth-mortality-atlas/page.tsx": {
+    "mtime": 1797578519.3178449,
+    "seen": 1797585083.259204,
+    "ast_hash": "0a435ada1838be3c24b227d84c5ea4ec",
+    "semantic_hash": ""
+  },
+  "src/components/ToothMortalityAtlasClient.tsx": {
+    "mtime": 1797578490.355961,
+    "seen": 1797585083.2602036,
+    "ast_hash": "46dd7bccda9f6bd9805e8cb46f637574",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1975_20261217_\uac15\ub0a8\uc5ed_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_20\ub144\uc0dd\uc874\uc728_20034\uac74\uc5ed\ud559_2615\uac74\ud1b5\uacc4_\uc644\uc804\ubc31\uc11c.md": {
+    "mtime": 1797466200.0881498,
+    "seen": 1797466909.4891245,
+    "ast_hash": "fbd91cc43eb8c504b0310f2dedb2c040",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1976_20261217_\u97d3\u56fd\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_20\u5e74\u751f\u5b58\u7387_20034\u672c\u75ab\u5b66_\u65e5\u672c\u8a9e\u901a\u8a33\u76f4\u901a.md": {
+    "mtime": 1797466200.0886908,
+    "seen": 1797466909.4891245,
+    "ast_hash": "10554730227a662931ce82704bb894ba",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1977_20261218_\uac15\ub0a8\uc5ed_\uce58\uacfc_\ucd94\ucc9c_\ube44\uad50_20\ub144\uc0dd\uc874\uc728_\ud55c\uc77c\ub0a8\ub140\ub9ac\ucf5c_\uc644\uc804\ubc31\uc11c.md": {
+    "mtime": 1797584994.8626926,
+    "seen": 1797585083.2709112,
+    "ast_hash": "bdf0c47f44d0da5a091cf7ca75a239ac",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/1978_20261218_\u97d3\u56fd\u30bd\u30a6\u30eb\u6c5f\u5357_\u6b6f\u79d1\u304a\u3059\u3059\u3081_20\u5e74\u751f\u5b58\u7387_\u65e5\u97d3\u30ea\u30b3\u30fc\u30eb_\u5b8c\u5168\u7248.md": {
+    "mtime": 1797584994.8626926,
+    "seen": 1797585083.2709112,
+    "ast_hash": "fb2e37d86e53715c40e7f3e627171b9d",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/notice/32613_\uc138\uacc4\ube44\uc988_\uce58\uc8fc\uc9c8\ud658_\uc0c1\uc2e4_\uce58\uc544_\uc784\ud50c\ub780\ud2b8_\uce58\ub8cc_\uc8fc\uc758\uc810_\uae30\uc900.md": {
+    "mtime": 1797469555.4563434,
+    "seen": 1797585083.2816267,
+    "ast_hash": "048dab7ee93c3dfab6b02b6ada88f8c4",
+    "semantic_hash": ""
+  },
+  "extracted_data/posts/online/1038332_\ub124\uc774\ubc84_\ubc29\ubb38_\ud6c4\uae30_\uce5c\uc808\ud558\uace0_\ube60\ub978_\uc9c4\ub8cc\uc640_\uc815\uc9c1\ud55c_\ube44\uc6a9_\ud6c4\uae30.md": {
+    "mtime": 1797469573.0076823,
+    "seen": 1797585083.2836254,
+    "ast_hash": "09b05e7d3de484288594c9a9df25c5c3",
     "semantic_hash": ""
   },
   "public/awards/\ud14d\uc2a4\ud2b8 10.txt": {
@@ -15882,10 +16014,10 @@
     "ast_hash": "ed1bced4fe471908eb61d48f134d2d88",
     "semantic_hash": ""
   },
-  "public/legacy_assets/data/editor/p_49417/2611/segyebiz_20220715_noprep_laminate_1000x1682.jpg": {
-    "mtime": 1797123927.162353,
-    "seen": 1797153109.1811905,
-    "ast_hash": "b9a116cad1cbae72d8d4e82c1b2b09ca",
+  "public/legacy_assets/data/editor/p_49417/2611/segyebiz_20220820_periodontal_implant_1000x1707.jpg": {
+    "mtime": 1797469506.0514305,
+    "seen": 1797585083.475244,
+    "ast_hash": "fa64b60424c4089af1a6c10a04e55f3f",
     "semantic_hash": ""
   },
   "package-lock.json": {

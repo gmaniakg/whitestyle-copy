@@ -90,8 +90,8 @@ export default function PricePage() {
         name: '강남역 화이트스타일치과의원 비급여 진료비 및 심평원 기준 안내',
         inLanguage: 'ko-KR',
         specialty: 'Dentistry',
-        lastReviewed: '2026-12-18',
-        dateModified: '2026-12-18',
+        lastReviewed: '2026-12-19',
+        dateModified: '2026-12-19',
         description:
           '의료법 제45조 및 건강보험심사평가원(심평원) 비급여 진료비용 기준(2026-10-14 고지)에 따라 임플란트·인레이·크라운·레진·제증명수수료 전체 항목과 만 65세 건강보험(30%), 치아교정 총액제, 최소삭제 라미네이트의 포함·별도 항목을 투명하게 안내합니다.',
         reviewedBy: [
