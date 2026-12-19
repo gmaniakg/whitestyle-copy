@@ -6363,5 +6363,29 @@
       "author": "ホワイトスタイル歯科医院 (WhiteStyle Dental Clinic)",
       "category": "Clinical Column Board"
     }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=notice&wr_id=32614",
+    "local_path": "posts/notice/32614_전국매일신문_치아_상실_임플란트_시술_전_진단과_주의점.md",
+    "title": "[전국매일신문] 치아 상실 임플란트, 시술 전 진단과 주의점",
+    "type": "board_notice",
+    "scraped_at": "2026-12-19T10:05:00+09:00",
+    "metadata": {
+      "author": "화이트스타일치과",
+      "date": "2026-12-19",
+      "views": null
+    }
+  },
+  {
+    "url": "https://whitestyle.com/bbs/board.php?bo_table=online&wr_id=1038333",
+    "local_path": "posts/online/1038333_네이버_영수증_리뷰_교정부터_계속_찾는_과잉진료_없는_치과.md",
+    "title": "[네이버 영수증 리뷰] 교정부터 계속 찾는 과잉진료 없는 치과",
+    "type": "board_online",
+    "scraped_at": "2026-12-19T10:05:00+09:00",
+    "metadata": {
+      "author": "원750",
+      "date": "2026-12-19",
+      "views": null
+    }
   }
 ]
